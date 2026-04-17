@@ -4,69 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Peer Reviewer Masterclass</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        /* Add more CSS styles here */
+    </style>
 </head>
-<body class="bg-gray-100">
-    <div class="container mx-auto mt-10">
-        <h1 class="text-4xl font-bold mb-5">Peer Reviewer Masterclass</h1>
-        <div id="modules" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-        <div id="dashboard" class="mt-10">
-            <h2 class="text-2xl font-semibold mb-3">Dashboard</h2>
-            <p id="progressPercentage" class="text-lg"></p>
-            <div id="analytics" class="mt-5"></div>
-            <button id="downloadCertificate" class="bg-blue-500 text-white px-4 py-2 rounded">Download Certificate</button>
-        </div>
-    </div>
+<body>
+    <header>
+        <h1>Peer Reviewer Masterclass</h1>
+        <nav>
+            <ul>
+                <li><a href="#modules">Modules</a></li>
+                <li><a href="#progress">Progress Tracking</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#certificate">Download Certificate</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="modules">
+        <h2>Modules</h2>
+        <p>List of course modules goes here...</p>
+        <!-- You can dynamically generate this list from a JavaScript array -->
+    </section>
+
+    <section id="progress">
+        <h2>Progress Tracking</h2>
+        <p>Your progress will be stored in localStorage.</p>
+        <button onclick="trackProgress()">Track Progress</button>
+    </section>
+
+    <section id="dashboard">
+        <h2>Dashboard</h2>
+        <p>Display user-specific information and statistics here...</p>
+    </section>
+
+    <section id="analytics">
+        <h2>Analytics</h2>
+        <p>Visual representation of data goes here...</p>
+    </section>
+
+    <section id="certificate">
+        <h2>Download Certificate</h2>
+        <button id="download" onclick="generateCertificate()">Download Certificate</button>
+    </section>
+
     <script>
-    const PROGRESS_KEY = 'peerReviewerProgress';
-    const MODULES = [
-        {title: 'Introduction', completed: false},
-        {title: 'Module 1: Basics of Peer Review', completed: false},
-        {title: 'Module 2: Advanced Techniques', completed: false},
-        {title: 'Module 3: Ethical Considerations', completed: false},
-        {title: 'Module 4: Practical Application', completed: false}
-    ];
-
-    function completeModule(index) {
-        MODULES[index].completed = true;
-        updateProgress();
-    }
-
-    function updateProgress() {
-        localStorage.setItem(PROGRESS_KEY, JSON.stringify(MODULES));
-        const completedModules = MODULES.filter(module => module.completed).length;
-        const completionPercentage = (completedModules / MODULES.length) * 100;
-        document.getElementById('progressPercentage').innerText = `Completion: ${completionPercentage.toFixed(2)}%`;
-        renderModules();
-    }
-
-    function renderModules() {
-        const modulesContainer = document.getElementById('modules');
-        modulesContainer.innerHTML = '';
-        MODULES.forEach((module, index) => {
-            const moduleElement = document.createElement('div');
-            moduleElement.className = 'border p-4 rounded shadow bg-white';
-            moduleElement.innerHTML = `<h3 class='font-semibold'>${module.title}</h3><button class='bg-green-500 text-white px-2 py-1 rounded' onclick='completeModule(${index})' ${module.completed ? 'disabled' : ''}>Complete</button>`;
-            modulesContainer.appendChild(moduleElement);
-        });
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-        const savedModules = JSON.parse(localStorage.getItem(PROGRESS_KEY));
-        if (savedModules) {
-            savedModules.forEach((module, index) => MODULES[index].completed = module.completed);
+        function trackProgress() {
+            const progress = prompt('Enter your progress percentage (0-100):');
+            if (progress >= 0 && progress <= 100) {
+                localStorage.setItem('progress', progress);
+                alert('Progress saved!');
+            } else {
+                alert('Please enter a valid percentage.');
+            }
         }
-        updateProgress();
-        renderModules();
-    });
 
-    document.getElementById('downloadCertificate').addEventListener('click', () => {
-        const element = document.createElement('div');
-        element.innerHTML = `<h2>Certificate of Completion</h2><p>This certifies that you have completed the Peer Reviewer Masterclass.</p>`;
-        html2pdf().from(element).save('certificate.pdf');
-    });
+        function generateCertificate() {
+            const element = document.getElementById('certificate');
+            html2pdf()
+                .from(element)
+                .save('certificate.pdf');
+        }
     </script>
 </body>
 </html>
