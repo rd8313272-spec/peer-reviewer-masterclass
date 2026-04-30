@@ -1,0 +1,1532 @@
+{
+  "node": "element",
+  "tag": "body",
+  "attr": {
+    "class": "min-h-screen"
+  },
+  "child": [
+    {
+      "node": "text",
+      "text": "https://cdn.tailwindcss.com/3.4.17script>"
+    },
+    {
+      "node": "text",
+      "text": "https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.jsscript>"
+    },
+    {
+      "node": "text",
+      "text": "https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.jsscript>"
+    },
+    {
+      "node": "element",
+      "tag": "style",
+      "child": [
+        {
+          "node": "text",
+          "text": ":root{\n      --brand-primary:#1e40af;\n      --brand-accent:#10b981;\n      --brand-bg:#f8fafc;\n      --brand-text:#0f172a;\n      --brand-muted:#475569;\n      --brand-card:#ffffff;\n      --brand-border:#e2e8f0;\n      --danger:#dc2626;\n      --warning:#f59e0b;\n      --info:#3b82f6;\n      --success:#16a34a;\n      --shadow:0 10px 30px rgba(0,0,0,.08);\n      --radius:16px;\n    }\n    body.dark{\n      --brand-bg:#0b1220;\n      --brand-text:#e5e7eb;\n      --brand-muted:#94a3b8;\n      --brand-card:#0f172a;\n      --brand-border:#1f2a44;\n      --shadow:0 12px 40px rgba(0,0,0,.35);\n    }\n    html,body{height:100%}\n    body{background:var(--brand-bg);color:var(--brand-text)}\n    .card{background:var(--brand-card);border:1px solid var(--brand-border);border-radius:var(--radius);box-shadow:var(--shadow)}\n    .tab-content{display:none}\n    .tab-content.active{display:block}\n    .btn{\n      display:inline-flex;align-items:center;justify-content:center;gap:.5rem;\n      border-radius:12px;padding:.6rem 1rem;font-weight:600;\n      border:1px solid transparent;transition:.15s;user-select:none\n    }\n    .btn:focus{outline:2px solid #38bdf8;outline-offset:2px}\n    .btn-primary{background:var(--brand-primary);color:white}\n    .btn-primary:hover{filter:brightness(1.05)}\n    .btn-accent{background:var(--brand-accent);color:white}\n    .btn-accent:hover{filter:brightness(1.05)}\n    .btn-muted{background:transparent;border-color:var(--brand-border);color:var(--brand-text)}\n    .btn-muted:hover{background:rgba(148,163,184,.12)}\n    .btn-danger{background:var(--danger);color:white}\n    .btn-warning{background:var(--warning);color:#111827}\n    .pill{padding:.15rem .55rem;border-radius:999px;font-size:.75rem;font-weight:700}\n    .pill-ok{background:rgba(16,185,129,.14);color:#059669;border:1px solid rgba(16,185,129,.28)}\n    .pill-warn{background:rgba(245,158,11,.16);color:#b45309;border:1px solid rgba(245,158,11,.34)}\n    .pill-bad{background:rgba(220,38,38,.14);color:#b91c1c;border:1px solid rgba(220,38,38,.30)}\n    .pill-info{background:rgba(59,130,246,.14);color:#1d4ed8;border:1px solid rgba(59,130,246,.30)}\n    .toast{\n      position:fixed;right:18px;bottom:18px;z-index:9999;\n      padding:14px 16px;border-radius:14px;color:white;font-weight:700;\n      box-shadow:0 14px 40px rgba(0,0,0,.25);max-width:min(420px,calc(100vw - 40px))\n    }\n    .toast.success{background:var(--success)}\n    .toast.error{background:var(--danger)}\n    .toast.warning{background:var(--warning);color:#111827}\n    .toast.info{background:var(--info)}\n    .sr-only{\n      position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0\n    }\n    .admin-badge{\n      position:fixed;left:14px;bottom:14px;z-index:9999;\n      background:var(--danger);color:white;font-weight:800;font-size:12px;\n      padding:6px 10px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25)\n    }"
+        }
+      ],
+      "text": ":root{\n      --brand-primary:#1e40af;\n      --brand-accent:#10b981;\n      --brand-bg:#f8fafc;\n      --brand-text:#0f172a;\n      --brand-muted:#475569;\n      --brand-card:#ffffff;\n      --brand-border:#e2e8f0;\n      --danger:#dc2626;\n      --warning:#f59e0b;\n      --info:#3b82f6;\n      --success:#16a34a;\n      --shadow:0 10px 30px rgba(0,0,0,.08);\n      --radius:16px;\n    }\n    body.dark{\n      --brand-bg:#0b1220;\n      --brand-text:#e5e7eb;\n      --brand-muted:#94a3b8;\n      --brand-card:#0f172a;\n      --brand-border:#1f2a44;\n      --shadow:0 12px 40px rgba(0,0,0,.35);\n    }\n    html,body{height:100%}\n    body{background:var(--brand-bg);color:var(--brand-text)}\n    .card{background:var(--brand-card);border:1px solid var(--brand-border);border-radius:var(--radius);box-shadow:var(--shadow)}\n    .tab-content{display:none}\n    .tab-content.active{display:block}\n    .btn{\n      display:inline-flex;align-items:center;justify-content:center;gap:.5rem;\n      border-radius:12px;padding:.6rem 1rem;font-weight:600;\n      border:1px solid transparent;transition:.15s;user-select:none\n    }\n    .btn:focus{outline:2px solid #38bdf8;outline-offset:2px}\n    .btn-primary{background:var(--brand-primary);color:white}\n    .btn-primary:hover{filter:brightness(1.05)}\n    .btn-accent{background:var(--brand-accent);color:white}\n    .btn-accent:hover{filter:brightness(1.05)}\n    .btn-muted{background:transparent;border-color:var(--brand-border);color:var(--brand-text)}\n    .btn-muted:hover{background:rgba(148,163,184,.12)}\n    .btn-danger{background:var(--danger);color:white}\n    .btn-warning{background:var(--warning);color:#111827}\n    .pill{padding:.15rem .55rem;border-radius:999px;font-size:.75rem;font-weight:700}\n    .pill-ok{background:rgba(16,185,129,.14);color:#059669;border:1px solid rgba(16,185,129,.28)}\n    .pill-warn{background:rgba(245,158,11,.16);color:#b45309;border:1px solid rgba(245,158,11,.34)}\n    .pill-bad{background:rgba(220,38,38,.14);color:#b91c1c;border:1px solid rgba(220,38,38,.30)}\n    .pill-info{background:rgba(59,130,246,.14);color:#1d4ed8;border:1px solid rgba(59,130,246,.30)}\n    .toast{\n      position:fixed;right:18px;bottom:18px;z-index:9999;\n      padding:14px 16px;border-radius:14px;color:white;font-weight:700;\n      box-shadow:0 14px 40px rgba(0,0,0,.25);max-width:min(420px,calc(100vw - 40px))\n    }\n    .toast.success{background:var(--success)}\n    .toast.error{background:var(--danger)}\n    .toast.warning{background:var(--warning);color:#111827}\n    .toast.info{background:var(--info)}\n    .sr-only{\n      position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0\n    }\n    .admin-badge{\n      position:fixed;left:14px;bottom:14px;z-index:9999;\n      background:var(--danger);color:white;font-weight:800;font-size:12px;\n      padding:6px 10px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25)\n    }"
+    },
+    {
+      "node": "element",
+      "tag": "header",
+      "attr": {
+        "class": "w-full",
+        "style": "background:linear-gradient(135deg,var(--brand-primary),#0b3a75);color:white"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "max-w-6xl mx-auto px-5 py-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "min-w-0"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "text-2xl font-extrabold font-serif truncate"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Peer Reviewer Masterclass"
+                    }
+                  ],
+                  "text": "Peer Reviewer Masterclass"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "text-white/80 text-sm truncate"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Constructive scholarly peer review • Self-paced • Certificate eligible"
+                    }
+                  ],
+                  "text": "Constructive scholarly peer review • Self-paced • Certificate eligible"
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "flex items-center gap-3"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "bg-white/10 rounded-2xl px-4 py-2 text-right"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-[11px] text-white/80 font-semibold"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Overall Progress"
+                        }
+                      ],
+                      "text": "Overall Progress"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "id": "uiProgressPct",
+                        "class": "text-2xl font-black"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "0%"
+                        }
+                      ],
+                      "text": "0%"
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "button",
+                  "attr": {
+                    "class": "btn btn-muted",
+                    "style": "border-color:rgba(255,255,255,.25);color:white",
+                    "onclick": "App.toggleTheme()",
+                    "aria-label": "Toggle theme"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "🌗 Theme"
+                    }
+                  ],
+                  "text": "🌗 Theme"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "section",
+      "attr": {
+        "class": "max-w-6xl mx-auto px-5 mt-5"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "card p-4 sm:p-5"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex-1 min-w-0"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "h2",
+                      "attr": {
+                        "class": "text-lg font-extrabold"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Learner Profile"
+                        }
+                      ],
+                      "text": "Learner Profile"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "text-sm",
+                        "style": "color:var(--brand-muted)"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "This version runs on GitHub Pages with local saving. Email-based “login” is client-side. (Backend hooks included for later.)"
+                        }
+                      ],
+                      "text": "This version runs on GitHub Pages with local saving. Email-based “login” is client-side. (Backend hooks included for later.)"
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex flex-col sm:flex-row gap-2 sm:items-end"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "label",
+                          "attr": {
+                            "class": "text-xs font-bold",
+                            "for": "inpName"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Full name"
+                            }
+                          ],
+                          "text": "Full name"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "input",
+                          "attr": {
+                            "id": "inpName",
+                            "class": "w-full sm:w-64 mt-1 px-3 py-2 rounded-xl border",
+                            "style": "border-color:var(--brand-border);background:transparent",
+                            "placeholder": "Your name"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "label",
+                          "attr": {
+                            "class": "text-xs font-bold",
+                            "for": "inpEmail"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Email"
+                            }
+                          ],
+                          "text": "Email"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "input",
+                          "attr": {
+                            "id": "inpEmail",
+                            "class": "w-full sm:w-72 mt-1 px-3 py-2 rounded-xl border",
+                            "style": "border-color:var(--brand-border);background:transparent",
+                            "placeholder": "you@example.org"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "button",
+                      "attr": {
+                        "class": "btn btn-accent",
+                        "onclick": "App.login()",
+                        "aria-label": "Save learner profile"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "🔐 Continue"
+                        }
+                      ],
+                      "text": "🔐 Continue"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex-1"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-sm font-bold"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Progress"
+                        }
+                      ],
+                      "text": "Progress"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "mt-2 w-full rounded-full overflow-hidden",
+                        "style": "height:12px;background:rgba(148,163,184,.25)"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "id": "uiProgressBar",
+                            "style": "height:12px;width:0%;background:var(--brand-accent)"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "id": "uiProgressText",
+                        "class": "mt-1 text-xs font-semibold",
+                        "style": "color:var(--brand-muted)"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "0 of 0 exams passed"
+                        }
+                      ],
+                      "text": "0 of 0 exams passed"
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex flex-wrap items-center gap-2"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "button",
+                      "attr": {
+                        "class": "btn btn-muted",
+                        "onclick": "App.exportJSON()",
+                        "aria-label": "Export JSON"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "⬇️ Export JSON"
+                        }
+                      ],
+                      "text": "⬇️ Export JSON"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "button",
+                      "attr": {
+                        "class": "btn btn-muted",
+                        "onclick": "App.exportCSV()",
+                        "aria-label": "Export CSV"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "⬇️ Export CSV"
+                        }
+                      ],
+                      "text": "⬇️ Export CSV"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "button",
+                      "attr": {
+                        "class": "btn btn-danger",
+                        "onclick": "App.resetAll()",
+                        "aria-label": "Reset everything"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "♻️ Reset"
+                        }
+                      ],
+                      "text": "♻️ Reset"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "mt-3 text-xs",
+                "style": "color:var(--brand-muted)"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "strong",
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "User ID:"
+                    }
+                  ],
+                  "text": "User ID:"
+                },
+                {
+                  "node": "element",
+                  "tag": "span",
+                  "attr": {
+                    "id": "uiUserId"
+                  }
+                },
+                {
+                  "node": "element",
+                  "tag": "span",
+                  "attr": {
+                    "class": "mx-2"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "•"
+                    }
+                  ],
+                  "text": "•"
+                },
+                {
+                  "node": "element",
+                  "tag": "strong",
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Device-only save:"
+                    }
+                  ],
+                  "text": "Device-only save:"
+                },
+                {
+                  "node": "text",
+                  "text": "localStorage"
+                },
+                {
+                  "node": "element",
+                  "tag": "span",
+                  "attr": {
+                    "class": "mx-2"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "•"
+                    }
+                  ],
+                  "text": "•"
+                },
+                {
+                  "node": "element",
+                  "tag": "strong",
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "SCORM hooks:"
+                    }
+                  ],
+                  "text": "SCORM hooks:"
+                },
+                {
+                  "node": "text",
+                  "text": "included"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "nav",
+      "attr": {
+        "class": "max-w-6xl mx-auto px-5 mt-4"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "card p-2 flex flex-wrap gap-2",
+            "role": "navigation",
+            "aria-label": "Course navigation"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "button",
+              "attr": {
+                "class": "btn btn-primary",
+                "data-tab": "modules",
+                "onclick": "App.showTab('modules')"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "📚 Modules"
+                }
+              ],
+              "text": "📚 Modules"
+            },
+            {
+              "node": "element",
+              "tag": "button",
+              "attr": {
+                "class": "btn btn-muted",
+                "data-tab": "dashboard",
+                "onclick": "App.showTab('dashboard')"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "📊 Dashboard"
+                }
+              ],
+              "text": "📊 Dashboard"
+            },
+            {
+              "node": "element",
+              "tag": "button",
+              "attr": {
+                "class": "btn btn-muted",
+                "data-tab": "analytics",
+                "onclick": "App.showTab('analytics')"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "📈 Analytics"
+                }
+              ],
+              "text": "📈 Analytics"
+            },
+            {
+              "node": "element",
+              "tag": "button",
+              "attr": {
+                "class": "btn btn-muted",
+                "data-tab": "certificate",
+                "onclick": "App.showTab('certificate')"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "🏆 Certificate"
+                }
+              ],
+              "text": "🏆 Certificate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "main",
+      "attr": {
+        "class": "max-w-6xl mx-auto px-5 py-5"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "section",
+          "attr": {
+            "id": "tab-modules",
+            "class": "tab-content active"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "card p-4 sm:p-6"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "h2",
+                          "attr": {
+                            "class": "text-xl font-extrabold"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Modules"
+                            }
+                          ],
+                          "text": "Modules"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "p",
+                          "attr": {
+                            "class": "text-sm",
+                            "style": "color:var(--brand-muted)"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Complete each module’s quiz, then pass the exam (≥ 67%). Time is tracked while a module is open."
+                            }
+                          ],
+                          "text": "Complete each module’s quiz, then pass the exam (≥ 67%). Time is tracked while a module is open."
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex items-center gap-2"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "label",
+                          "attr": {
+                            "class": "sr-only",
+                            "for": "inpSearch"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Search modules"
+                            }
+                          ],
+                          "text": "Search modules"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "input",
+                          "attr": {
+                            "id": "inpSearch",
+                            "class": "px-3 py-2 rounded-xl border",
+                            "style": "border-color:var(--brand-border);background:transparent",
+                            "placeholder": "Search modules…"
+                          }
+                        },
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "class": "btn btn-muted",
+                            "onclick": "App.collapseAll()"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Collapse all"
+                            }
+                          ],
+                          "text": "Collapse all"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "modulesContainer",
+                    "class": "mt-4 space-y-4"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "section",
+          "attr": {
+            "id": "tab-dashboard",
+            "class": "tab-content"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "card p-4 sm:p-6"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "h2",
+                  "attr": {
+                    "class": "text-xl font-extrabold"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Dashboard"
+                    }
+                  ],
+                  "text": "Dashboard"
+                },
+                {
+                  "node": "element",
+                  "tag": "p",
+                  "attr": {
+                    "class": "text-sm",
+                    "style": "color:var(--brand-muted)"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Your completion status, best scores, and time spent."
+                    }
+                  ],
+                  "text": "Your completion status, best scores, and time spent."
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "dashboardList",
+                    "class": "mt-4 space-y-2"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "section",
+          "attr": {
+            "id": "tab-analytics",
+            "class": "tab-content"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "card p-4 sm:p-6"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "h2",
+                          "attr": {
+                            "class": "text-xl font-extrabold"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Analytics"
+                            }
+                          ],
+                          "text": "Analytics"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "p",
+                          "attr": {
+                            "class": "text-sm",
+                            "style": "color:var(--brand-muted)"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Charts are client-side (per-learner). Admin mode can export “class” reports from locally stored learners."
+                            }
+                          ],
+                          "text": "Charts are client-side (per-learner). Admin mode can export “class” reports from locally stored learners."
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex gap-2 flex-wrap"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "class": "btn btn-muted",
+                            "onclick": "App.refreshCharts()"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "🔄 Refresh charts"
+                            }
+                          ],
+                          "text": "🔄 Refresh charts"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "class": "btn btn-muted",
+                            "onclick": "App.exportAnalytics()"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "⬇️ Export analytics"
+                            }
+                          ],
+                          "text": "⬇️ Export analytics"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "grid md:grid-cols-2 gap-4 mt-4"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "card p-4"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "font-extrabold mb-2"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Completion by module"
+                            }
+                          ],
+                          "text": "Completion by module"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "canvas",
+                          "attr": {
+                            "id": "chartCompletion",
+                            "height": "160"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "card p-4"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "font-extrabold mb-2"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Time spent (minutes)"
+                            }
+                          ],
+                          "text": "Time spent (minutes)"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "canvas",
+                          "attr": {
+                            "id": "chartTime",
+                            "height": "160"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "card p-4 mt-4"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "font-extrabold mb-2"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Recent events"
+                        }
+                      ],
+                      "text": "Recent events"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "ul",
+                      "attr": {
+                        "id": "eventsList",
+                        "class": "text-sm space-y-1",
+                        "style": "color:var(--brand-muted)"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "section",
+          "attr": {
+            "id": "tab-certificate",
+            "class": "tab-content"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "card p-6 text-center"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "certLocked"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-6xl mb-2"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "🔒"
+                        }
+                      ],
+                      "text": "🔒"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-xl font-extrabold"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Certificate Locked"
+                        }
+                      ],
+                      "text": "Certificate Locked"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "text-sm mt-2",
+                        "style": "color:var(--brand-muted)"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Pass"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "strong",
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "all module exams"
+                            }
+                          ],
+                          "text": "all module exams"
+                        },
+                        {
+                          "node": "text",
+                          "text": "to unlock."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "certUnlocked",
+                    "class": "hidden"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-6xl mb-2"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "🎉"
+                        }
+                      ],
+                      "text": "🎉"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-xl font-extrabold"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Certificate Ready"
+                        }
+                      ],
+                      "text": "Certificate Ready"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "text-sm mt-2",
+                        "style": "color:var(--brand-muted)"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Click below to generate a print‑quality PDF certificate."
+                        }
+                      ],
+                      "text": "Click below to generate a print‑quality PDF certificate."
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "mt-5 flex justify-center gap-2 flex-wrap"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "class": "btn btn-primary",
+                            "onclick": "App.downloadCertificate()"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "⬇️ Download Certificate (PDF)"
+                            }
+                          ],
+                          "text": "⬇️ Download Certificate (PDF)"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "class": "btn btn-muted",
+                            "onclick": "App.previewCertificate()"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "👁 Preview"
+                            }
+                          ],
+                          "text": "👁 Preview"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "text-xs mt-3",
+                        "style": "color:var(--brand-muted)"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Optional integrity rule (editable): require at least"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "strong",
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "1 minute per module"
+                            }
+                          ],
+                          "text": "1 minute per module"
+                        },
+                        {
+                          "node": "text",
+                          "text": "to unlock."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "div",
+      "attr": {
+        "id": "toastRoot",
+        "aria-live": "polite"
+      }
+    },
+    {
+      "node": "element",
+      "tag": "div",
+      "attr": {
+        "id": "certificateTemplate",
+        "style": "display:none;"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "style": "\n      width: 1120px; height: 780px; padding: 60px;\n      border: 14px solid #1e40af;\n      background: #ffffff;\n      font-family: 'Georgia', 'Times New Roman', serif;\n      color: #0f172a;\n      box-sizing: border-box;"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "style": "display:flex;justify-content:space-between;align-items:flex-start;"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "font-size:42px;font-weight:800;color:#1e40af;"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Certificate"
+                        }
+                      ],
+                      "text": "Certificate"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "font-size:18px;color:#334155;margin-top:8px;"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "of Completion"
+                        }
+                      ],
+                      "text": "of Completion"
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "text-align:right;font-family:system-ui,Arial;"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "font-weight:800;color:#1e40af;"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Peer Reviewer Masterclass"
+                        }
+                      ],
+                      "text": "Peer Reviewer Masterclass"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "font-size:12px;color:#475569;margin-top:4px;"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Issued:"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "span",
+                          "attr": {
+                            "id": "certDate"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "font-size:12px;color:#475569;"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Certificate ID:"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "span",
+                          "attr": {
+                            "id": "certId"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "style": "margin-top:60px;text-align:center;"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "font-size:16px;color:#475569;"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "This certifies that"
+                    }
+                  ],
+                  "text": "This certifies that"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "certName",
+                    "style": "font-size:44px;font-weight:800;margin:18px 0 10px 0;color:#0f172a;"
+                  }
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "font-size:16px;color:#475569;"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "has successfully completed the"
+                    }
+                  ],
+                  "text": "has successfully completed the"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "font-size:26px;font-weight:800;color:#1e40af;margin-top:14px;"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Peer Reviewer Masterclass"
+                    }
+                  ],
+                  "text": "Peer Reviewer Masterclass"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "font-size:14px;color:#475569;margin-top:18px;"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Completion requirement: Passed all module exams (≥ 67%)."
+                    }
+                  ],
+                  "text": "Completion requirement: Passed all module exams (≥ 67%)."
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "style": "display:flex;justify-content:space-between;align-items:flex-end;margin-top:80px;"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "width:44%;"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "border-top:2px solid #1e40af;padding-top:10px;font-family:system-ui,Arial;"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "style": "font-weight:800;"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Program Director"
+                            }
+                          ],
+                          "text": "Program Director"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "style": "font-size:12px;color:#475569;"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Peer Reviewer Masterclass"
+                            }
+                          ],
+                          "text": "Peer Reviewer Masterclass"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "style": "width:44%;text-align:right;"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "style": "border-top:2px solid #1e40af;padding-top:10px;font-family:system-ui,Arial;"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "style": "font-weight:800;"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Organization"
+                            }
+                          ],
+                          "text": "Organization"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "style": "font-size:12px;color:#475569;"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "The Journal of Child Life"
+                            }
+                          ],
+                          "text": "The Journal of Child Life"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "style": "margin-top:22px;text-align:center;font-family:system-ui,Arial;color:#64748b;font-size:11px;"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "This certificate is generated electronically. Keep for your records."
+                }
+              ],
+              "text": "This certificate is generated electronically. Keep for your records."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "div",
+      "attr": {
+        "id": "adminHost"
+      }
+    },
+    {
+      "node": "element",
+      "tag": "script",
+      "child": [
+        {
+          "node": "text",
+          "text": "/* =========================================================\n   PEER REVIEWER MASTERCLASS — SINGLE FILE BUILD\n   Features:\n   - Email-based “login” (client-side), per-user IDs\n   - Quizzes + Exams per module (pass threshold)\n   - Time spent per module\n   - Local persistence (progress + analytics)\n   - Charts (Chart.js)\n   - Print-quality PDF certificates (html2pdf)\n   - Admin mode (whitelist/domain), multi-learner mgmt\n   - Grading reports (CSV/JSON)\n   - SCORM hooks (Canvas-ready stubs)\n   ========================================================= */\n\nconst App = (() => {\n  // ---------- CONFIG ----------\n  const PASS_THRESHOLD = 0.67;\n  const MIN_SECONDS_PER_MODULE_TO_UNLOCK = 60; // integrity rule (edit/disable)\n  const VERSION = \"2.0.0\";\n\n  // Admin rules (edit)\n  const ADMIN_EMAIL_WHITELIST = [\"admin@example.com\", \"instructor@yourorg.edu\"];\n  const ADMIN_DOMAIN_WHITELIST = [\"@yourorg.edu\"];\n\n  // Storage master keys\n  const KEY_USER_MAP = \"prm_user_map_v1\";         // email -> uid\n  const KEY_CURRENT_UID = \"prm_current_uid_v1\";\n  const KEY_LEARNERS_REGISTRY = \"prm_learners_registry_v1\"; // email -> {uid,name,email,lastActive}\n  const KEY_THEME = \"prm_theme_v1\";\n  const KEY_VERSION = \"prm_version_v1\";\n  const KEY_ADMIN_ENABLED = \"prm_admin_enabled_v1\";\n\n  // Per-user keys (namespaced by uid)\n  const kProgress = (uid) => `prm_progress_${uid}`;\n  const kAnalytics = (uid) => `prm_analytics_${uid}`;\n  const kProfile = (uid) => `prm_profile_${uid}`;\n\n  // ---------- MODULE DATA ----------\n  // NOTE: Expand this array to include your full 21 modules question bank.\n  // This build supports large datasets; keep questions in this structure.\n  const MODULES = [\n    {\n      id: \"m1\",\n      title: \"Introduction to Peer Review\",\n      topics: [\"Ethics\", \"Confidentiality\", \"Responsibilities\"],\n      quiz: [\n        { q: \"Before accepting a review, you should:\", a: [\"Start immediately\", \"Disclose conflicts of interest and assess feasibility\", \"Ask for payment\"], c: 1 },\n        { q: \"Double-blind peer review protects:\", a: [\"Only reviewer anonymity\", \"Both reviewer and author anonymity\", \"Journal operations only\"], c: 1 }\n      ],\n      exam: [\n        { q: \"Ethical obligations include:\", a: [\"Confidentiality only\", \"Conflict disclosure only\", \"Both confidentiality and conflict disclosure\"], c: 2 }\n      ]\n    },\n    {\n      id: \"m2\",\n      title: \"Reviewing Abstracts\",\n      topics: [\"Structure\", \"Completeness\", \"Accuracy\"],\n      quiz: [\n        { q: \"An abstract should include:\", a: [\"Everything in paper\", \"Background, methods, results, conclusions\", \"Only results and conclusions\"], c: 1 }\n      ],\n      exam: [\n        { q: \"Primary purpose of an abstract is:\", a: [\"Summary for readers\", \"Replace reading manuscript\", \"Market research\"], c: 0 }\n      ]\n    },\n    {\n      id: \"m3\",\n      title: \"Methods Evaluation\",\n      topics: [\"Design\", \"Sample\", \"Ethics\"],\n      quiz: [\n        { q: \"Methods should enable:\", a: [\"Independent replication\", \"Only editor approval\", \"Shorter discussion\"], c: 0 }\n      ],\n      exam: [\n        { q: \"Study design should match:\", a: [\"Research question\", \"Author preference\", \"Budget constraints\"], c: 0 }\n      ]\n    }\n  ];\n\n  // ---------- STATE ----------\n  let uid = null;\n  let userMap = readJSON(KEY_USER_MAP, {});\n  let registry = readJSON(KEY_LEARNERS_REGISTRY, {});\n  let profile = null;\n  let progress = null;\n  let analytics = null;\n  let adminMode = false;\n\n  // Active module timer\n  let activeModuleId = null;\n  let timerHandle = null;\n\n  // Charts\n  let chartCompletion = null;\n  let chartTime = null;\n\n  // ---------- UTIL ----------\n  function readJSON(key, fallback) {\n    try { return JSON.parse(localStorage.getItem(key) || JSON.stringify(fallback)); }\n    catch { return fallback; }\n  }\n  function writeJSON(key, value) {\n    localStorage.setItem(key, JSON.stringify(value));\n  }\n\n  function toast(message, type=\"info\") {\n    const root = document.getElementById(\"toastRoot\");\n    const t = document.createElement(\"div\");\n    t.className = `toast ${type}`;\n    t.textContent = message;\n    root.appendChild(t);\n    setTimeout(() => t.remove(), 3200);\n  }\n\n  function safeText(elId, value) {\n    const el = document.getElementById(elId);\n    if (el) el.textContent = value;\n  }\n\n  function normalizeEmail(email) {\n    return (email || \"\").trim().toLowerCase();\n  }\n\n  function nowISO() { return new Date().toISOString(); }\n\n  function computePercentComplete() {\n    const total = MODULES.length;\n    const passed = MODULES.filter(m => progress[m.id]?.examPassed).length;\n    return { total, passed, pct: total ? Math.round((passed/total)*100) : 0 };\n  }\n\n  function allExamsPassed() {\n    return MODULES.every(m => !!progress[m.id]?.examPassed);\n  }\n\n  function integrityTimeOK() {\n    return MODULES.every(m => (progress[m.id]?.timeSec || 0) >= MIN_SECONDS_PER_MODULE_TO_UNLOCK);\n  }\n\n  function ensureProgressDefaults() {\n    for (const m of MODULES) {\n      if (!progress[m.id]) {\n        progress[m.id] = {\n          quizAttempts: 0,\n          quizBest: 0,\n          quizPassed: false,\n          examAttempts: 0,\n          examBest: 0,\n          examPassed: false,\n          timeSec: 0,\n          lastOpenedAt: null,\n          lastUpdatedAt: null\n        };\n      }\n    }\n  }\n\n  function logEvent(event, data={}) {\n    analytics.push({ time: nowISO(), event, data });\n    writeJSON(kAnalytics(uid), analytics);\n  }\n\n  // ---------- LOGIN / USER ID ----------\n  function getOrCreateUidForEmail(email) {\n    const e = normalizeEmail(email);\n    if (!e) return null;\n    if (userMap[e]) return userMap[e];\n    const newUid = crypto.randomUUID();\n    userMap[e] = newUid;\n    writeJSON(KEY_USER_MAP, userMap);\n    return newUid;\n  }\n\n  function getCurrentUid() {\n    return localStorage.getItem(KEY_CURRENT_UID);\n  }\n\n  function setCurrentUid(newUid) {\n    uid = newUid;\n    localStorage.setItem(KEY_CURRENT_UID, newUid);\n  }\n\n  function loadUser(uidToLoad) {\n    uid = uidToLoad;\n    profile = readJSON(kProfile(uid), { name:\"\", email:\"\", uid });\n    progress = readJSON(kProgress(uid), {});\n    analytics = readJSON(kAnalytics(uid), []);\n    ensureProgressDefaults();\n\n    // Write back defaults if new\n    writeJSON(kProfile(uid), profile);\n    writeJSON(kProgress(uid), progress);\n    writeJSON(kAnalytics(uid), analytics);\n\n    // UI fill\n    document.getElementById(\"inpName\").value = profile.name || \"\";\n    document.getElementById(\"inpEmail\").value = profile.email || \"\";\n\n    safeText(\"uiUserId\", uid);\n\n    // Register in multi-learner registry\n    if (profile.email) {\n      registry[profile.email] = {\n        uid,\n        name: profile.name || \"Unnamed\",\n        email: profile.email,\n        lastActive: nowISO()\n      };\n      writeJSON(KEY_LEARNERS_REGISTRY, registry);\n    }\n\n    renderAll();\n  }\n\n  function login() {\n    const name = (document.getElementById(\"inpName\").value || \"\").trim();\n    const email = normalizeEmail(document.getElementById(\"inpEmail\").value);\n\n    if (!email) {\n      toast(\"Please enter an email.\", \"warning\");\n      return;\n    }\n    const newUid = getOrCreateUidForEmail(email);\n    setCurrentUid(newUid);\n\n    // load & save profile\n    profile = readJSON(kProfile(newUid), { name:\"\", email:\"\", uid:newUid });\n    profile.name = name || profile.name || \"\";\n    profile.email = email;\n    writeJSON(kProfile(newUid), profile);\n\n    // initialize progress/analytics\n    progress = readJSON(kProgress(newUid), {});\n    analytics = readJSON(kAnalytics(newUid), []);\n    ensureProgressDefaults();\n    writeJSON(kProgress(newUid), progress);\n    writeJSON(kAnalytics(newUid), analytics);\n\n    // update registry\n    registry[email] = { uid:newUid, name: profile.name || \"Unnamed\", email, lastActive: nowISO() };\n    writeJSON(KEY_LEARNERS_REGISTRY, registry);\n\n    logEvent(\"login\", { email });\n\n    toast(\"Profile saved. Welcome!\", \"success\");\n    renderAll();\n  }\n\n  // ---------- MODULE TIMER ----------\n  function startModuleTimer(moduleId) {\n    if (activeModuleId === moduleId) return;\n    stopModuleTimer();\n\n    activeModuleId = moduleId;\n    progress[moduleId].lastOpenedAt = nowISO();\n    writeJSON(kProgress(uid), progress);\n\n    timerHandle = setInterval(() => {\n      if (!activeModuleId) return;\n      progress[activeModuleId].timeSec = (progress[activeModuleId].timeSec || 0) + 1;\n      progress[activeModuleId].lastUpdatedAt = nowISO();\n      writeJSON(kProgress(uid), progress);\n\n      // Update time labels live\n      const lbl = document.querySelector(`[data-time-label=\"${activeModuleId}\"]`);\n      if (lbl) lbl.textContent = formatTime(progress[activeModuleId].timeSec);\n\n      // Update progress display\n      updateProgressUI(false);\n    }, 1000);\n  }\n\n  function stopModuleTimer() {\n    if (timerHandle) clearInterval(timerHandle);\n    timerHandle = null;\n    activeModuleId = null;\n  }\n\n  function formatTime(sec) {\n    sec = Math.max(0, Math.floor(sec || 0));\n    const m = Math.floor(sec / 60);\n    const s = sec % 60;\n    if (m <= 0) return `${s}s`;\n    return `${m}m ${s}s`;\n  }\n\n  // ---------- QUIZ/EXAM LOGIC ----------\n  function computeScore(answers, questions) {\n    let correct = 0;\n    for (let i=0;i<questions.length;i++){\n      if (answers[i] === questions[i].c) correct++;\n    }\n    return Math.round((correct / questions.length) * 100);\n  }\n\n  function submitAssessment(moduleId, type) {\n    const m = MODULES.find(x => x.id === moduleId);\n    if (!m) return;\n\n    const questions = m[type];\n    const answers = [];\n    for (let i=0;i<questions.length;i++){\n      const sel = document.querySelector(`input[name=\"${type}-${moduleId}-${i}\"]:checked`);\n      answers[i] = sel ? Number(sel.value) : null;\n    }\n\n    if (answers.some(a => a === null)) {\n      toast(\"Please answer all questions.\", \"warning\");\n      logEvent(\"assessment_incomplete\", { moduleId, type });\n      return;\n    }\n\n    const score = computeScore(answers, questions);\n    const passed = score >= Math.round(PASS_THRESHOLD*100);\n\n    const p = progress[moduleId];\n    if (type === \"quiz\") {\n      p.quizAttempts += 1;\n      p.quizBest = Math.max(p.quizBest || 0, score);\n      p.quizPassed = passed;\n      logEvent(\"quiz_submitted\", { moduleId, score, passed });\n    } else {\n      // exam\n      if (!p.quizPassed) {\n        toast(\"Complete the quiz first.\", \"warning\");\n        return;\n      }\n      p.examAttempts += 1;\n      p.examBest = Math.max(p.examBest || 0, score);\n      p.examPassed = passed;\n      logEvent(\"exam_submitted\", { moduleId, score, passed });\n\n      // SCORM stub completion hook per module (optional)\n      scormSetScore(score);\n      if (passed) scormMarkCompleted();\n    }\n\n    writeJSON(kProgress(uid), progress);\n\n    toast(passed ? `${type.toUpperCase()} passed (${score}%)` : `${type.toUpperCase()} failed (${score}%)`, passed ? \"success\" : \"error\");\n\n    renderAll();\n  }\n\n  function resetModuleAssessment(moduleId, type) {\n    const p = progress[moduleId];\n    if (type === \"quiz\") {\n      p.quizPassed = false;\n      p.quizBest = 0;\n      p.quizAttempts = 0;\n      // Also lock exam again\n      p.examPassed = false;\n      p.examBest = 0;\n      p.examAttempts = 0;\n      logEvent(\"quiz_reset\", { moduleId });\n    } else {\n      p.examPassed = false;\n      p.examBest = 0;\n      p.examAttempts = 0;\n      logEvent(\"exam_reset\", { moduleId });\n    }\n    writeJSON(kProgress(uid), progress);\n    renderAll();\n  }\n\n  // ---------- UI RENDER ----------\n  function renderModules(filter=\"\") {\n    const container = document.getElementById(\"modulesContainer\");\n    container.innerHTML = \"\";\n\n    const q = (filter || \"\").trim().toLowerCase();\n    const filtered = MODULES.filter(m =>\n      !q ||\n      m.title.toLowerCase().includes(q) ||\n      (m.topics || []).some(t => t.toLowerCase().includes(q))\n    );\n\n    filtered.forEach((m, idx) => {\n      const p = progress[m.id];\n      const badge = p.examPassed ? {t:\"Exam Passed\", cls:\"pill pill-ok\"} :\n                    p.quizPassed ? {t:\"Quiz Passed\", cls:\"pill pill-info\"} :\n                    p.quizAttempts ? {t:`Quiz best ${p.quizBest}%`, cls:\"pill pill-warn\"} :\n                    {t:\"Not started\", cls:\"pill pill-bad\"};\n\n      const card = document.createElement(\"div\");\n      card.className = \"card p-4 sm:p-5\";\n      card.innerHTML = `\n        <button class=\"w-full text-left\" data-toggle=\"${m.id}\" aria-expanded=\"false\">\n          <div class=\"flex items-start justify-between gap-3\">\n            <div class=\"min-w-0\">\n              <div class=\"font-extrabold text-lg\">${m.title}</div>\n              <div class=\"text-sm mt-1\" style=\"color:var(--brand-muted)\">${(m.topics||[]).join(\" • \")}</div>\n              <div class=\"text-xs mt-2\" style=\"color:var(--brand-muted)\">\n                Time spent: <strong data-time-label=\"${m.id}\">${formatTime(p.timeSec)}</strong>\n                <span class=\"mx-2\">•</span>\n                Quiz best: <strong>${p.quizBest || 0}%</strong>\n                <span class=\"mx-2\">•</span>\n                Exam best: <strong>${p.examBest || 0}%</strong>\n              </div>\n            </div>\n            <div class=\"flex items-center gap-3\">\n              <span class=\"${badge.cls}\">${badge.t}</span>\n              <span aria-hidden=\"true\" class=\"text-xl\">▾</span>\n            </div>\n          </div>\n        </button>\n\n        <div id=\"content-${m.id}\" class=\"mt-4 hidden\">\n          <div class=\"flex flex-wrap gap-2 mb-3\">\n            <button class=\"btn btn-muted\" onclick=\"App.openModule('${m.id}')\">⏱ Start/Resume Timer</button>\n            <button class=\"btn btn-muted\" onclick=\"App.stopTimer()\">⏸ Stop Timer</button>\n          </div>\n\n          <div class=\"grid md:grid-cols-2 gap-4\">\n            <div class=\"card p-4\">\n              <div class=\"font-extrabold mb-2\">Quiz (pass ≥ ${Math.round(PASS_THRESHOLD*100)}%)</div>\n              ${renderQuestions(m, \"quiz\", p.quizPassed)}\n              <div class=\"flex gap-2 flex-wrap mt-3\">\n                <button class=\"btn btn-primary\" onclick=\"App.submit('${m.id}','quiz')\">Submit Quiz</button>\n                <button class=\"btn btn-muted\" onclick=\"App.resetAssessment('${m.id}','quiz')\">Reset Quiz</button>\n              </div>\n              <div class=\"text-xs mt-2\" style=\"color:var(--brand-muted)\">Attempts: ${p.quizAttempts} • Best: ${p.quizBest}%</div>\n            </div>\n\n            <div class=\"card p-4\">\n              <div class=\"font-extrabold mb-2\">Exam (locked until quiz passed)</div>\n              ${p.quizPassed ? renderQuestions(m, \"exam\", p.examPassed) : `<div class=\"text-sm\" style=\"color:var(--brand-muted)\"><span class=\"pill pill-warn\">Locked</span> Complete the quiz first.</div>`}\n              <div class=\"flex gap-2 flex-wrap mt-3\">\n                <button class=\"btn btn-accent\" onclick=\"App.submit('${m.id}','exam')\" ${p.quizPassed ? \"\" : \"disabled\"}>Submit Exam</button>\n                <button class=\"btn btn-muted\" onclick=\"App.resetAssessment('${m.id}','exam')\" ${p.quizPassed ? \"\" : \"disabled\"}>Reset Exam</button>\n              </div>\n              <div class=\"text-xs mt-2\" style=\"color:var(--brand-muted)\">Attempts: ${p.examAttempts} • Best: ${p.examBest}%</div>\n            </div>\n          </div>\n        </div>\n      `;\n\n      container.appendChild(card);\n\n      // Toggle handler\n      const toggleBtn = card.querySelector(`[data-toggle=\"${m.id}\"]`);\n      toggleBtn.addEventListener(\"click\", () => {\n        const content = document.getElementById(`content-${m.id}`);\n        const expanded = toggleBtn.getAttribute(\"aria-expanded\") === \"true\";\n        toggleBtn.setAttribute(\"aria-expanded\", String(!expanded));\n        content.classList.toggle(\"hidden\");\n\n        // Timer start on open (optional)\n        if (!expanded) startModuleTimer(m.id);\n        else stopModuleTimer();\n      });\n    });\n  }\n\n  function renderQuestions(m, type, disable) {\n    const questions = m[type];\n    return questions.map((q, i) => `\n      <fieldset class=\"mt-2\">\n        <legend class=\"text-sm font-bold\">${type.toUpperCase()} Q${i+1}. <span class=\"font-normal\">${escapeHtml(q.q)}</span></legend>\n        <div class=\"mt-2 space-y-1\">\n          ${q.a.map((ans, j) => `\n            <label class=\"flex items-start gap-2 text-sm\">\n              <input ${disable ? \"disabled\" : \"\"} type=\"radio\" name=\"${type}-${m.id}-${i}\" value=\"${j}\" class=\"mt-1\" />\n              <span>${escapeHtml(ans)}</span>\n            </label>\n          `).join(\"\")}\n        </div>\n      </fieldset>\n    `).join(\"\");\n  }\n\n  function escapeHtml(s){\n    return String(s)\n      .replaceAll(\"&\",\"&amp;\")\n      .replaceAll(\"<\",\"&lt;\")\n      .replaceAll(\">\",\"&gt;\")\n      .replaceAll('\"',\"&quot;\")\n      .replaceAll(\"'\",\"&#039;\");\n  }\n\n  function renderDashboard() {\n    const list = document.getElementById(\"dashboardList\");\n    const { total, passed, pct } = computePercentComplete();\n    list.innerHTML = MODULES.map(m => {\n      const p = progress[m.id];\n      const status = p.examPassed ? \"✅ Exam passed\" :\n                     p.quizPassed ? \"🟦 Quiz passed (exam pending)\" :\n                     p.quizAttempts ? \"🟧 In progress\" : \"⬜ Not started\";\n      return `\n        <div class=\"card p-3 flex items-center justify-between gap-3\">\n          <div class=\"min-w-0\">\n            <div class=\"font-bold truncate\">${m.title}</div>\n            <div class=\"text-xs\" style=\"color:var(--brand-muted)\">Time: ${formatTime(p.timeSec)} • Quiz best: ${p.quizBest}% • Exam best: ${p.examBest}%</div>\n          </div>\n          <div class=\"text-sm font-bold\">${status}</div>\n        </div>\n      `;\n    }).join(\"\");\n  }\n\n  function renderEvents() {\n    const el = document.getElementById(\"eventsList\");\n    const recent = analytics.slice(-20).reverse();\n    el.innerHTML = recent.map(e => `\n      <li><span class=\"font-semibold\">${e.time.split(\"T\")[0]}</span> • ${e.event} • <span style=\"color:var(--brand-muted)\">${JSON.stringify(e.data || {})}</span></li>\n    `).join(\"\") || `<li>No events yet.</li>`;\n  }\n\n  function updateProgressUI(updateText=true) {\n    const { total, passed, pct } = computePercentComplete();\n    safeText(\"uiProgressPct\", `${pct}%`);\n    document.getElementById(\"uiProgressBar\").style.width = `${pct}%`;\n    safeText(\"uiProgressText\", `${passed} of ${total} exams passed`);\n\n    // Certificate logic\n    const unlocked = allExamsPassed() && integrityTimeOK();\n    document.getElementById(\"certLocked\").classList.toggle(\"hidden\", unlocked);\n    document.getElementById(\"certUnlocked\").classList.toggle(\"hidden\", !unlocked);\n  }\n\n  function refreshCharts() {\n    const labels = MODULES.map(m => m.title);\n    const completion = MODULES.map(m => progress[m.id]?.examPassed ? 1 : 0);\n    const timeMin = MODULES.map(m => Math.round((progress[m.id]?.timeSec || 0)/60*10)/10);\n\n    // Destroy existing\n    if (chartCompletion) chartCompletion.destroy();\n    if (chartTime) chartTime.destroy();\n\n    const ctxC = document.getElementById(\"chartCompletion\");\n    const ctxT = document.getElementById(\"chartTime\");\n\n    chartCompletion = new Chart(ctxC, {\n      type: \"bar\",\n      data: { labels, datasets: [{ label: \"Exam passed (1=yes)\", data: completion, backgroundColor: \"#10b981\" }] },\n      options: { responsive: true, scales: { y: { beginAtZero: true, ticks: { stepSize: 1, precision: 0 } } } }\n    });\n\n    chartTime = new Chart(ctxT, {\n      type: \"bar\",\n      data: { labels, datasets: [{ label: \"Minutes spent\", data: timeMin, backgroundColor: \"#3b82f6\" }] },\n      options: { responsive: true, scales: { y: { beginAtZero: true } } }\n    });\n\n    renderEvents();\n  }\n\n  function renderAll() {\n    ensureProgressDefaults();\n    updateProgressUI();\n    renderModules(document.getElementById(\"inpSearch\").value || \"\");\n    renderDashboard();\n    refreshCharts();\n    writeJSON(kProgress(uid), progress);\n    writeJSON(kAnalytics(uid), analytics);\n\n    // bump last active\n    if (profile?.email) {\n      registry[profile.email] = { uid, name: profile.name || \"Unnamed\", email: profile.email, lastActive: nowISO() };\n      writeJSON(KEY_LEARNERS_REGISTRY, registry);\n    }\n  }\n\n  // ---------- EXPORTS ----------\n  function exportJSON() {\n    const payload = { version: VERSION, uid, profile, progress, analytics, exportedAt: nowISO() };\n    downloadBlob(JSON.stringify(payload, null, 2), \"peer-reviewer-masterclass_progress.json\", \"application/json\");\n    toast(\"Exported JSON.\", \"success\");\n  }\n\n  function exportCSV() {\n    const rows = [];\n    rows.push([\"ModuleId\",\"ModuleTitle\",\"QuizPassed\",\"QuizBest\",\"QuizAttempts\",\"ExamPassed\",\"ExamBest\",\"ExamAttempts\",\"TimeSec\"].join(\",\"));\n    for (const m of MODULES) {\n      const p = progress[m.id];\n      rows.push([\n        m.id,\n        csvEscape(m.title),\n        p.quizPassed,\n        p.quizBest,\n        p.quizAttempts,\n        p.examPassed,\n        p.examBest,\n        p.examAttempts,\n        p.timeSec\n      ].join(\",\"));\n    }\n    downloadBlob(rows.join(\"\\n\"), \"peer-reviewer-masterclass_progress.csv\", \"text/csv\");\n    toast(\"Exported CSV.\", \"success\");\n  }\n\n  function exportAnalytics() {\n    downloadBlob(JSON.stringify(analytics, null, 2), \"peer-reviewer-masterclass_analytics.json\", \"application/json\");\n    toast(\"Exported analytics.\", \"success\");\n  }\n\n  function csvEscape(v) {\n    const s = String(v ?? \"\");\n    if (/[\",\\n]/.test(s)) return `\"${s.replaceAll('\"','\"\"')}\"`;\n    return s;\n  }\n\n  function downloadBlob(content, filename, mime) {\n    const blob = new Blob([content], { type: mime });\n    const a = document.createElement(\"a\");\n    a.href = URL.createObjectURL(blob);\n    a.download = filename;\n    a.click();\n    setTimeout(() => URL.revokeObjectURL(a.href), 1500);\n  }\n\n  // ---------- CERTIFICATE ----------\n  function certificateId() {\n    // stable-ish id for printing\n    const seed = `${uid}-${new Date().toISOString().slice(0,10)}`;\n    let hash = 0;\n    for (let i=0;i<seed.length;i++) hash = (hash*31 + seed.charCodeAt(i)) >>> 0;\n    return `PRM-${String(hash).padStart(10,\"0\")}`;\n  }\n\n  function fillCertificate() {\n    const name = (profile?.name || \"Learner\").trim() || \"Learner\";\n    document.getElementById(\"certName\").textContent = name;\n    document.getElementById(\"certDate\").textContent = new Date().toLocaleDateString();\n    document.getElementById(\"certId\").textContent = certificateId();\n  }\n\n  function previewCertificate() {\n    fillCertificate();\n    const html = document.getElementById(\"certificateTemplate\").innerHTML;\n    const w = window.open(\"\", \"_blank\");\n    if (!w) { toast(\"Popup blocked. Allow popups to preview.\", \"warning\"); return; }\n    w.document.write(`<html><head><title>Certificate Preview</title></head><body>${html}</body></html>`);\n    w.document.close();\n  }\n\n  function downloadCertificate() {\n    if (!allExamsPassed()) { toast(\"Finish all exams first.\", \"warning\"); return; }\n    if (!integrityTimeOK()) { toast(\"Time requirement not met yet.\", \"warning\"); return; }\n\n    fillCertificate();\n    logEvent(\"certificate_download\", { certId: certificateId() });\n\n    const el = document.getElementById(\"certificateTemplate\");\n    html2pdf().set({\n      filename: `Peer_Reviewer_Masterclass_Certificate_${(profile?.name||\"Learner\").replaceAll(\" \",\"_\")}.pdf`,\n      margin: 0,\n      html2canvas: { scale: 2, useCORS: true },\n      jsPDF: { unit: \"px\", format: [1120, 780], orientation: \"landscape\" }\n    }).from(el).save();\n  }\n\n  // ---------- ADMIN MODE + MULTI-LEARNER MANAGEMENT ----------\n  function detectAdmin() {\n    const email = normalizeEmail(profile?.email || \"\");\n    if (!email) return false;\n    if (ADMIN_EMAIL_WHITELIST.includes(email)) return true;\n    if (ADMIN_DOMAIN_WHITELIST.some(d => email.endsWith(d))) return true;\n    return false;\n  }\n\n  function initAdmin() {\n    adminMode = localStorage.getItem(KEY_ADMIN_ENABLED) === \"true\" || detectAdmin();\n    if (!adminMode) return;\n\n    document.body.insertAdjacentHTML(\"beforeend\", `<div class=\"admin-badge\">ADMIN MODE</div>`);\n    renderAdminPanel();\n  }\n\n  function renderAdminPanel() {\n    const host = document.getElementById(\"adminHost\");\n    host.innerHTML = \"\";\n\n    const panel = document.createElement(\"div\");\n    panel.className = \"card\";\n    panel.style.position = \"fixed\";\n    panel.style.top = \"14px\";\n    panel.style.left = \"14px\";\n    panel.style.zIndex = \"9999\";\n    panel.style.width = \"300px\";\n    panel.style.padding = \"12px\";\n    panel.innerHTML = `\n      <div class=\"font-extrabold mb-2\">👩‍🏫 Admin Panel</div>\n      <div class=\"text-xs mb-2\" style=\"color:var(--brand-muted)\">Client-side admin. For real security, move to Firebase roles later.</div>\n\n      <div class=\"flex flex-wrap gap-2\">\n        <button class=\"btn btn-muted\" onclick=\"App.adminListLearners()\">👥 Learners</button>\n        <button class=\"btn btn-muted\" onclick=\"App.adminExportGradesCSV()\">📊 CSV</button>\n        <button class=\"btn btn-muted\" onclick=\"App.adminExportGradesJSON()\">📄 JSON</button>\n        <button class=\"btn btn-warning\" onclick=\"App.adminUnlockCurrent()\">🔓 Unlock</button>\n        <button class=\"btn btn-danger\" onclick=\"App.adminResetCurrent()\">♻️ Reset</button>\n      </div>\n\n      <div class=\"mt-3 text-xs font-bold\">Switch learner (email)</div>\n      <input id=\"adminSwitchEmail\" class=\"mt-1 w-full px-3 py-2 rounded-xl border\" style=\"border-color:var(--brand-border);background:transparent\" placeholder=\"learner@example.org\" />\n      <button class=\"btn btn-primary mt-2 w-full\" onclick=\"App.adminSwitch()\">Switch</button>\n\n      <button class=\"btn btn-muted mt-2 w-full\" onclick=\"App.adminExit()\">Exit admin</button>\n    `;\n    host.appendChild(panel);\n  }\n\n  function adminExit() {\n    localStorage.removeItem(KEY_ADMIN_ENABLED);\n    location.reload();\n  }\n\n  function adminListLearners() {\n    const entries = Object.values(registry);\n    const msg = entries.length\n      ? entries.map(l => `${l.name} • ${l.email} • last: ${l.lastActive}`).join(\"\\n\")\n      : \"No learners registered on this device/browser.\";\n    alert(msg);\n  }\n\n  function adminSwitch() {\n    const email = normalizeEmail(document.getElementById(\"adminSwitchEmail\").value);\n    const entry = registry[email];\n    if (!entry) { alert(\"Learner not found in local registry on this device.\"); return; }\n    setCurrentUid(entry.uid);\n    loadUser(entry.uid);\n    toast(`Switched to ${entry.name}`, \"info\");\n  }\n\n  function adminUnlockCurrent() {\n    for (const m of MODULES) {\n      progress[m.id].quizPassed = true;\n      progress[m.id].quizBest = Math.max(progress[m.id].quizBest, 100);\n      progress[m.id].examPassed = true;\n      progress[m.id].examBest = Math.max(progress[m.id].examBest, 100);\n      progress[m.id].timeSec = Math.max(progress[m.id].timeSec, MIN_SECONDS_PER_MODULE_TO_UNLOCK);\n    }\n    writeJSON(kProgress(uid), progress);\n    logEvent(\"admin_unlock\", { uid });\n    renderAll();\n    alert(\"Unlocked all modules for current learner.\");\n  }\n\n  function adminResetCurrent() {\n    if (!confirm(\"Reset current learner progress & analytics?\")) return;\n    writeJSON(kProgress(uid), {});\n    writeJSON(kAnalytics(uid), []);\n    progress = {};\n    analytics = [];\n    ensureProgressDefaults();\n    renderAll();\n    alert(\"Current learner reset.\");\n  }\n\n  function adminExportGradesJSON() {\n    const report = buildGradingReport();\n    downloadBlob(JSON.stringify(report, null, 2), \"grading-report.json\", \"application/json\");\n  }\n\n  function adminExportGradesCSV() {\n    const report = buildGradingReport();\n    const rows = [];\n    rows.push([\"Learner\",\"Email\",\"Module\",\"QuizPassed\",\"QuizBest\",\"ExamPassed\",\"ExamBest\",\"TimeSec\"].join(\",\"));\n    for (const r of report.rows) {\n      rows.push([\n        csvEscape(r.name),\n        csvEscape(r.email),\n        csvEscape(r.module),\n        r.quizPassed,\n        r.quizBest,\n        r.examPassed,\n        r.examBest,\n        r.timeSec\n      ].join(\",\"));\n    }\n    downloadBlob(rows.join(\"\\n\"), \"grading-report.csv\", \"text/csv\");\n  }\n\n  function buildGradingReport() {\n    const rows = [];\n    const learners = Object.values(registry);\n\n    for (const L of learners) {\n      const p = readJSON(kProgress(L.uid), {});\n      // ensure module keys\n      for (const m of MODULES) {\n        const mp = p[m.id] || {};\n        rows.push({\n          name: L.name || \"Unnamed\",\n          email: L.email,\n          module: m.title,\n          quizPassed: !!mp.quizPassed,\n          quizBest: mp.quizBest || 0,\n          examPassed: !!mp.examPassed,\n          examBest: mp.examBest || 0,\n          timeSec: mp.timeSec || 0\n        });\n      }\n    }\n    return { generatedAt: nowISO(), moduleCount: MODULES.length, learnerCount: learners.length, rows };\n  }\n\n  // ---------- SCORM STUBS (Canvas / Blackboard) ----------\n  function scormApi() {\n    // Common SCORM API handles\n    return window.API || window.API_1484_11 || null;\n  }\n  function scormInit() {\n    const api = scormApi();\n    try {\n      if (!api) return false;\n      if (api.LMSInitialize) return api.LMSInitialize(\"\") === \"true\";\n      if (api.Initialize) return api.Initialize(\"\") === \"true\";\n      return false;\n    } catch { return false; }\n  }\n  function scormMarkCompleted() {\n    const api = scormApi();\n    try {\n      if (!api) return;\n      if (api.LMSSetValue) api.LMSSetValue(\"cmi.core.lesson_status\",\"completed\");\n      if (api.SetValue) api.SetValue(\"cmi.completion_status\",\"completed\");\n      if (api.LMSCommit) api.LMSCommit(\"\");\n      if (api.Commit) api.Commit(\"\");\n    } catch {}\n  }\n  function scormSetScore(score) {\n    const api = scormApi();\n    try {\n      if (!api) return;\n      if (api.LMSSetValue) api.LMSSetValue(\"cmi.core.score.raw\", String(score));\n      if (api.SetValue) api.SetValue(\"cmi.score.raw\", String(score));\n      if (api.LMSCommit) api.LMSCommit(\"\");\n      if (api.Commit) api.Commit(\"\");\n    } catch {}\n  }\n\n  // ---------- MISC ----------\n  function toggleTheme() {\n    document.body.classList.toggle(\"dark\");\n    localStorage.setItem(KEY_THEME, document.body.classList.contains(\"dark\") ? \"dark\" : \"light\");\n  }\n\n  function showTab(tabName) {\n    document.querySelectorAll(\".tab-content\").forEach(s => s.classList.remove(\"active\"));\n    document.getElementById(`tab-${tabName}`).classList.add(\"active\");\n\n    document.querySelectorAll(\"[data-tab]\").forEach(b => {\n      const is = b.getAttribute(\"data-tab\") === tabName;\n      b.classList.toggle(\"btn-primary\", is);\n      b.classList.toggle(\"btn-muted\", !is);\n    });\n\n    // Stop timer when leaving modules\n    if (tabName !== \"modules\") stopModuleTimer();\n  }\n\n  function openModule(moduleId) {\n    startModuleTimer(moduleId);\n    toast(`Timer running for ${moduleId}`, \"info\");\n  }\n  function stopTimer() {\n    stopModuleTimer();\n    toast(\"Timer paused.\", \"info\");\n  }\n\n  function collapseAll() {\n    stopModuleTimer();\n    document.querySelectorAll(`[id^=\"content-\"]`).forEach(el => el.classList.add(\"hidden\"));\n    document.querySelectorAll(`[data-toggle]`).forEach(btn => btn.setAttribute(\"aria-expanded\",\"false\"));\n  }\n\n  function resetAll() {\n    if (!confirm(\"This will remove all saved data in this browser for this app. Continue?\")) return;\n    localStorage.clear();\n    location.reload();\n  }\n\n  // ---------- INIT ----------\n  function init() {\n    // version\n    const prev = localStorage.getItem(KEY_VERSION);\n    if (prev !== VERSION) localStorage.setItem(KEY_VERSION, VERSION);\n\n    // theme\n    if (localStorage.getItem(KEY_THEME) === \"dark\") document.body.classList.add(\"dark\");\n\n    // search\n    document.getElementById(\"inpSearch\").addEventListener(\"input\", (e) => {\n      renderModules(e.target.value);\n    });\n\n    // load uid\n    const existing = getCurrentUid();\n    if (existing) {\n      loadUser(existing);\n    } else {\n      // guest mode (creates temp uid)\n      const guestUid = crypto.randomUUID();\n      setCurrentUid(guestUid);\n      loadUser(guestUid);\n      toast(\"Guest session created. Add email to persist identity.\", \"info\");\n    }\n\n    // init SCORM if present\n    scormInit();\n\n    // admin\n    initAdmin();\n\n    // autosave snapshot on unload\n    window.addEventListener(\"beforeunload\", () => {\n      // mark lastActive\n      if (profile?.email) {\n        registry[profile.email] = { uid, name: profile.name || \"Unnamed\", email: profile.email, lastActive: nowISO() };\n        writeJSON(KEY_LEARNERS_REGISTRY, registry);\n      }\n    });\n\n    // optional PWA register (only if sw.js exists)\n    if (\"serviceWorker\" in navigator) {\n      navigator.serviceWorker.register(\"sw.js\").catch(()=>{ /* ignore */ });\n    }\n  }\n\n  // Public API\n  return {\n    init,\n    login,\n    showTab,\n    toggleTheme,\n    openModule,\n    stopTimer,\n    submit: (moduleId, type) => submitAssessment(moduleId, type),\n    resetAssessment: (moduleId, type) => resetModuleAssessment(moduleId, type),\n    collapseAll,\n\n    exportJSON,\n    exportCSV,\n    exportAnalytics,\n\n    refreshCharts,\n\n    downloadCertificate,\n    previewCertificate,\n\n    resetAll,\n\n    // admin\n    adminListLearners,\n    adminSwitch,\n    adminUnlockCurrent,\n    adminResetCurrent,\n    adminExportGradesCSV,\n    adminExportGradesJSON,\n    adminExit\n  };\n})();\n\n// Boot\ndocument.addEventListener(\"DOMContentLoaded\", App.init);"
+        }
+      ],
+      "text": "/* =========================================================\n   PEER REVIEWER MASTERCLASS — SINGLE FILE BUILD\n   Features:\n   - Email-based “login” (client-side), per-user IDs\n   - Quizzes + Exams per module (pass threshold)\n   - Time spent per module\n   - Local persistence (progress + analytics)\n   - Charts (Chart.js)\n   - Print-quality PDF certificates (html2pdf)\n   - Admin mode (whitelist/domain), multi-learner mgmt\n   - Grading reports (CSV/JSON)\n   - SCORM hooks (Canvas-ready stubs)\n   ========================================================= */\n\nconst App = (() => {\n  // ---------- CONFIG ----------\n  const PASS_THRESHOLD = 0.67;\n  const MIN_SECONDS_PER_MODULE_TO_UNLOCK = 60; // integrity rule (edit/disable)\n  const VERSION = \"2.0.0\";\n\n  // Admin rules (edit)\n  const ADMIN_EMAIL_WHITELIST = [\"admin@example.com\", \"instructor@yourorg.edu\"];\n  const ADMIN_DOMAIN_WHITELIST = [\"@yourorg.edu\"];\n\n  // Storage master keys\n  const KEY_USER_MAP = \"prm_user_map_v1\";         // email -> uid\n  const KEY_CURRENT_UID = \"prm_current_uid_v1\";\n  const KEY_LEARNERS_REGISTRY = \"prm_learners_registry_v1\"; // email -> {uid,name,email,lastActive}\n  const KEY_THEME = \"prm_theme_v1\";\n  const KEY_VERSION = \"prm_version_v1\";\n  const KEY_ADMIN_ENABLED = \"prm_admin_enabled_v1\";\n\n  // Per-user keys (namespaced by uid)\n  const kProgress = (uid) => `prm_progress_${uid}`;\n  const kAnalytics = (uid) => `prm_analytics_${uid}`;\n  const kProfile = (uid) => `prm_profile_${uid}`;\n\n  // ---------- MODULE DATA ----------\n  // NOTE: Expand this array to include your full 21 modules question bank.\n  // This build supports large datasets; keep questions in this structure.\n  const MODULES = [\n    {\n      id: \"m1\",\n      title: \"Introduction to Peer Review\",\n      topics: [\"Ethics\", \"Confidentiality\", \"Responsibilities\"],\n      quiz: [\n        { q: \"Before accepting a review, you should:\", a: [\"Start immediately\", \"Disclose conflicts of interest and assess feasibility\", \"Ask for payment\"], c: 1 },\n        { q: \"Double-blind peer review protects:\", a: [\"Only reviewer anonymity\", \"Both reviewer and author anonymity\", \"Journal operations only\"], c: 1 }\n      ],\n      exam: [\n        { q: \"Ethical obligations include:\", a: [\"Confidentiality only\", \"Conflict disclosure only\", \"Both confidentiality and conflict disclosure\"], c: 2 }\n      ]\n    },\n    {\n      id: \"m2\",\n      title: \"Reviewing Abstracts\",\n      topics: [\"Structure\", \"Completeness\", \"Accuracy\"],\n      quiz: [\n        { q: \"An abstract should include:\", a: [\"Everything in paper\", \"Background, methods, results, conclusions\", \"Only results and conclusions\"], c: 1 }\n      ],\n      exam: [\n        { q: \"Primary purpose of an abstract is:\", a: [\"Summary for readers\", \"Replace reading manuscript\", \"Market research\"], c: 0 }\n      ]\n    },\n    {\n      id: \"m3\",\n      title: \"Methods Evaluation\",\n      topics: [\"Design\", \"Sample\", \"Ethics\"],\n      quiz: [\n        { q: \"Methods should enable:\", a: [\"Independent replication\", \"Only editor approval\", \"Shorter discussion\"], c: 0 }\n      ],\n      exam: [\n        { q: \"Study design should match:\", a: [\"Research question\", \"Author preference\", \"Budget constraints\"], c: 0 }\n      ]\n    }\n  ];\n\n  // ---------- STATE ----------\n  let uid = null;\n  let userMap = readJSON(KEY_USER_MAP, {});\n  let registry = readJSON(KEY_LEARNERS_REGISTRY, {});\n  let profile = null;\n  let progress = null;\n  let analytics = null;\n  let adminMode = false;\n\n  // Active module timer\n  let activeModuleId = null;\n  let timerHandle = null;\n\n  // Charts\n  let chartCompletion = null;\n  let chartTime = null;\n\n  // ---------- UTIL ----------\n  function readJSON(key, fallback) {\n    try { return JSON.parse(localStorage.getItem(key) || JSON.stringify(fallback)); }\n    catch { return fallback; }\n  }\n  function writeJSON(key, value) {\n    localStorage.setItem(key, JSON.stringify(value));\n  }\n\n  function toast(message, type=\"info\") {\n    const root = document.getElementById(\"toastRoot\");\n    const t = document.createElement(\"div\");\n    t.className = `toast ${type}`;\n    t.textContent = message;\n    root.appendChild(t);\n    setTimeout(() => t.remove(), 3200);\n  }\n\n  function safeText(elId, value) {\n    const el = document.getElementById(elId);\n    if (el) el.textContent = value;\n  }\n\n  function normalizeEmail(email) {\n    return (email || \"\").trim().toLowerCase();\n  }\n\n  function nowISO() { return new Date().toISOString(); }\n\n  function computePercentComplete() {\n    const total = MODULES.length;\n    const passed = MODULES.filter(m => progress[m.id]?.examPassed).length;\n    return { total, passed, pct: total ? Math.round((passed/total)*100) : 0 };\n  }\n\n  function allExamsPassed() {\n    return MODULES.every(m => !!progress[m.id]?.examPassed);\n  }\n\n  function integrityTimeOK() {\n    return MODULES.every(m => (progress[m.id]?.timeSec || 0) >= MIN_SECONDS_PER_MODULE_TO_UNLOCK);\n  }\n\n  function ensureProgressDefaults() {\n    for (const m of MODULES) {\n      if (!progress[m.id]) {\n        progress[m.id] = {\n          quizAttempts: 0,\n          quizBest: 0,\n          quizPassed: false,\n          examAttempts: 0,\n          examBest: 0,\n          examPassed: false,\n          timeSec: 0,\n          lastOpenedAt: null,\n          lastUpdatedAt: null\n        };\n      }\n    }\n  }\n\n  function logEvent(event, data={}) {\n    analytics.push({ time: nowISO(), event, data });\n    writeJSON(kAnalytics(uid), analytics);\n  }\n\n  // ---------- LOGIN / USER ID ----------\n  function getOrCreateUidForEmail(email) {\n    const e = normalizeEmail(email);\n    if (!e) return null;\n    if (userMap[e]) return userMap[e];\n    const newUid = crypto.randomUUID();\n    userMap[e] = newUid;\n    writeJSON(KEY_USER_MAP, userMap);\n    return newUid;\n  }\n\n  function getCurrentUid() {\n    return localStorage.getItem(KEY_CURRENT_UID);\n  }\n\n  function setCurrentUid(newUid) {\n    uid = newUid;\n    localStorage.setItem(KEY_CURRENT_UID, newUid);\n  }\n\n  function loadUser(uidToLoad) {\n    uid = uidToLoad;\n    profile = readJSON(kProfile(uid), { name:\"\", email:\"\", uid });\n    progress = readJSON(kProgress(uid), {});\n    analytics = readJSON(kAnalytics(uid), []);\n    ensureProgressDefaults();\n\n    // Write back defaults if new\n    writeJSON(kProfile(uid), profile);\n    writeJSON(kProgress(uid), progress);\n    writeJSON(kAnalytics(uid), analytics);\n\n    // UI fill\n    document.getElementById(\"inpName\").value = profile.name || \"\";\n    document.getElementById(\"inpEmail\").value = profile.email || \"\";\n\n    safeText(\"uiUserId\", uid);\n\n    // Register in multi-learner registry\n    if (profile.email) {\n      registry[profile.email] = {\n        uid,\n        name: profile.name || \"Unnamed\",\n        email: profile.email,\n        lastActive: nowISO()\n      };\n      writeJSON(KEY_LEARNERS_REGISTRY, registry);\n    }\n\n    renderAll();\n  }\n\n  function login() {\n    const name = (document.getElementById(\"inpName\").value || \"\").trim();\n    const email = normalizeEmail(document.getElementById(\"inpEmail\").value);\n\n    if (!email) {\n      toast(\"Please enter an email.\", \"warning\");\n      return;\n    }\n    const newUid = getOrCreateUidForEmail(email);\n    setCurrentUid(newUid);\n\n    // load & save profile\n    profile = readJSON(kProfile(newUid), { name:\"\", email:\"\", uid:newUid });\n    profile.name = name || profile.name || \"\";\n    profile.email = email;\n    writeJSON(kProfile(newUid), profile);\n\n    // initialize progress/analytics\n    progress = readJSON(kProgress(newUid), {});\n    analytics = readJSON(kAnalytics(newUid), []);\n    ensureProgressDefaults();\n    writeJSON(kProgress(newUid), progress);\n    writeJSON(kAnalytics(newUid), analytics);\n\n    // update registry\n    registry[email] = { uid:newUid, name: profile.name || \"Unnamed\", email, lastActive: nowISO() };\n    writeJSON(KEY_LEARNERS_REGISTRY, registry);\n\n    logEvent(\"login\", { email });\n\n    toast(\"Profile saved. Welcome!\", \"success\");\n    renderAll();\n  }\n\n  // ---------- MODULE TIMER ----------\n  function startModuleTimer(moduleId) {\n    if (activeModuleId === moduleId) return;\n    stopModuleTimer();\n\n    activeModuleId = moduleId;\n    progress[moduleId].lastOpenedAt = nowISO();\n    writeJSON(kProgress(uid), progress);\n\n    timerHandle = setInterval(() => {\n      if (!activeModuleId) return;\n      progress[activeModuleId].timeSec = (progress[activeModuleId].timeSec || 0) + 1;\n      progress[activeModuleId].lastUpdatedAt = nowISO();\n      writeJSON(kProgress(uid), progress);\n\n      // Update time labels live\n      const lbl = document.querySelector(`[data-time-label=\"${activeModuleId}\"]`);\n      if (lbl) lbl.textContent = formatTime(progress[activeModuleId].timeSec);\n\n      // Update progress display\n      updateProgressUI(false);\n    }, 1000);\n  }\n\n  function stopModuleTimer() {\n    if (timerHandle) clearInterval(timerHandle);\n    timerHandle = null;\n    activeModuleId = null;\n  }\n\n  function formatTime(sec) {\n    sec = Math.max(0, Math.floor(sec || 0));\n    const m = Math.floor(sec / 60);\n    const s = sec % 60;\n    if (m <= 0) return `${s}s`;\n    return `${m}m ${s}s`;\n  }\n\n  // ---------- QUIZ/EXAM LOGIC ----------\n  function computeScore(answers, questions) {\n    let correct = 0;\n    for (let i=0;i<questions.length;i++){\n      if (answers[i] === questions[i].c) correct++;\n    }\n    return Math.round((correct / questions.length) * 100);\n  }\n\n  function submitAssessment(moduleId, type) {\n    const m = MODULES.find(x => x.id === moduleId);\n    if (!m) return;\n\n    const questions = m[type];\n    const answers = [];\n    for (let i=0;i<questions.length;i++){\n      const sel = document.querySelector(`input[name=\"${type}-${moduleId}-${i}\"]:checked`);\n      answers[i] = sel ? Number(sel.value) : null;\n    }\n\n    if (answers.some(a => a === null)) {\n      toast(\"Please answer all questions.\", \"warning\");\n      logEvent(\"assessment_incomplete\", { moduleId, type });\n      return;\n    }\n\n    const score = computeScore(answers, questions);\n    const passed = score >= Math.round(PASS_THRESHOLD*100);\n\n    const p = progress[moduleId];\n    if (type === \"quiz\") {\n      p.quizAttempts += 1;\n      p.quizBest = Math.max(p.quizBest || 0, score);\n      p.quizPassed = passed;\n      logEvent(\"quiz_submitted\", { moduleId, score, passed });\n    } else {\n      // exam\n      if (!p.quizPassed) {\n        toast(\"Complete the quiz first.\", \"warning\");\n        return;\n      }\n      p.examAttempts += 1;\n      p.examBest = Math.max(p.examBest || 0, score);\n      p.examPassed = passed;\n      logEvent(\"exam_submitted\", { moduleId, score, passed });\n\n      // SCORM stub completion hook per module (optional)\n      scormSetScore(score);\n      if (passed) scormMarkCompleted();\n    }\n\n    writeJSON(kProgress(uid), progress);\n\n    toast(passed ? `${type.toUpperCase()} passed (${score}%)` : `${type.toUpperCase()} failed (${score}%)`, passed ? \"success\" : \"error\");\n\n    renderAll();\n  }\n\n  function resetModuleAssessment(moduleId, type) {\n    const p = progress[moduleId];\n    if (type === \"quiz\") {\n      p.quizPassed = false;\n      p.quizBest = 0;\n      p.quizAttempts = 0;\n      // Also lock exam again\n      p.examPassed = false;\n      p.examBest = 0;\n      p.examAttempts = 0;\n      logEvent(\"quiz_reset\", { moduleId });\n    } else {\n      p.examPassed = false;\n      p.examBest = 0;\n      p.examAttempts = 0;\n      logEvent(\"exam_reset\", { moduleId });\n    }\n    writeJSON(kProgress(uid), progress);\n    renderAll();\n  }\n\n  // ---------- UI RENDER ----------\n  function renderModules(filter=\"\") {\n    const container = document.getElementById(\"modulesContainer\");\n    container.innerHTML = \"\";\n\n    const q = (filter || \"\").trim().toLowerCase();\n    const filtered = MODULES.filter(m =>\n      !q ||\n      m.title.toLowerCase().includes(q) ||\n      (m.topics || []).some(t => t.toLowerCase().includes(q))\n    );\n\n    filtered.forEach((m, idx) => {\n      const p = progress[m.id];\n      const badge = p.examPassed ? {t:\"Exam Passed\", cls:\"pill pill-ok\"} :\n                    p.quizPassed ? {t:\"Quiz Passed\", cls:\"pill pill-info\"} :\n                    p.quizAttempts ? {t:`Quiz best ${p.quizBest}%`, cls:\"pill pill-warn\"} :\n                    {t:\"Not started\", cls:\"pill pill-bad\"};\n\n      const card = document.createElement(\"div\");\n      card.className = \"card p-4 sm:p-5\";\n      card.innerHTML = `\n        <button class=\"w-full text-left\" data-toggle=\"${m.id}\" aria-expanded=\"false\">\n          <div class=\"flex items-start justify-between gap-3\">\n            <div class=\"min-w-0\">\n              <div class=\"font-extrabold text-lg\">${m.title}</div>\n              <div class=\"text-sm mt-1\" style=\"color:var(--brand-muted)\">${(m.topics||[]).join(\" • \")}</div>\n              <div class=\"text-xs mt-2\" style=\"color:var(--brand-muted)\">\n                Time spent: <strong data-time-label=\"${m.id}\">${formatTime(p.timeSec)}</strong>\n                <span class=\"mx-2\">•</span>\n                Quiz best: <strong>${p.quizBest || 0}%</strong>\n                <span class=\"mx-2\">•</span>\n                Exam best: <strong>${p.examBest || 0}%</strong>\n              </div>\n            </div>\n            <div class=\"flex items-center gap-3\">\n              <span class=\"${badge.cls}\">${badge.t}</span>\n              <span aria-hidden=\"true\" class=\"text-xl\">▾</span>\n            </div>\n          </div>\n        </button>\n\n        <div id=\"content-${m.id}\" class=\"mt-4 hidden\">\n          <div class=\"flex flex-wrap gap-2 mb-3\">\n            <button class=\"btn btn-muted\" onclick=\"App.openModule('${m.id}')\">⏱ Start/Resume Timer</button>\n            <button class=\"btn btn-muted\" onclick=\"App.stopTimer()\">⏸ Stop Timer</button>\n          </div>\n\n          <div class=\"grid md:grid-cols-2 gap-4\">\n            <div class=\"card p-4\">\n              <div class=\"font-extrabold mb-2\">Quiz (pass ≥ ${Math.round(PASS_THRESHOLD*100)}%)</div>\n              ${renderQuestions(m, \"quiz\", p.quizPassed)}\n              <div class=\"flex gap-2 flex-wrap mt-3\">\n                <button class=\"btn btn-primary\" onclick=\"App.submit('${m.id}','quiz')\">Submit Quiz</button>\n                <button class=\"btn btn-muted\" onclick=\"App.resetAssessment('${m.id}','quiz')\">Reset Quiz</button>\n              </div>\n              <div class=\"text-xs mt-2\" style=\"color:var(--brand-muted)\">Attempts: ${p.quizAttempts} • Best: ${p.quizBest}%</div>\n            </div>\n\n            <div class=\"card p-4\">\n              <div class=\"font-extrabold mb-2\">Exam (locked until quiz passed)</div>\n              ${p.quizPassed ? renderQuestions(m, \"exam\", p.examPassed) : `<div class=\"text-sm\" style=\"color:var(--brand-muted)\"><span class=\"pill pill-warn\">Locked</span> Complete the quiz first.</div>`}\n              <div class=\"flex gap-2 flex-wrap mt-3\">\n                <button class=\"btn btn-accent\" onclick=\"App.submit('${m.id}','exam')\" ${p.quizPassed ? \"\" : \"disabled\"}>Submit Exam</button>\n                <button class=\"btn btn-muted\" onclick=\"App.resetAssessment('${m.id}','exam')\" ${p.quizPassed ? \"\" : \"disabled\"}>Reset Exam</button>\n              </div>\n              <div class=\"text-xs mt-2\" style=\"color:var(--brand-muted)\">Attempts: ${p.examAttempts} • Best: ${p.examBest}%</div>\n            </div>\n          </div>\n        </div>\n      `;\n\n      container.appendChild(card);\n\n      // Toggle handler\n      const toggleBtn = card.querySelector(`[data-toggle=\"${m.id}\"]`);\n      toggleBtn.addEventListener(\"click\", () => {\n        const content = document.getElementById(`content-${m.id}`);\n        const expanded = toggleBtn.getAttribute(\"aria-expanded\") === \"true\";\n        toggleBtn.setAttribute(\"aria-expanded\", String(!expanded));\n        content.classList.toggle(\"hidden\");\n\n        // Timer start on open (optional)\n        if (!expanded) startModuleTimer(m.id);\n        else stopModuleTimer();\n      });\n    });\n  }\n\n  function renderQuestions(m, type, disable) {\n    const questions = m[type];\n    return questions.map((q, i) => `\n      <fieldset class=\"mt-2\">\n        <legend class=\"text-sm font-bold\">${type.toUpperCase()} Q${i+1}. <span class=\"font-normal\">${escapeHtml(q.q)}</span></legend>\n        <div class=\"mt-2 space-y-1\">\n          ${q.a.map((ans, j) => `\n            <label class=\"flex items-start gap-2 text-sm\">\n              <input ${disable ? \"disabled\" : \"\"} type=\"radio\" name=\"${type}-${m.id}-${i}\" value=\"${j}\" class=\"mt-1\" />\n              <span>${escapeHtml(ans)}</span>\n            </label>\n          `).join(\"\")}\n        </div>\n      </fieldset>\n    `).join(\"\");\n  }\n\n  function escapeHtml(s){\n    return String(s)\n      .replaceAll(\"&\",\"&amp;\")\n      .replaceAll(\"<\",\"&lt;\")\n      .replaceAll(\">\",\"&gt;\")\n      .replaceAll('\"',\"&quot;\")\n      .replaceAll(\"'\",\"&#039;\");\n  }\n\n  function renderDashboard() {\n    const list = document.getElementById(\"dashboardList\");\n    const { total, passed, pct } = computePercentComplete();\n    list.innerHTML = MODULES.map(m => {\n      const p = progress[m.id];\n      const status = p.examPassed ? \"✅ Exam passed\" :\n                     p.quizPassed ? \"🟦 Quiz passed (exam pending)\" :\n                     p.quizAttempts ? \"🟧 In progress\" : \"⬜ Not started\";\n      return `\n        <div class=\"card p-3 flex items-center justify-between gap-3\">\n          <div class=\"min-w-0\">\n            <div class=\"font-bold truncate\">${m.title}</div>\n            <div class=\"text-xs\" style=\"color:var(--brand-muted)\">Time: ${formatTime(p.timeSec)} • Quiz best: ${p.quizBest}% • Exam best: ${p.examBest}%</div>\n          </div>\n          <div class=\"text-sm font-bold\">${status}</div>\n        </div>\n      `;\n    }).join(\"\");\n  }\n\n  function renderEvents() {\n    const el = document.getElementById(\"eventsList\");\n    const recent = analytics.slice(-20).reverse();\n    el.innerHTML = recent.map(e => `\n      <li><span class=\"font-semibold\">${e.time.split(\"T\")[0]}</span> • ${e.event} • <span style=\"color:var(--brand-muted)\">${JSON.stringify(e.data || {})}</span></li>\n    `).join(\"\") || `<li>No events yet.</li>`;\n  }\n\n  function updateProgressUI(updateText=true) {\n    const { total, passed, pct } = computePercentComplete();\n    safeText(\"uiProgressPct\", `${pct}%`);\n    document.getElementById(\"uiProgressBar\").style.width = `${pct}%`;\n    safeText(\"uiProgressText\", `${passed} of ${total} exams passed`);\n\n    // Certificate logic\n    const unlocked = allExamsPassed() && integrityTimeOK();\n    document.getElementById(\"certLocked\").classList.toggle(\"hidden\", unlocked);\n    document.getElementById(\"certUnlocked\").classList.toggle(\"hidden\", !unlocked);\n  }\n\n  function refreshCharts() {\n    const labels = MODULES.map(m => m.title);\n    const completion = MODULES.map(m => progress[m.id]?.examPassed ? 1 : 0);\n    const timeMin = MODULES.map(m => Math.round((progress[m.id]?.timeSec || 0)/60*10)/10);\n\n    // Destroy existing\n    if (chartCompletion) chartCompletion.destroy();\n    if (chartTime) chartTime.destroy();\n\n    const ctxC = document.getElementById(\"chartCompletion\");\n    const ctxT = document.getElementById(\"chartTime\");\n\n    chartCompletion = new Chart(ctxC, {\n      type: \"bar\",\n      data: { labels, datasets: [{ label: \"Exam passed (1=yes)\", data: completion, backgroundColor: \"#10b981\" }] },\n      options: { responsive: true, scales: { y: { beginAtZero: true, ticks: { stepSize: 1, precision: 0 } } } }\n    });\n\n    chartTime = new Chart(ctxT, {\n      type: \"bar\",\n      data: { labels, datasets: [{ label: \"Minutes spent\", data: timeMin, backgroundColor: \"#3b82f6\" }] },\n      options: { responsive: true, scales: { y: { beginAtZero: true } } }\n    });\n\n    renderEvents();\n  }\n\n  function renderAll() {\n    ensureProgressDefaults();\n    updateProgressUI();\n    renderModules(document.getElementById(\"inpSearch\").value || \"\");\n    renderDashboard();\n    refreshCharts();\n    writeJSON(kProgress(uid), progress);\n    writeJSON(kAnalytics(uid), analytics);\n\n    // bump last active\n    if (profile?.email) {\n      registry[profile.email] = { uid, name: profile.name || \"Unnamed\", email: profile.email, lastActive: nowISO() };\n      writeJSON(KEY_LEARNERS_REGISTRY, registry);\n    }\n  }\n\n  // ---------- EXPORTS ----------\n  function exportJSON() {\n    const payload = { version: VERSION, uid, profile, progress, analytics, exportedAt: nowISO() };\n    downloadBlob(JSON.stringify(payload, null, 2), \"peer-reviewer-masterclass_progress.json\", \"application/json\");\n    toast(\"Exported JSON.\", \"success\");\n  }\n\n  function exportCSV() {\n    const rows = [];\n    rows.push([\"ModuleId\",\"ModuleTitle\",\"QuizPassed\",\"QuizBest\",\"QuizAttempts\",\"ExamPassed\",\"ExamBest\",\"ExamAttempts\",\"TimeSec\"].join(\",\"));\n    for (const m of MODULES) {\n      const p = progress[m.id];\n      rows.push([\n        m.id,\n        csvEscape(m.title),\n        p.quizPassed,\n        p.quizBest,\n        p.quizAttempts,\n        p.examPassed,\n        p.examBest,\n        p.examAttempts,\n        p.timeSec\n      ].join(\",\"));\n    }\n    downloadBlob(rows.join(\"\\n\"), \"peer-reviewer-masterclass_progress.csv\", \"text/csv\");\n    toast(\"Exported CSV.\", \"success\");\n  }\n\n  function exportAnalytics() {\n    downloadBlob(JSON.stringify(analytics, null, 2), \"peer-reviewer-masterclass_analytics.json\", \"application/json\");\n    toast(\"Exported analytics.\", \"success\");\n  }\n\n  function csvEscape(v) {\n    const s = String(v ?? \"\");\n    if (/[\",\\n]/.test(s)) return `\"${s.replaceAll('\"','\"\"')}\"`;\n    return s;\n  }\n\n  function downloadBlob(content, filename, mime) {\n    const blob = new Blob([content], { type: mime });\n    const a = document.createElement(\"a\");\n    a.href = URL.createObjectURL(blob);\n    a.download = filename;\n    a.click();\n    setTimeout(() => URL.revokeObjectURL(a.href), 1500);\n  }\n\n  // ---------- CERTIFICATE ----------\n  function certificateId() {\n    // stable-ish id for printing\n    const seed = `${uid}-${new Date().toISOString().slice(0,10)}`;\n    let hash = 0;\n    for (let i=0;i<seed.length;i++) hash = (hash*31 + seed.charCodeAt(i)) >>> 0;\n    return `PRM-${String(hash).padStart(10,\"0\")}`;\n  }\n\n  function fillCertificate() {\n    const name = (profile?.name || \"Learner\").trim() || \"Learner\";\n    document.getElementById(\"certName\").textContent = name;\n    document.getElementById(\"certDate\").textContent = new Date().toLocaleDateString();\n    document.getElementById(\"certId\").textContent = certificateId();\n  }\n\n  function previewCertificate() {\n    fillCertificate();\n    const html = document.getElementById(\"certificateTemplate\").innerHTML;\n    const w = window.open(\"\", \"_blank\");\n    if (!w) { toast(\"Popup blocked. Allow popups to preview.\", \"warning\"); return; }\n    w.document.write(`<html><head><title>Certificate Preview</title></head><body>${html}</body></html>`);\n    w.document.close();\n  }\n\n  function downloadCertificate() {\n    if (!allExamsPassed()) { toast(\"Finish all exams first.\", \"warning\"); return; }\n    if (!integrityTimeOK()) { toast(\"Time requirement not met yet.\", \"warning\"); return; }\n\n    fillCertificate();\n    logEvent(\"certificate_download\", { certId: certificateId() });\n\n    const el = document.getElementById(\"certificateTemplate\");\n    html2pdf().set({\n      filename: `Peer_Reviewer_Masterclass_Certificate_${(profile?.name||\"Learner\").replaceAll(\" \",\"_\")}.pdf`,\n      margin: 0,\n      html2canvas: { scale: 2, useCORS: true },\n      jsPDF: { unit: \"px\", format: [1120, 780], orientation: \"landscape\" }\n    }).from(el).save();\n  }\n\n  // ---------- ADMIN MODE + MULTI-LEARNER MANAGEMENT ----------\n  function detectAdmin() {\n    const email = normalizeEmail(profile?.email || \"\");\n    if (!email) return false;\n    if (ADMIN_EMAIL_WHITELIST.includes(email)) return true;\n    if (ADMIN_DOMAIN_WHITELIST.some(d => email.endsWith(d))) return true;\n    return false;\n  }\n\n  function initAdmin() {\n    adminMode = localStorage.getItem(KEY_ADMIN_ENABLED) === \"true\" || detectAdmin();\n    if (!adminMode) return;\n\n    document.body.insertAdjacentHTML(\"beforeend\", `<div class=\"admin-badge\">ADMIN MODE</div>`);\n    renderAdminPanel();\n  }\n\n  function renderAdminPanel() {\n    const host = document.getElementById(\"adminHost\");\n    host.innerHTML = \"\";\n\n    const panel = document.createElement(\"div\");\n    panel.className = \"card\";\n    panel.style.position = \"fixed\";\n    panel.style.top = \"14px\";\n    panel.style.left = \"14px\";\n    panel.style.zIndex = \"9999\";\n    panel.style.width = \"300px\";\n    panel.style.padding = \"12px\";\n    panel.innerHTML = `\n      <div class=\"font-extrabold mb-2\">👩‍🏫 Admin Panel</div>\n      <div class=\"text-xs mb-2\" style=\"color:var(--brand-muted)\">Client-side admin. For real security, move to Firebase roles later.</div>\n\n      <div class=\"flex flex-wrap gap-2\">\n        <button class=\"btn btn-muted\" onclick=\"App.adminListLearners()\">👥 Learners</button>\n        <button class=\"btn btn-muted\" onclick=\"App.adminExportGradesCSV()\">📊 CSV</button>\n        <button class=\"btn btn-muted\" onclick=\"App.adminExportGradesJSON()\">📄 JSON</button>\n        <button class=\"btn btn-warning\" onclick=\"App.adminUnlockCurrent()\">🔓 Unlock</button>\n        <button class=\"btn btn-danger\" onclick=\"App.adminResetCurrent()\">♻️ Reset</button>\n      </div>\n\n      <div class=\"mt-3 text-xs font-bold\">Switch learner (email)</div>\n      <input id=\"adminSwitchEmail\" class=\"mt-1 w-full px-3 py-2 rounded-xl border\" style=\"border-color:var(--brand-border);background:transparent\" placeholder=\"learner@example.org\" />\n      <button class=\"btn btn-primary mt-2 w-full\" onclick=\"App.adminSwitch()\">Switch</button>\n\n      <button class=\"btn btn-muted mt-2 w-full\" onclick=\"App.adminExit()\">Exit admin</button>\n    `;\n    host.appendChild(panel);\n  }\n\n  function adminExit() {\n    localStorage.removeItem(KEY_ADMIN_ENABLED);\n    location.reload();\n  }\n\n  function adminListLearners() {\n    const entries = Object.values(registry);\n    const msg = entries.length\n      ? entries.map(l => `${l.name} • ${l.email} • last: ${l.lastActive}`).join(\"\\n\")\n      : \"No learners registered on this device/browser.\";\n    alert(msg);\n  }\n\n  function adminSwitch() {\n    const email = normalizeEmail(document.getElementById(\"adminSwitchEmail\").value);\n    const entry = registry[email];\n    if (!entry) { alert(\"Learner not found in local registry on this device.\"); return; }\n    setCurrentUid(entry.uid);\n    loadUser(entry.uid);\n    toast(`Switched to ${entry.name}`, \"info\");\n  }\n\n  function adminUnlockCurrent() {\n    for (const m of MODULES) {\n      progress[m.id].quizPassed = true;\n      progress[m.id].quizBest = Math.max(progress[m.id].quizBest, 100);\n      progress[m.id].examPassed = true;\n      progress[m.id].examBest = Math.max(progress[m.id].examBest, 100);\n      progress[m.id].timeSec = Math.max(progress[m.id].timeSec, MIN_SECONDS_PER_MODULE_TO_UNLOCK);\n    }\n    writeJSON(kProgress(uid), progress);\n    logEvent(\"admin_unlock\", { uid });\n    renderAll();\n    alert(\"Unlocked all modules for current learner.\");\n  }\n\n  function adminResetCurrent() {\n    if (!confirm(\"Reset current learner progress & analytics?\")) return;\n    writeJSON(kProgress(uid), {});\n    writeJSON(kAnalytics(uid), []);\n    progress = {};\n    analytics = [];\n    ensureProgressDefaults();\n    renderAll();\n    alert(\"Current learner reset.\");\n  }\n\n  function adminExportGradesJSON() {\n    const report = buildGradingReport();\n    downloadBlob(JSON.stringify(report, null, 2), \"grading-report.json\", \"application/json\");\n  }\n\n  function adminExportGradesCSV() {\n    const report = buildGradingReport();\n    const rows = [];\n    rows.push([\"Learner\",\"Email\",\"Module\",\"QuizPassed\",\"QuizBest\",\"ExamPassed\",\"ExamBest\",\"TimeSec\"].join(\",\"));\n    for (const r of report.rows) {\n      rows.push([\n        csvEscape(r.name),\n        csvEscape(r.email),\n        csvEscape(r.module),\n        r.quizPassed,\n        r.quizBest,\n        r.examPassed,\n        r.examBest,\n        r.timeSec\n      ].join(\",\"));\n    }\n    downloadBlob(rows.join(\"\\n\"), \"grading-report.csv\", \"text/csv\");\n  }\n\n  function buildGradingReport() {\n    const rows = [];\n    const learners = Object.values(registry);\n\n    for (const L of learners) {\n      const p = readJSON(kProgress(L.uid), {});\n      // ensure module keys\n      for (const m of MODULES) {\n        const mp = p[m.id] || {};\n        rows.push({\n          name: L.name || \"Unnamed\",\n          email: L.email,\n          module: m.title,\n          quizPassed: !!mp.quizPassed,\n          quizBest: mp.quizBest || 0,\n          examPassed: !!mp.examPassed,\n          examBest: mp.examBest || 0,\n          timeSec: mp.timeSec || 0\n        });\n      }\n    }\n    return { generatedAt: nowISO(), moduleCount: MODULES.length, learnerCount: learners.length, rows };\n  }\n\n  // ---------- SCORM STUBS (Canvas / Blackboard) ----------\n  function scormApi() {\n    // Common SCORM API handles\n    return window.API || window.API_1484_11 || null;\n  }\n  function scormInit() {\n    const api = scormApi();\n    try {\n      if (!api) return false;\n      if (api.LMSInitialize) return api.LMSInitialize(\"\") === \"true\";\n      if (api.Initialize) return api.Initialize(\"\") === \"true\";\n      return false;\n    } catch { return false; }\n  }\n  function scormMarkCompleted() {\n    const api = scormApi();\n    try {\n      if (!api) return;\n      if (api.LMSSetValue) api.LMSSetValue(\"cmi.core.lesson_status\",\"completed\");\n      if (api.SetValue) api.SetValue(\"cmi.completion_status\",\"completed\");\n      if (api.LMSCommit) api.LMSCommit(\"\");\n      if (api.Commit) api.Commit(\"\");\n    } catch {}\n  }\n  function scormSetScore(score) {\n    const api = scormApi();\n    try {\n      if (!api) return;\n      if (api.LMSSetValue) api.LMSSetValue(\"cmi.core.score.raw\", String(score));\n      if (api.SetValue) api.SetValue(\"cmi.score.raw\", String(score));\n      if (api.LMSCommit) api.LMSCommit(\"\");\n      if (api.Commit) api.Commit(\"\");\n    } catch {}\n  }\n\n  // ---------- MISC ----------\n  function toggleTheme() {\n    document.body.classList.toggle(\"dark\");\n    localStorage.setItem(KEY_THEME, document.body.classList.contains(\"dark\") ? \"dark\" : \"light\");\n  }\n\n  function showTab(tabName) {\n    document.querySelectorAll(\".tab-content\").forEach(s => s.classList.remove(\"active\"));\n    document.getElementById(`tab-${tabName}`).classList.add(\"active\");\n\n    document.querySelectorAll(\"[data-tab]\").forEach(b => {\n      const is = b.getAttribute(\"data-tab\") === tabName;\n      b.classList.toggle(\"btn-primary\", is);\n      b.classList.toggle(\"btn-muted\", !is);\n    });\n\n    // Stop timer when leaving modules\n    if (tabName !== \"modules\") stopModuleTimer();\n  }\n\n  function openModule(moduleId) {\n    startModuleTimer(moduleId);\n    toast(`Timer running for ${moduleId}`, \"info\");\n  }\n  function stopTimer() {\n    stopModuleTimer();\n    toast(\"Timer paused.\", \"info\");\n  }\n\n  function collapseAll() {\n    stopModuleTimer();\n    document.querySelectorAll(`[id^=\"content-\"]`).forEach(el => el.classList.add(\"hidden\"));\n    document.querySelectorAll(`[data-toggle]`).forEach(btn => btn.setAttribute(\"aria-expanded\",\"false\"));\n  }\n\n  function resetAll() {\n    if (!confirm(\"This will remove all saved data in this browser for this app. Continue?\")) return;\n    localStorage.clear();\n    location.reload();\n  }\n\n  // ---------- INIT ----------\n  function init() {\n    // version\n    const prev = localStorage.getItem(KEY_VERSION);\n    if (prev !== VERSION) localStorage.setItem(KEY_VERSION, VERSION);\n\n    // theme\n    if (localStorage.getItem(KEY_THEME) === \"dark\") document.body.classList.add(\"dark\");\n\n    // search\n    document.getElementById(\"inpSearch\").addEventListener(\"input\", (e) => {\n      renderModules(e.target.value);\n    });\n\n    // load uid\n    const existing = getCurrentUid();\n    if (existing) {\n      loadUser(existing);\n    } else {\n      // guest mode (creates temp uid)\n      const guestUid = crypto.randomUUID();\n      setCurrentUid(guestUid);\n      loadUser(guestUid);\n      toast(\"Guest session created. Add email to persist identity.\", \"info\");\n    }\n\n    // init SCORM if present\n    scormInit();\n\n    // admin\n    initAdmin();\n\n    // autosave snapshot on unload\n    window.addEventListener(\"beforeunload\", () => {\n      // mark lastActive\n      if (profile?.email) {\n        registry[profile.email] = { uid, name: profile.name || \"Unnamed\", email: profile.email, lastActive: nowISO() };\n        writeJSON(KEY_LEARNERS_REGISTRY, registry);\n      }\n    });\n\n    // optional PWA register (only if sw.js exists)\n    if (\"serviceWorker\" in navigator) {\n      navigator.serviceWorker.register(\"sw.js\").catch(()=>{ /* ignore */ });\n    }\n  }\n\n  // Public API\n  return {\n    init,\n    login,\n    showTab,\n    toggleTheme,\n    openModule,\n    stopTimer,\n    submit: (moduleId, type) => submitAssessment(moduleId, type),\n    resetAssessment: (moduleId, type) => resetModuleAssessment(moduleId, type),\n    collapseAll,\n\n    exportJSON,\n    exportCSV,\n    exportAnalytics,\n\n    refreshCharts,\n\n    downloadCertificate,\n    previewCertificate,\n\n    resetAll,\n\n    // admin\n    adminListLearners,\n    adminSwitch,\n    adminUnlockCurrent,\n    adminResetCurrent,\n    adminExportGradesCSV,\n    adminExportGradesJSON,\n    adminExit\n  };\n})();\n\n// Boot\ndocument.addEventListener(\"DOMContentLoaded\", App.init);"
+    }
+  ]
+}

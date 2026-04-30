@@ -1,0 +1,2591 @@
+{
+  "node": "element",
+  "tag": "body",
+  "attr": {
+    "class": "h-full w-full bg-slate-50 flex flex-col overflow-hidden"
+  },
+  "child": [
+    {
+      "node": "element",
+      "tag": "header",
+      "attr": {
+        "class": "gradient-hero text-white py-4 flex-shrink-0 shadow-md"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "w-full px-6 max-w-7xl mx-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "flex items-center justify-between mb-4 gap-4"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex items-center gap-3 flex-1 min-w-0"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-2xl flex-shrink-0"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "📰"
+                        }
+                      ],
+                      "text": "📰"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "min-w-0"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "h1",
+                          "attr": {
+                            "id": "lab-name",
+                            "class": "text-xl font-bold font-serif truncate"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "The Journal of Child Life Peer Reviewer Masterclass"
+                            }
+                          ],
+                          "text": "The Journal of Child Life Peer Reviewer Masterclass"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "p",
+                          "attr": {
+                            "id": "lab-subtitle",
+                            "class": "text-blue-100 text-sm mt-1 truncate"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Master the art of constructive peer review"
+                            }
+                          ],
+                          "text": "Master the art of constructive peer review"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "text-right flex-shrink-0 bg-white/10 rounded-lg px-4 py-2"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-xs text-blue-100 font-medium"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Overall Progress"
+                        }
+                      ],
+                      "text": "Overall Progress"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "id": "overall-progress",
+                        "class": "text-2xl font-bold"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "0%"
+                        }
+                      ],
+                      "text": "0%"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "relative max-w-md"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "input",
+                  "attr": {
+                    "type": "text",
+                    "id": "search-input",
+                    "placeholder": "Search modules...",
+                    "class": "w-full px-4 py-2.5 pl-10 rounded-lg text-sm bg-white/15 border border-white/25 text-white placeholder-blue-200 focus:bg-white/20 focus:border-white/40 focus:outline-none transition",
+                    "aria-label": "Search modules"
+                  }
+                },
+                {
+                  "node": "element",
+                  "tag": "svg",
+                  "attr": {
+                    "class": "absolute left-3 top-3 w-4 h-4 text-blue-200",
+                    "fill": "none",
+                    "stroke": "currentColor",
+                    "viewBox": "0 0 24 24"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "path",
+                      "attr": {
+                        "stroke-linecap": "round",
+                        "stroke-linejoin": "round",
+                        "stroke-width": "2",
+                        "d": "M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "nav",
+      "attr": {
+        "class": "bg-white shadow-sm sticky top-0 z-30 flex-shrink-0 border-b border-slate-200",
+        "role": "navigation",
+        "aria-label": "Main navigation"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "w-full px-6 max-w-7xl mx-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "flex justify-start gap-8 text-sm"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "button",
+                  "attr": {
+                    "class": "nav-tab tab-active py-4 px-1 font-semibold text-blue-600 border-b-2 border-blue-600 hover:text-blue-700 whitespace-nowrap transition",
+                    "data-tab": "modules",
+                    "aria-current": "page"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "📚 Modules"
+                    }
+                  ],
+                  "text": "📚 Modules"
+                },
+                {
+                  "node": "element",
+                  "tag": "button",
+                  "attr": {
+                    "class": "nav-tab py-4 px-1 font-semibold text-slate-600 border-b-2 border-transparent hover:text-slate-900 hover:border-slate-300 whitespace-nowrap transition",
+                    "data-tab": "videos"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "🎥 Videos"
+                    }
+                  ],
+                  "text": "🎥 Videos"
+                },
+                {
+                  "node": "element",
+                  "tag": "button",
+                  "attr": {
+                    "class": "nav-tab py-4 px-1 font-semibold text-slate-600 border-b-2 border-transparent hover:text-slate-900 hover:border-slate-300 whitespace-nowrap transition",
+                    "data-tab": "dashboard"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "📊 Dashboard"
+                    }
+                  ],
+                  "text": "📊 Dashboard"
+                },
+                {
+                  "node": "element",
+                  "tag": "button",
+                  "attr": {
+                    "class": "nav-tab py-4 px-1 font-semibold text-slate-600 border-b-2 border-transparent hover:text-slate-900 hover:border-slate-300 whitespace-nowrap transition",
+                    "data-tab": "resources"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "📖 Resources"
+                    }
+                  ],
+                  "text": "📖 Resources"
+                },
+                {
+                  "node": "element",
+                  "tag": "button",
+                  "attr": {
+                    "class": "nav-tab py-4 px-1 font-semibold text-slate-600 border-b-2 border-transparent hover:text-slate-900 hover:border-slate-300 whitespace-nowrap transition",
+                    "data-tab": "certificate"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "🏆 Certificate"
+                    }
+                  ],
+                  "text": "🏆 Certificate"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "div",
+      "attr": {
+        "class": "bg-gradient-to-r from-blue-50 to-indigo-50 border-b border-slate-200 px-6 py-4 flex-shrink-0"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "w-full max-w-7xl mx-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "p",
+              "attr": {
+                "id": "welcome-msg",
+                "class": "text-slate-700 text-sm font-medium mb-3"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "Welcome to the Peer Review Masterclass! Complete all modules and pass exams to earn your certificate."
+                }
+              ],
+              "text": "Welcome to the Peer Review Masterclass! Complete all modules and pass exams to earn your certificate."
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "bg-white rounded-lg p-4 shadow-sm"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "flex justify-between mb-2 items-center"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "span",
+                      "attr": {
+                        "class": "text-sm font-semibold text-slate-700"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Exam Progress"
+                        }
+                      ],
+                      "text": "Exam Progress"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "span",
+                      "attr": {
+                        "id": "progress-pct",
+                        "class": "text-sm font-bold text-blue-900"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "0%"
+                        }
+                      ],
+                      "text": "0%"
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "w-full bg-slate-200 rounded-full h-2 overflow-hidden mb-3"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "id": "progress-bar",
+                        "class": "bg-gradient-to-r from-blue-500 to-blue-600 h-full rounded-full transition-all duration-500",
+                        "style": "width: 0%"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "text-xs text-slate-600 font-medium",
+                    "id": "progress-text"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "0 of 21 modules passed"
+                    }
+                  ],
+                  "text": "0 of 21 modules passed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "main",
+      "attr": {
+        "class": "flex-1 w-full overflow-auto bg-slate-50"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "id": "tab-modules",
+            "class": "tab-content active w-full h-full"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "w-full h-full px-6 py-8 max-w-7xl mx-auto"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "modules-container",
+                    "class": "space-y-4 w-full"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "id": "tab-videos",
+            "class": "tab-content hidden w-full h-full overflow-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "w-full px-6 py-8 max-w-7xl mx-auto"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "h2",
+                  "attr": {
+                    "class": "text-4xl font-bold font-serif mb-12 text-slate-900"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Teaching Videos"
+                    }
+                  ],
+                  "text": "Teaching Videos"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "mb-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex items-center gap-3 mb-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "w-8 h-8 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "1"
+                            }
+                          ],
+                          "text": "1"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "h3",
+                          "attr": {
+                            "class": "text-2xl font-bold text-slate-900"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Paper Structure"
+                            }
+                          ],
+                          "text": "Paper Structure"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-3 gap-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6 border-2 border-blue-300 shadow-sm hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-4xl mb-3"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🔷"
+                                }
+                              ],
+                              "text": "🔷"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Abstract, Introduction & Methods"
+                                }
+                              ],
+                              "text": "Abstract, Introduction & Methods"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Learn how to critically review the paper's foundation, context, and research design"
+                                }
+                              ],
+                              "text": "Learn how to critically review the paper's foundation, context, and research design"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "video-btn w-full px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-medium",
+                                "data-video": "abstract-intro-methods"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "▶️ Watch Video"
+                                }
+                              ],
+                              "text": "▶️ Watch Video"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "mb-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex items-center gap-3 mb-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "w-8 h-8 rounded-full bg-orange-500 text-white flex items-center justify-center font-bold"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "2"
+                            }
+                          ],
+                          "text": "2"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "h3",
+                          "attr": {
+                            "class": "text-2xl font-bold text-slate-900"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Analysis & Interpretation"
+                            }
+                          ],
+                          "text": "Analysis & Interpretation"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-3 gap-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6 border-2 border-orange-300 shadow-sm hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-4xl mb-3"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🟠"
+                                }
+                              ],
+                              "text": "🟠"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Results, Discussion & Conclusion"
+                                }
+                              ],
+                              "text": "Results, Discussion & Conclusion"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Master reviewing findings presentation, interpretation, and conclusions drawn"
+                                }
+                              ],
+                              "text": "Master reviewing findings presentation, interpretation, and conclusions drawn"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "video-btn w-full px-4 py-2 bg-orange-600 text-white rounded-lg hover:bg-orange-700 font-medium",
+                                "data-video": "results-discussion-conclusion"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "▶️ Watch Video"
+                                }
+                              ],
+                              "text": "▶️ Watch Video"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "mb-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex items-center gap-3 mb-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "w-8 h-8 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "3"
+                            }
+                          ],
+                          "text": "3"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "h3",
+                          "attr": {
+                            "class": "text-2xl font-bold text-slate-900"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Methodology"
+                            }
+                          ],
+                          "text": "Methodology"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-2 gap-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-6 border-2 border-purple-300 shadow-sm hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-4xl mb-3"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🟣"
+                                }
+                              ],
+                              "text": "🟣"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Quantitative vs Qualitative"
+                                }
+                              ],
+                              "text": "Quantitative vs Qualitative"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Understand different study designs and how to evaluate each methodology appropriately"
+                                }
+                              ],
+                              "text": "Understand different study designs and how to evaluate each methodology appropriately"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "video-btn w-full px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 font-medium",
+                                "data-video": "quantitative-qualitative"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "▶️ Watch Video"
+                                }
+                              ],
+                              "text": "▶️ Watch Video"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6 border-2 border-green-300 shadow-sm hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-4xl mb-3"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🟢"
+                                }
+                              ],
+                              "text": "🟢"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Statistical Analysis & Data Validity"
+                                }
+                              ],
+                              "text": "Statistical Analysis & Data Validity"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Learn z-scores, p-values, effect sizes, and how to evaluate statistical validity"
+                                }
+                              ],
+                              "text": "Learn z-scores, p-values, effect sizes, and how to evaluate statistical validity"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "video-btn w-full px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 font-medium",
+                                "data-video": "statistics-validity"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "▶️ Watch Video"
+                                }
+                              ],
+                              "text": "▶️ Watch Video"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "id": "video-modal",
+                "class": "hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "bg-white rounded-xl max-w-2xl w-full p-6"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex justify-between items-center mb-4"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "h3",
+                          "attr": {
+                            "id": "video-title",
+                            "class": "text-xl font-bold"
+                          }
+                        },
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "id": "close-video",
+                            "class": "text-slate-500 hover:text-slate-700 text-2xl",
+                            "aria-label": "Close video modal"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "✕"
+                            }
+                          ],
+                          "text": "✕"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "aspect-video bg-slate-900 rounded-lg overflow-hidden flex items-center justify-center mb-4"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "id": "video-placeholder",
+                            "class": "text-center"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-6xl mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🎬"
+                                }
+                              ],
+                              "text": "🎬"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-white"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Video player would appear here"
+                                }
+                              ],
+                              "text": "Video player would appear here"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-slate-400 text-sm mt-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Coming soon: Interactive video content"
+                                }
+                              ],
+                              "text": "Coming soon: Interactive video content"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "id": "video-description",
+                        "class": "text-slate-700"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "id": "tab-dashboard",
+            "class": "tab-content hidden w-full h-full overflow-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "w-full px-6 py-8 max-w-7xl mx-auto"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "grid md:grid-cols-3 gap-6 mb-8"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "bg-white rounded-xl p-6 shadow-sm border border-slate-100"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "flex items-center gap-4"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-2xl"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📈"
+                                }
+                              ],
+                              "text": "📈"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "attr": {
+                                    "id": "dash-progress",
+                                    "class": "text-3xl font-bold"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "0%"
+                                    }
+                                  ],
+                                  "text": "0%"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "attr": {
+                                    "class": "text-slate-500 text-sm"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "Exam Passed"
+                                    }
+                                  ],
+                                  "text": "Exam Passed"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "bg-white rounded-xl p-6 shadow-sm border border-slate-100"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "flex items-center gap-4"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "w-16 h-16 rounded-full bg-green-100 flex items-center justify-center text-2xl"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "✅"
+                                }
+                              ],
+                              "text": "✅"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "attr": {
+                                    "id": "dash-passed",
+                                    "class": "text-3xl font-bold"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "0/24"
+                                    }
+                                  ],
+                                  "text": "0/24"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "attr": {
+                                    "class": "text-slate-500 text-sm"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "Modules"
+                                    }
+                                  ],
+                                  "text": "Modules"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "bg-white rounded-xl p-6 shadow-sm border border-slate-100"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "flex items-center gap-4"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center text-2xl"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "⭐"
+                                }
+                              ],
+                              "text": "⭐"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "attr": {
+                                    "id": "dash-avg",
+                                    "class": "text-3xl font-bold"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "—"
+                                    }
+                                  ],
+                                  "text": "—"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "attr": {
+                                    "class": "text-slate-500 text-sm"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "Avg Score"
+                                    }
+                                  ],
+                                  "text": "Avg Score"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "h3",
+                  "attr": {
+                    "class": "text-2xl font-bold font-serif mb-4"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Your Progress"
+                    }
+                  ],
+                  "text": "Your Progress"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "progress-list",
+                    "class": "space-y-3"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "id": "tab-resources",
+            "class": "tab-content w-full h-full overflow-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "w-full px-6 py-8 max-w-7xl mx-auto"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "h2",
+                  "attr": {
+                    "class": "text-4xl font-bold font-serif mb-12 text-slate-900"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "📚 Resources & Guides"
+                    }
+                  ],
+                  "text": "📚 Resources & Guides"
+                },
+                {
+                  "node": "element",
+                  "tag": "p",
+                  "attr": {
+                    "class": "text-slate-600 mb-8 text-lg"
+                  },
+                  "child": [
+                    {
+                      "node": "text",
+                      "text": "Complete toolkit for conducting thorough and constructive peer reviews"
+                    }
+                  ],
+                  "text": "Complete toolkit for conducting thorough and constructive peer reviews"
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "mb-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "h3",
+                      "attr": {
+                        "class": "text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "span",
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "✓"
+                            }
+                          ],
+                          "text": "✓"
+                        },
+                        {
+                          "node": "text",
+                          "text": "Review Checklists"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-2 gap-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-white rounded-xl p-6 shadow-sm border-l-4 border-blue-500 hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-3 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📋 Full Review Checklist"
+                                }
+                              ],
+                              "text": "📋 Full Review Checklist"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Complete checklist for comprehensive manuscript evaluation covering all major sections"
+                                }
+                              ],
+                              "text": "Complete checklist for comprehensive manuscript evaluation covering all major sections"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "bg-slate-50 rounded p-3 mb-4 max-h-48 overflow-y-auto text-xs text-slate-700 space-y-1 border border-slate-200"
+                              },
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Research question clear and significant?"
+                                    }
+                                  ],
+                                  "text": "☐ Research question clear and significant?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Literature review current and comprehensive?"
+                                    }
+                                  ],
+                                  "text": "☐ Literature review current and comprehensive?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Study design appropriate for research question?"
+                                    }
+                                  ],
+                                  "text": "☐ Study design appropriate for research question?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Sample size justified with power analysis?"
+                                    }
+                                  ],
+                                  "text": "☐ Sample size justified with power analysis?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Inclusion/exclusion criteria explicit?"
+                                    }
+                                  ],
+                                  "text": "☐ Inclusion/exclusion criteria explicit?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Ethics approval documented?"
+                                    }
+                                  ],
+                                  "text": "☐ Ethics approval documented?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Methods reproducible and detailed?"
+                                    }
+                                  ],
+                                  "text": "☐ Methods reproducible and detailed?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Results presented clearly with effect sizes?"
+                                    }
+                                  ],
+                                  "text": "☐ Results presented clearly with effect sizes?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Discussion interprets findings in context?"
+                                    }
+                                  ],
+                                  "text": "☐ Discussion interprets findings in context?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Limitations acknowledged and addressed?"
+                                    }
+                                  ],
+                                  "text": "☐ Limitations acknowledged and addressed?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Conclusions supported by evidence?"
+                                    }
+                                  ],
+                                  "text": "☐ Conclusions supported by evidence?"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "download-resource w-full px-4 py-2 bg-blue-600 text-white text-sm rounded-lg hover:bg-blue-700 font-medium transition",
+                                "data-resource": "full-review-checklist"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📥 Download Checklist"
+                                }
+                              ],
+                              "text": "📥 Download Checklist"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-white rounded-xl p-6 shadow-sm border-l-4 border-emerald-500 hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-3 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "✅ Accept Criteria Checklist"
+                                }
+                              ],
+                              "text": "✅ Accept Criteria Checklist"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Checklist for evaluating manuscripts ready for publication without major revisions"
+                                }
+                              ],
+                              "text": "Checklist for evaluating manuscripts ready for publication without major revisions"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "bg-slate-50 rounded p-3 mb-4 max-h-48 overflow-y-auto text-xs text-slate-700 space-y-1 border border-slate-200"
+                              },
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Sound methodology and design justified?"
+                                    }
+                                  ],
+                                  "text": "☐ Sound methodology and design justified?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ No major methodological flaws present?"
+                                    }
+                                  ],
+                                  "text": "☐ No major methodological flaws present?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Results clearly presented and interpreted?"
+                                    }
+                                  ],
+                                  "text": "☐ Results clearly presented and interpreted?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Discussion appropriately contextual?"
+                                    }
+                                  ],
+                                  "text": "☐ Discussion appropriately contextual?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Contribution to field is clear?"
+                                    }
+                                  ],
+                                  "text": "☐ Contribution to field is clear?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Aligned with journal scope and standards?"
+                                    }
+                                  ],
+                                  "text": "☐ Aligned with journal scope and standards?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ No substantive revisions required?"
+                                    }
+                                  ],
+                                  "text": "☐ No substantive revisions required?"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "div",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "☐ Writing is clear and professional?"
+                                    }
+                                  ],
+                                  "text": "☐ Writing is clear and professional?"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "download-resource w-full px-4 py-2 bg-emerald-600 text-white text-sm rounded-lg hover:bg-emerald-700 font-medium transition",
+                                "data-resource": "accept-criteria"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📥 Download Checklist"
+                                }
+                              ],
+                              "text": "📥 Download Checklist"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "mb-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "h3",
+                      "attr": {
+                        "class": "text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "span",
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "🔗"
+                            }
+                          ],
+                          "text": "🔗"
+                        },
+                        {
+                          "node": "text",
+                          "text": "External Standards & Resources"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-3 gap-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "a",
+                          "attr": {
+                            "href": "https://publicationethics.org",
+                            "target": "_blank",
+                            "rel": "noopener noreferrer",
+                            "class": "bg-white rounded-xl p-6 shadow-sm border-2 border-blue-200 hover:shadow-lg hover:border-blue-400 transition cursor-pointer"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🌐 COPE"
+                                }
+                              ],
+                              "text": "🌐 COPE"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Committee on Publication Ethics provides best practice guidance for all aspects of publication ethics"
+                                }
+                              ],
+                              "text": "Committee on Publication Ethics provides best practice guidance for all aspects of publication ethics"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "span",
+                              "attr": {
+                                "class": "text-blue-600 font-medium text-sm"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Visit COPE →"
+                                }
+                              ],
+                              "text": "Visit COPE →"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "tag": "a",
+                          "attr": {
+                            "href": "https://www.icmje.org",
+                            "target": "_blank",
+                            "rel": "noopener noreferrer",
+                            "class": "bg-white rounded-xl p-6 shadow-sm border-2 border-orange-200 hover:shadow-lg hover:border-orange-400 transition cursor-pointer"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📄 ICMJE"
+                                }
+                              ],
+                              "text": "📄 ICMJE"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "International Committee of Medical Journal Editors develops standards for biomedical journal reporting"
+                                }
+                              ],
+                              "text": "International Committee of Medical Journal Editors develops standards for biomedical journal reporting"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "span",
+                              "attr": {
+                                "class": "text-orange-600 font-medium text-sm"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Visit ICMJE →"
+                                }
+                              ],
+                              "text": "Visit ICMJE →"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "tag": "a",
+                          "attr": {
+                            "href": "https://www.equator-network.org",
+                            "target": "_blank",
+                            "rel": "noopener noreferrer",
+                            "class": "bg-white rounded-xl p-6 shadow-sm border-2 border-purple-200 hover:shadow-lg hover:border-purple-400 transition cursor-pointer"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📊 EQUATOR"
+                                }
+                              ],
+                              "text": "📊 EQUATOR"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Enhancing the QUAlity and Transparency Of health Research provides reporting guidelines for various study designs"
+                                }
+                              ],
+                              "text": "Enhancing the QUAlity and Transparency Of health Research provides reporting guidelines for various study designs"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "span",
+                              "attr": {
+                                "class": "text-purple-600 font-medium text-sm"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Visit EQUATOR →"
+                                }
+                              ],
+                              "text": "Visit EQUATOR →"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "mb-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "h3",
+                      "attr": {
+                        "class": "text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "span",
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "📖"
+                            }
+                          ],
+                          "text": "📖"
+                        },
+                        {
+                          "node": "text",
+                          "text": "Reference Guides"
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-2 gap-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-gradient-to-br from-indigo-50 to-blue-50 rounded-xl p-6 shadow-sm border border-indigo-200 hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📊 Statistical Review Guide"
+                                }
+                              ],
+                              "text": "📊 Statistical Review Guide"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Reference guide for evaluating statistical methods, reporting, and interpretation in quantitative research"
+                                }
+                              ],
+                              "text": "Reference guide for evaluating statistical methods, reporting, and interpretation in quantitative research"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "download-resource w-full px-4 py-2 bg-indigo-600 text-white text-sm rounded-lg hover:bg-indigo-700 font-medium transition",
+                                "data-resource": "statistical-review-guide"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📥 Download Guide"
+                                }
+                              ],
+                              "text": "📥 Download Guide"
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-6 shadow-sm border border-green-200 hover:shadow-md transition"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h4",
+                              "attr": {
+                                "class": "font-bold text-slate-900 mb-2 text-lg"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🔬 Qualitative Review Guide"
+                                }
+                              ],
+                              "text": "🔬 Qualitative Review Guide"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-sm text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Reference guide for evaluating qualitative research methods, rigor, and trustworthiness standards"
+                                }
+                              ],
+                              "text": "Reference guide for evaluating qualitative research methods, rigor, and trustworthiness standards"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "button",
+                              "attr": {
+                                "class": "download-resource w-full px-4 py-2 bg-green-600 text-white text-sm rounded-lg hover:bg-green-700 font-medium transition",
+                                "data-resource": "qualitative-review-guide"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📥 Download Guide"
+                                }
+                              ],
+                              "text": "📥 Download Guide"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8 shadow-sm border border-blue-200"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "grid md:grid-cols-2 gap-8"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h3",
+                              "attr": {
+                                "class": "text-lg font-bold font-serif mb-3 text-slate-900"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "📧 Contact & Support"
+                                }
+                              ],
+                              "text": "📧 Contact & Support"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-slate-700 mb-3"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Have questions or need assistance with the masterclass?"
+                                }
+                              ],
+                              "text": "Have questions or need assistance with the masterclass?"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "p",
+                              "attr": {
+                                "class": "text-slate-700"
+                              },
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "strong",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "Email:"
+                                    }
+                                  ],
+                                  "text": "Email:"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "a",
+                                  "attr": {
+                                    "id": "contact-link",
+                                    "href": "mailto:support@example.org",
+                                    "class": "text-blue-600 hover:underline font-medium"
+                                  },
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "support@example.org"
+                                    }
+                                  ],
+                                  "text": "support@example.org"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "h3",
+                              "attr": {
+                                "class": "text-lg font-bold font-serif mb-3 text-slate-900"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "🏆 Certificate Requirements"
+                                }
+                              ],
+                              "text": "🏆 Certificate Requirements"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "ul",
+                              "attr": {
+                                "class": "text-sm text-slate-700 space-y-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "element",
+                                  "tag": "li",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "✓ Complete all 21 modules"
+                                    }
+                                  ],
+                                  "text": "✓ Complete all 21 modules"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "li",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "✓ Pass quiz in each module (≥67%)"
+                                    }
+                                  ],
+                                  "text": "✓ Pass quiz in each module (≥67%)"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "li",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "✓ Pass exam in each module (≥67%)"
+                                    }
+                                  ],
+                                  "text": "✓ Pass exam in each module (≥67%)"
+                                },
+                                {
+                                  "node": "element",
+                                  "tag": "li",
+                                  "child": [
+                                    {
+                                      "node": "text",
+                                      "text": "✓ Download certificate upon completion"
+                                    }
+                                  ],
+                                  "text": "✓ Download certificate upon completion"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "node": "element",
+              "tag": "footer",
+              "attr": {
+                "class": "bg-slate-900 text-white text-center py-2 text-xs flex-shrink-0 border-t border-slate-800"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "class": "max-w-7xl mx-auto"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "m-0 text-slate-400"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "© 2026 The Journal of Child Life • Peer Reviewer Masterclass"
+                        }
+                      ],
+                      "text": "© 2026 The Journal of Child Life • Peer Reviewer Masterclass"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "id": "tab-certificate",
+            "class": "tab-content hidden w-full h-full overflow-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "div",
+              "attr": {
+                "class": "w-full px-6 py-8 max-w-7xl mx-auto"
+              },
+              "child": [
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "cert-locked",
+                    "class": "text-center py-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-6xl mb-4"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "🔒"
+                        }
+                      ],
+                      "text": "🔒"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "h3",
+                      "attr": {
+                        "class": "text-2xl font-bold font-serif mb-2"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Certificate Locked"
+                        }
+                      ],
+                      "text": "Certificate Locked"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "text-slate-600 mb-6",
+                        "id": "cert-lock-message"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Complete all 21 modules to unlock your certificate."
+                        }
+                      ],
+                      "text": "Complete all 21 modules to unlock your certificate."
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "inline-block text-left bg-slate-100 rounded-xl p-6 max-h-96 overflow-y-auto"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "font-semibold mb-3"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Requirements:"
+                            }
+                          ],
+                          "text": "Requirements:"
+                        },
+                        {
+                          "node": "element",
+                          "tag": "ul",
+                          "attr": {
+                            "id": "cert-requirements",
+                            "class": "space-y-1 text-sm"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "node": "element",
+                  "tag": "div",
+                  "attr": {
+                    "id": "cert-unlocked",
+                    "class": "hidden text-center py-12"
+                  },
+                  "child": [
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "text-6xl mb-4"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "🎉"
+                        }
+                      ],
+                      "text": "🎉"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "h3",
+                      "attr": {
+                        "class": "text-2xl font-bold font-serif mb-2"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "Congratulations!"
+                        }
+                      ],
+                      "text": "Congratulations!"
+                    },
+                    {
+                      "node": "element",
+                      "tag": "p",
+                      "attr": {
+                        "class": "text-slate-600 mb-8"
+                      },
+                      "child": [
+                        {
+                          "node": "text",
+                          "text": "You've completed the Peer Reviewer Masterclass."
+                        }
+                      ],
+                      "text": "You've completed the Peer Reviewer Masterclass."
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "bg-white rounded-xl shadow-lg p-8 max-w-2xl mx-auto border-4 border-blue-900 mb-6"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "div",
+                          "attr": {
+                            "class": "text-center"
+                          },
+                          "child": [
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-2xl font-bold text-blue-900 mb-2",
+                                "id": "cert-lab-name"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Peer Reviewer Masterclass"
+                                }
+                              ],
+                              "text": "Peer Reviewer Masterclass"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-slate-600 mb-6"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Certificate of Completion"
+                                }
+                              ],
+                              "text": "Certificate of Completion"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "w-24 h-1 bg-blue-900 mx-auto mb-6"
+                              }
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-lg text-slate-700 mb-2"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "This certifies that"
+                                }
+                              ],
+                              "text": "This certifies that"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-2xl font-bold text-slate-900 border-b-2 border-dotted pb-2 mb-4",
+                                "id": "cert-name"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "________________"
+                                }
+                              ],
+                              "text": "________________"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-slate-700 mb-4"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "has successfully completed the"
+                                }
+                              ],
+                              "text": "has successfully completed the"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-lg font-bold text-blue-900 mb-6"
+                              },
+                              "child": [
+                                {
+                                  "node": "text",
+                                  "text": "Peer Reviewer Masterclass"
+                                }
+                              ],
+                              "text": "Peer Reviewer Masterclass"
+                            },
+                            {
+                              "node": "element",
+                              "tag": "div",
+                              "attr": {
+                                "class": "text-sm text-slate-500",
+                                "id": "cert-date"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node": "element",
+                      "tag": "div",
+                      "attr": {
+                        "class": "flex gap-4 justify-center"
+                      },
+                      "child": [
+                        {
+                          "node": "element",
+                          "tag": "input",
+                          "attr": {
+                            "type": "text",
+                            "id": "cert-name-input",
+                            "placeholder": "Enter your name",
+                            "class": "px-4 py-2 border-2 border-slate-200 rounded-lg focus:outline-none focus:border-blue-500"
+                          }
+                        },
+                        {
+                          "node": "element",
+                          "tag": "button",
+                          "attr": {
+                            "id": "download-cert",
+                            "class": "px-6 py-2 bg-blue-900 text-white rounded-lg hover:bg-blue-800"
+                          },
+                          "child": [
+                            {
+                              "node": "text",
+                              "text": "Download Certificate"
+                            }
+                          ],
+                          "text": "Download Certificate"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "footer",
+      "attr": {
+        "class": "bg-slate-900 text-white text-center py-2 text-xs flex-shrink-0 border-t border-slate-800"
+      },
+      "child": [
+        {
+          "node": "element",
+          "tag": "div",
+          "attr": {
+            "class": "max-w-7xl mx-auto"
+          },
+          "child": [
+            {
+              "node": "element",
+              "tag": "p",
+              "attr": {
+                "class": "m-0 text-slate-400"
+              },
+              "child": [
+                {
+                  "node": "text",
+                  "text": "© 2026 The Journal of Child Life • Peer Reviewer Masterclass"
+                }
+              ],
+              "text": "© 2026 The Journal of Child Life • Peer Reviewer Masterclass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "element",
+      "tag": "script",
+      "child": [
+        {
+          "node": "text",
+          "text": "const CONFIG = {\npassThreshold: 67,\nmoduleData: [\n{ id: 'm1', title: 'Introduction to Peer Review', topics: ['Ethics', 'Confidentiality', 'Responsibilities'], flowchart: 'Invite → Disclose Conflicts → Review → Recommend', checklist: ['Verified conflicts of interest', 'Confirmed confidentiality', 'Timeline feasible'], quiz: [{q:'Before accepting a review, you should:',A:['Start immediately','Disclose conflicts of interest and assess feasibility','Ask for payment'],correct:1},{q:'Double-blind peer review protects:',A:['Only reviewer anonymity','Both reviewer and author anonymity','Journal operations only'],correct:1},{q:'Which is NOT a core reviewer responsibility?',A:['Maintaining confidentiality','Sharing manuscripts with colleagues','Providing constructive feedback'],correct:1},{q:'When should conflicts of interest be disclosed?',A:['After completing the review','At invitation (before accepting)','Only if directly asked'],correct:1},{q:'The primary ethical obligation of reviewers is to:',A:['Prioritize author relationships','Ensure fair, unbiased evaluation of scientific merit','Expedite publication'],correct:1},{q:'Gatekeeping behavior means:',A:['Managing journal access','Unnecessarily blocking good research','Organizing review workflow'],correct:1}], exam: [{q:'Ethical obligations include:',A:['Confidentiality only','Conflict disclosure only','Both confidentiality and conflict disclosure'],correct:2},{q:'When must conflicts be disclosed?',A:['After review complete','At time of invitation','Only if paper accepted'],correct:1}] },\n{ id: 'm2', title: 'Reviewing Abstracts', topics: ['Structure', 'Completeness', 'Accuracy'], flowchart: 'Check Structure → Methods → Results → Conclusions Match', checklist: ['4 components present','Methods clear','Results match text','Conclusions justified'], quiz: [{q:'An abstract should include:',A:['Everything in paper','Background, methods, results, conclusions','Only results and conclusions'],correct:1},{q:'Abstract must match:',A:['Author preferences','Main manuscript findings','Journal format only'],correct:1}], exam: [{q:'Primary purpose:',A:['Summary for skimming','Replace reading manuscript','Market research'],correct:0}] },\n{ id: 'm3', title: 'Introduction Assessment', topics: ['Literature', 'Gap', 'Significance'], flowchart: 'Background → Literature → Gap → Question → Significance', checklist: ['Broad to narrow','Recent references','Gap clear','Significance justified'], quiz: [{q:'Should flow from:',A:['Specific to general','General to specific','Random topics'],correct:1}], exam: [{q:'Primary purpose:',A:['Show all knowledge','Establish context and justify','List all studies'],correct:1}] },\n{ id: 'm4', title: 'Methods Evaluation', topics: ['Design', 'Sample', 'Ethics'], flowchart: 'Design Justified? → Sample Justified? → Ethics? → Reproducible?', checklist: ['Design matches Q','Sample justified','Ethics approved','Procedures clear'], quiz: [{q:'Design should match:',A:['Author preference','Research question','Budget constraints'],correct:1}], exam: [{q:'Methods enable:',A:['Ease of reading','Independent replication','Editor approval only'],correct:1}] },\n{ id: 'm5', title: 'Results Analysis', topics: ['Data', 'Statistics', 'Clarity'], flowchart: 'Complete Data? → Correct Stats? → Effect Sizes? → Clarity?', checklist: ['All data','Appropriate tests','Effect sizes','Clear tables'], quiz: [{q:'Should be:',A:['Interpreted heavily','Objective and factual','Vague and unclear'],correct:1}], exam: [{q:'Purpose:',A:['Interpret findings','Present data objectively','Discuss implications'],correct:1}] },\n{ id: 'm6', title: 'Discussion Review', topics: ['Interpretation', 'Limitations', 'Context'], flowchart: 'Summarize → Compare Lit → Limits → Implications', checklist: ['Results in context','Limitations noted','No overclaiming','Future work'], quiz: [{q:'Should primarily:',A:['Repeat results','Interpret findings in context','Introduce new data'],correct:1}], exam: [{q:'Primary purpose:',A:['Repeat results','Interpret in literature context','Criticize methods'],correct:1}] },\n{ id: 'm7', title: 'Conclusion Assessment', topics: ['Findings', 'Relevance', 'Confidence'], flowchart: 'Summary → Q Answer → Implications → Appropriate Certainty', checklist: ['Findings summarized','Q addressed','Relevance clear','Confidence matched'], quiz: [{q:'Should:',A:['Introduce new ideas','Summarize findings concisely','Repeat all results'],correct:1}], exam: [{q:'Primary purpose:',A:['Promote authors','Summarize findings and implications','Introduce new data'],correct:1}] },\n{ id: 'm12', title: 'Quantitative vs Qualitative', topics: ['Data', 'Analysis', 'Rigor'], flowchart: 'Quantitative: Numbers & Statistics vs Qualitative: Text & Themes', checklist: ['Understand quantitative','Understand qualitative','Know analysis','Different rigor'], quiz: [{q:'Uses:',A:['Words only','Numerical data and statistics','Interview data exclusively'],correct:1}], exam: [{q:'Key difference:',A:['Nothing significant','Data type and analysis','Sample size only'],correct:1}] },\n{ id: 'm13', title: 'Sample & Design', topics: ['Justification', 'Generalizability', 'Criteria'], flowchart: 'Population? → Size Justified? → Recruitment? → Representative?', checklist: ['Population defined','Size justified','Criteria explicit','Recruitment clear'], quiz: [{q:'Determined by:',A:['Author choice','Power analysis or saturation','Convenience'],correct:1}], exam: [{q:'Population should be:',A:['Vague','Specifically defined','Assumed'],correct:1}] },\n{ id: 'm14', title: 'Z-Scores, P-Values & Data Validity', topics: ['Z-Scores', 'P-Values', 'Statistical Testing'], flowchart: 'Video: Z-score calculation → P-value interpretation → Validity threats', checklist: ['Understand z-scores', 'Interpret p-values', 'Identify validity threats'], quiz: [{q:'Formula uses:',A:['Mean only','Mean and standard deviation','Only variance'],correct:1}], exam: [{q:'Includes:',A:['Mean only','Subtract mean, divide by SD','Add all values'],correct:1}] },\n{ id: 'm15', title: 'Rigor vs Relevance', topics: ['Validity', 'Applicability', 'Impact'], flowchart: 'Internal Valid? → External Valid? → Clinical Important?', checklist: ['Methods rigorous','Generalizable','Applicable','Patient impact'], quiz: [{q:'Matter because:',A:['Unrelated','Quality requires application','Only rigor matters'],correct:1}], exam: [{q:'Refers to:',A:['Strict methodology','Methodological quality and control','Complexity'],correct:1}] },\n{ id: 'm16', title: 'Bias & Validity Threats', topics: ['Selection', 'Confounders', 'Mitigation'], flowchart: 'Selection? → Confounding? → Measurement? → Mitigation?', checklist: ['Selection examined','Confounders identified','Measurement valid','Mitigation clear'], quiz: [{q:'Occurs when:',A:['Randomization used','Participants differ systematically','Large sample size'],correct:1}], exam: [{q:'Is:',A:['Systematic difference','Random assignment','No real threat'],correct:0}] },\n{ id: 'm17', title: 'Writing Reviews', topics: ['Structure', 'Tone', 'Recommendations'], flowchart: 'Summary → Strengths → Weaknesses → Recommendation → Comments', checklist: ['Clear summary','Strengths noted','Issues documented','Specific recommendations'], quiz: [{q:'Should begin with:',A:['Harsh criticism','Summary of strengths','Rejection reason'],correct:1}], exam: [{q:'Starts:',A:['With rejection','With objective summary','With criticism'],correct:1}] },\n{ id: 'm18', title: 'Reviewer Decision Pathways', topics: ['Accept', 'Minor Revisions', 'Reject'], flowchart: 'Evaluate Rigor → Assess Fit → Determine Scope → Select Decision Path', checklist: ['Core quality evaluated','Journal fit verified','Revision scope defined','Decision justified'], quiz: [{q:'Recommended when:',A:['Some issues','No substantive revision needed','Minor changes helpful'],correct:1}], exam: [{q:'Criterion:',A:['Perfect writing','Sound methodology & relevance','Famous authors'],correct:1}] },\n{ id: 'm19', title: '✅ ACCEPT Recommendation & Checklist', topics: ['Sound Methodology', 'No Major Revisions', 'Clear Contribution'], flowchart: 'All Quality Criteria Met? → Relevant? → Publication Ready? → Accept ✓', checklist: ['Sound methodology verified','Journal alignment confirmed','Minimal/no revision needed','Strengths articulated','Contribution clear'], quiz: [{q:'Used when:',A:['Some revision helpful','Meets all standards without substantive revision','Many improvements possible'],correct:1}], exam: [{q:'Criterion is:',A:['Perfect writing','Sound methodology & journal fit without major revision','Large sample size'],correct:1}] },\n{ id: 'm20', title: '📝 ACCEPT WITH MINOR MODIFICATIONS', topics: ['Sound Scholarship', 'Targeted Changes', 'Single Revision Round'], flowchart: 'Fundamentally Sound? → Limited Scope Issues? → Achievable in One Round? → Minor Modifications ✓', checklist: ['Core scholarship intact','No fatal flaws','Revisions clearly defined','Achievable without new data','Contribution remains strong'], quiz: [{q:'When:',A:['Only perfection','Sound work needing small clarifications','Fundamental redesign needed'],correct:1}], exam: [{q:'Means:',A:['Perfect manuscript','Publishable after small improvements','Needs major work'],correct:1}], manuscripts: [{id: 'ms-a', title: '📄 Paper Submission A: Medical Play Study (Accept)', topics: ['Mixed Methods','Anxiety Reduction','Child Life Practice'], flowchart: 'Evaluate Rigor → Assess Fit → Check Contribution → Decision: ACCEPT', checklist: ['Title clear & relevant','Methods sound & transparent','Results well-integrated','Discussion contextual','Conclusion justified'], quiz: [{q:'Demonstrates:',A:['Poor methodology','Sound scholarship appropriate for publication','Significant flaws'],correct:1}], exam: [{q:'Why acceptable:',A:['Perfect writing','Meets all quality standards','Large sample'],correct:1}]}, {id: 'ms-b', title: '📄 Paper Submission B: Virtual Support Study (Minor Modifications)', topics: ['Qualitative Methods','COVID-19 Context','Practitioner Perspectives'], flowchart: 'Assess Quality → Identify Gaps → Define Scope → Decision: MINOR MODIFICATIONS', checklist: ['Core concept sound','Methods need clarification','Literature review improvable','APA corrections needed','One revision round sufficient'], quiz: [{q:'Primarily needs:',A:['Complete redesign','Clarification and presentation improvements','New data collection'],correct:1}], exam: [{q:'Differs from major revisions because:',A:['Shorter process','No new data or conceptual redesign required','Always faster'],correct:1}]}] },\n{ id: 'm21', title: '❌ REJECT Recommendation', topics: ['Substantial Flaws', 'Major Revision Required', 'Scope Mismatch'], flowchart: 'Fatal Flaws? → Unfixable Issues? → Scope Mismatch? → Reject with Clarity ✓', checklist: ['Fatal flaws identified','Issues require redesign','Out-of-scope confirmed','Constructive tone maintained','Feedback supportive'], quiz: [{q:'Appropriate when:',A:['Any improvement possible','Substantial issues cannot be fixed','Some revision needed'],correct:1}], exam: [{q:'Means:',A:['Grammar error','Design misaligned with question','Typo in abstract'],correct:1}], manuscripts: [{id: 'ms-c', title: '📄 Paper Submission C: Program Description (Reject)', topics: ['Anecdotal Evidence','Lack of Rigor','Scope Mismatch'], flowchart: 'Assess Rigor → Check Fit → Identify Fatal Flaws → Decision: REJECT', checklist: ['No research question','Anecdotal only - no data','Missing scholarly framework','Out of scope evident','Constructive tone maintained'], quiz: [{q:'Lacks:',A:['Perfect writing','Empirical data and research framework','Minor clarifications'],correct:1}], exam: [{q:'Flaw means:',A:['Grammar error','Problem cannot be fixed with small revisions','Typo'],correct:1}]}] }\n]\n};\n\nlet progress = [];\nlet config = { lab_name: 'The Journal of Child Life Peer Reviewer Masterclass', lab_subtitle: 'Master the art of constructive peer review', welcome_message: 'Welcome to the Peer Review Masterclass! Complete all modules and pass exams to earn your certificate.', contact_email: 'Journal@childlife.org' };\n\nconst videoLibrary = {\n'abstract-intro-methods': { title: 'Reviewing Abstract, Introduction & Methods', description: 'Learn how to critically evaluate the paper\\'s foundation. Covering: identifying clear research questions, assessing literature review quality, evaluating whether methods match questions, and checking sample size justifications.' },\n'results-discussion-conclusion': { title: 'Reviewing Results, Discussion & Conclusion', description: 'Master the final sections. Covering: verifying results are clearly presented with appropriate statistics, checking that discussion interprets findings in context, identifying overclaiming, and assessing whether conclusions are supported by evidence.' },\n'quantitative-qualitative': { title: 'Quantitative vs Qualitative Studies', description: 'Understand how to evaluate different research methodologies. Covering: key differences between quantitative and qualitative approaches, appropriate rigor standards for each, data analysis methods, and validity considerations.' },\n'statistics-validity': { title: 'Statistical Analysis & Data Validity', description: 'Deep dive into statistical concepts reviewers must understand. Covering: z-scores and standard deviations, p-values and significance levels, effect sizes and practical significance, multiple comparison corrections, and identifying common errors.' }\n};\n\nconst dataHandler = { \nonDataChanged(data) { \nprogress = data || []; \nupdateUI(); \n} \n};\n\nasync function initDataSdk() { \nif(window.dataSdk) { \nconst result = await window.dataSdk.init(dataHandler); \nif(!result.isOk) console.error('Data SDK init failed'); \n} \n}\n\nasync function saveProgress(moduleId, data) { \nif(!window.dataSdk) return; \nconst existing = progress.find(p => p.module_id === moduleId); \nconst updateData = { \nmodule_id: moduleId, \nquiz_completed: data.quiz_completed || existing?.quiz_completed || false, \nquiz_score: data.quiz_score !== undefined ? data.quiz_score : existing?.quiz_score || 0, \nquiz_passed: data.quiz_passed !== undefined ? data.quiz_passed : existing?.quiz_passed || false, \nexam_completed: data.exam_completed || existing?.exam_completed || false, \nexam_score: data.exam_score !== undefined ? data.exam_score : existing?.exam_score || 0, \nexam_passed: data.exam_passed !== undefined ? data.exam_passed : existing?.exam_passed || false \n}; \nif(existing) { \nObject.assign(existing, updateData); \nconst result = await window.dataSdk.update(existing); \n} else { \nif(progress.length >= 999) { \nshowToast('Storage limit reached', 'error'); \nreturn; \n} \nconst result = await window.dataSdk.create(updateData); \n} \n}\n\nfunction initElementSdk() { \nif(window.elementSdk) { \nwindow.elementSdk.init({ \ndefaultConfig: config, \nonConfigChange: async (cfg) => { \nconfig = Object.assign({}, config, cfg); \napplyConfig(); \n}, \nmapToCapabilities: () => ({ recolorables: [], borderables: [], fontEditable: undefined, fontSizeable: undefined }), \nmapToEditPanelValues: (cfg) => new Map([['lab_name', cfg.lab_name || config.lab_name], ['lab_subtitle', cfg.lab_subtitle || config.lab_subtitle], ['welcome_message', cfg.welcome_message || config.welcome_message], ['contact_email', cfg.contact_email || config.contact_email]]) \n}); \nif(window.elementSdk.config) config = Object.assign({}, config, window.elementSdk.config); \n} \n}\n\nfunction applyConfig() { \nconst n = document.getElementById('lab-name'); \nconst s = document.getElementById('lab-subtitle'); \nconst w = document.getElementById('welcome-msg'); \nconst c = document.getElementById('contact-link'); \nconst ct = document.getElementById('cert-lab-name'); \nif(n) n.textContent = config.lab_name; \nif(s) s.textContent = config.lab_subtitle; \nif(w) w.textContent = config.welcome_message; \nif(c) { c.href = `mailto:${config.contact_email}`; c.textContent = config.contact_email; } \nif(ct) ct.textContent = config.lab_name; \n}\n\nfunction renderModules(filter = '') { \nconst container = document.getElementById('modules-container'); \nif(!container) return; \nconst colors = ['from-blue-50 to-blue-100 border-blue-200', 'from-emerald-50 to-emerald-100 border-emerald-200', 'from-violet-50 to-violet-100 border-violet-200', 'from-orange-50 to-orange-100 border-orange-200', 'from-rose-50 to-rose-100 border-rose-200', 'from-cyan-50 to-cyan-100 border-cyan-200']; \nconst filtered = CONFIG.moduleData.filter(m => !filter || m.title.toLowerCase().includes(filter.toLowerCase()) || m.topics.some(t => t.toLowerCase().includes(filter.toLowerCase()))); \ncontainer.innerHTML = filtered.map((mod, idx) => { \nconst p = progress.find(pr => pr.module_id === mod.id); \nconst quizPassed = p?.quiz_passed; \nconst examPassed = p?.exam_passed; \nconst colorClass = colors[idx % colors.length]; \nlet badge = 'Not started', badgeClass = 'bg-slate-100 text-slate-600'; \nif(examPassed) { badge = '✓ Exam Passed'; badgeClass = 'bg-emerald-100 text-emerald-700'; } \nelse if(quizPassed) { badge = '✓ Quiz Passed'; badgeClass = 'bg-sky-100 text-sky-700'; } \nelse if(p?.quiz_completed) { badge = `Quiz: ${p.quiz_score}%`; badgeClass = 'bg-sky-100 text-sky-700'; } \n\nconst hasMaterials = mod.manuscripts && mod.manuscripts.length > 0;\nconst tabList = `<div class=\"flex gap-2 border-b border-slate-200 mb-4 flex-wrap\" role=\"tablist\">\n  <button class=\"module-tab active px-4 py-2 font-semibold text-sm border-b-2 border-sky-400 text-sky-600\" data-module=\"${mod.id}\" data-tab=\"quiz\" role=\"tab\" aria-selected=\"true\">📝 Quiz</button>\n  <button class=\"module-tab px-4 py-2 font-semibold text-sm text-slate-500\" data-module=\"${mod.id}\" data-tab=\"exam\" role=\"tab\" aria-selected=\"false\">🎯 Exam</button>\n  <button class=\"module-tab px-4 py-2 font-semibold text-sm text-slate-500\" data-module=\"${mod.id}\" data-tab=\"checklist\" role=\"tab\" aria-selected=\"false\">✓ Checklist</button>\n  ${hasMaterials ? mod.manuscripts.map((ms, mIdx) => `<button class=\"module-tab px-4 py-2 font-semibold text-sm text-slate-500\" data-module=\"${mod.id}\" data-tab=\"manuscript-${mIdx}\" role=\"tab\" aria-selected=\"false\">${ms.title.split(':')[0]}</button>`).join('') : ''}\n</div>`;\n\nconst manuscriptPanels = hasMaterials ? mod.manuscripts.map((ms, mIdx) => {\n  const msProg = progress.find(pr => pr.module_id === ms.id);\n  return `<div id=\"manuscript-${mIdx}-tab-${mod.id}\" class=\"module-panel hidden\" role=\"tabpanel\">\n    <div class=\"bg-gradient-to-r ${colorClass} rounded-lg p-4 border mb-4\">\n      <div class=\"font-semibold mb-2\">📄 ${ms.title}</div>\n      <div class=\"text-sm leading-relaxed text-slate-700\">${ms.flowchart}</div>\n    </div>\n    <div id=\"ms-quiz-${mIdx}-${mod.id}\" class=\"space-y-3 mb-6\"></div>\n    <button class=\"submit-ms-quiz w-full px-4 py-3 btn-primary text-white rounded-lg font-semibold\" data-module=\"${mod.id}\" data-ms-idx=\"${mIdx}\">${msProg?.quiz_completed ? '🔄 Retake Quiz' : '✓ Submit Quiz'}</button>\n    <div id=\"ms-exam-${mIdx}-${mod.id}\" class=\"space-y-3 mb-6 mt-6\"></div>\n    <button class=\"submit-ms-exam w-full px-4 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-lg font-semibold\" data-module=\"${mod.id}\" data-ms-idx=\"${mIdx}\" ${!msProg?.quiz_passed ? 'disabled' : ''}>${!msProg?.quiz_passed ? '🔒 Complete Quiz First' : msProg?.exam_completed ? '🔄 Retake Exam' : '🏆 Submit Exam'}</button>\n  </div>`;\n}).join('') : '';\n\nreturn `<div class=\"bg-gradient-to-br ${colorClass} rounded-xl shadow-sm border-2 card-hover overflow-hidden fade-in\" style=\"animation-delay: ${idx * 30}ms\"><button class=\"w-full px-6 py-4 flex items-center justify-between text-left module-toggle\" data-module=\"${mod.id}\" aria-expanded=\"false\"><div class=\"flex-1\"><h3 class=\"font-bold text-slate-900\">${mod.title}</h3><p class=\"text-sm text-slate-700 mt-1\">${mod.topics.join(' • ')}</p></div><div class=\"flex items-center gap-4 ml-4 flex-shrink-0\"><span class=\"px-3 py-1 rounded-full text-sm font-medium ${badgeClass}\">${badge}</span><svg class=\"w-5 h-5 text-slate-600 transform transition-transform\" style=\"transform: rotate(0deg)\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z\" /></svg></div></button><div class=\"module-content hidden px-6 pb-6 border-t-2 border-slate-200 pt-4\" id=\"content-${mod.id}\"><div class=\"bg-gradient-to-r ${colorClass} rounded-lg p-4 border mb-4\"><div class=\"font-semibold mb-2\">📊 Process Flow:</div><div class=\"text-sm leading-relaxed text-slate-700\">${mod.flowchart}</div></div>${tabList}<div id=\"quiz-tab-${mod.id}\" class=\"module-panel\" role=\"tabpanel\"><div id=\"quiz-${mod.id}\" class=\"space-y-3 mb-6\"></div><button class=\"submit-quiz w-full px-4 py-3 btn-primary text-white rounded-lg font-semibold\" data-module=\"${mod.id}\">${p?.quiz_completed ? '🔄 Retake Quiz' : '✓ Submit Quiz'}</button></div><div id=\"exam-tab-${mod.id}\" class=\"module-panel hidden\" role=\"tabpanel\"><div id=\"exam-${mod.id}\" class=\"space-y-3 mb-6\"></div><button class=\"submit-exam w-full px-4 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-lg font-semibold\" data-module=\"${mod.id}\" ${!quizPassed ? 'disabled' : ''}>${!quizPassed ? '🔒 Complete Quiz First' : p?.exam_completed ? '🔄 Retake Exam' : '🏆 Submit Exam'}</button></div><div id=\"checklist-tab-${mod.id}\" class=\"module-panel hidden\" role=\"tabpanel\"><div class=\"space-y-2 mb-4\">${mod.checklist.map((item, i) => `<label class=\"flex items-center gap-3 p-2 rounded hover:bg-slate-200 cursor-pointer\"><input type=\"checkbox\" class=\"checklist-item w-4 h-4\"><span class=\"text-sm text-slate-700\">${item}</span></label>`).join('')}</div><button class=\"download-checklist w-full px-4 py-3 bg-emerald-500 text-white rounded-lg font-medium hover:bg-emerald-600\" data-module=\"${mod.id}\">📥 Download Checklist</button></div>${manuscriptPanels}</div></div>`; \n}).join(''); \nsetTimeout(() => attachListeners(), 0); \n}\n\nfunction renderQuiz(moduleId) { \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nconst container = document.getElementById(`quiz-${moduleId}`); \nconst p = progress.find(pr => pr.module_id === moduleId); \nif(!container || !mod) return; \nconst isCompleted = p?.quiz_completed; \ncontainer.innerHTML = mod.quiz.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-sky-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"quiz-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-sky-50\" data-module=\"${moduleId}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-sky-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join(''); \n}\n\nfunction renderExam(moduleId) { \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nconst container = document.getElementById(`exam-${moduleId}`); \nconst p = progress.find(pr => pr.module_id === moduleId); \nif(!container || !mod) return; \nconst isCompleted = p?.exam_completed; \ncontainer.innerHTML = mod.exam.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-indigo-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"exam-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-indigo-50\" data-module=\"${moduleId}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-indigo-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join(''); \n}\n\nfunction renderManuscriptQuiz(moduleId, msIdx, ms) {\nconst container = document.getElementById(`ms-quiz-${msIdx}-${moduleId}`);\nconst msProg = progress.find(pr => pr.module_id === ms.id);\nif(!container || !ms) return;\nconst isCompleted = msProg?.quiz_completed;\ncontainer.innerHTML = ms.quiz.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-sky-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"ms-quiz-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-sky-50\" data-module=\"${moduleId}\" data-ms-idx=\"${msIdx}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-sky-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join('');\n}\n\nfunction renderManuscriptExam(moduleId, msIdx, ms) {\nconst container = document.getElementById(`ms-exam-${msIdx}-${moduleId}`);\nconst msProg = progress.find(pr => pr.module_id === ms.id);\nif(!container || !ms) return;\nconst isCompleted = msProg?.exam_completed;\ncontainer.innerHTML = ms.exam.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-indigo-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"ms-exam-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-indigo-50\" data-module=\"${moduleId}\" data-ms-idx=\"${msIdx}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-indigo-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join('');\n}\n\nfunction attachListeners() {\ndocument.querySelectorAll('.module-toggle').forEach(btn => { \nbtn.addEventListener('click', function() { \nconst moduleId = this.dataset.module; \nconst content = document.getElementById(`content-${moduleId}`); \nconst isExpanded = this.getAttribute('aria-expanded') === 'true'; \nif(content) { \ncontent.classList.toggle('hidden'); \nthis.setAttribute('aria-expanded', !isExpanded); \nif(!content.classList.contains('hidden')) { \nrenderQuiz(moduleId); \nrenderExam(moduleId); \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId);\nif(mod?.manuscripts) {\nmod.manuscripts.forEach((ms, mIdx) => {\nrenderManuscriptQuiz(moduleId, mIdx, ms);\nrenderManuscriptExam(moduleId, mIdx, ms);\n});\n}\n} \n} \n}); \n});\n\ndocument.querySelectorAll('.module-tab').forEach(tab => { \ntab.addEventListener('click', function() { \nconst moduleId = this.dataset.module; \nconst tabName = this.dataset.tab; \nconst module = document.getElementById(`content-${moduleId}`); \nif(!module) return; \nmodule.querySelectorAll('.module-tab').forEach(t => { \nt.classList.remove('active', 'border-b-2', 'border-blue-600', 'text-blue-600'); \nt.setAttribute('aria-selected', 'false'); \n}); \nthis.classList.add('active', 'border-b-2', 'border-blue-600', 'text-blue-600'); \nthis.setAttribute('aria-selected', 'true'); \nmodule.querySelectorAll('.module-panel').forEach(p => p.classList.add('hidden')); \nconst tabId = tabName.includes('manuscript-') ? `${tabName}-${moduleId}` : `${tabName}-tab-${moduleId}`;\nconst panel = document.getElementById(tabId); \nif(panel) panel.classList.remove('hidden'); \n}); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.quiz-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.quiz-option[data-module=\"${moduleId}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.quizAnswers) window.quizAnswers = {}; \nif(!window.quizAnswers[moduleId]) window.quizAnswers[moduleId] = {}; \nwindow.quizAnswers[moduleId][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.exam-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.exam-option[data-module=\"${moduleId}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.examAnswers) window.examAnswers = {}; \nif(!window.examAnswers[moduleId]) window.examAnswers[moduleId] = {}; \nwindow.examAnswers[moduleId][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.ms-quiz-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst msIdx = opt.dataset.msIdx; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.ms-quiz-option[data-module=\"${moduleId}\"][data-ms-idx=\"${msIdx}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.msQuizAnswers) window.msQuizAnswers = {}; \nconst key = `${moduleId}-ms-${msIdx}`;\nif(!window.msQuizAnswers[key]) window.msQuizAnswers[key] = {}; \nwindow.msQuizAnswers[key][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.ms-exam-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst msIdx = opt.dataset.msIdx; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.ms-exam-option[data-module=\"${moduleId}\"][data-ms-idx=\"${msIdx}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.msExamAnswers) window.msExamAnswers = {}; \nconst key = `${moduleId}-ms-${msIdx}`;\nif(!window.msExamAnswers[key]) window.msExamAnswers[key] = {}; \nwindow.msExamAnswers[key][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.querySelectorAll('.submit-quiz').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod) return; \nconst answers = window.quizAnswers?.[moduleId] || {}; \nif(Object.keys(answers).length < mod.quiz.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nmod.quiz.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / mod.quiz.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(moduleId, { quiz_score: score, quiz_passed: passed, quiz_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nwindow.quizAnswers[moduleId] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.submit-exam').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod) return; \nconst answers = window.examAnswers?.[moduleId] || {}; \nif(Object.keys(answers).length < mod.exam.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nmod.exam.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / mod.exam.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(moduleId, { exam_score: score, exam_passed: passed, exam_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nwindow.examAnswers[moduleId] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.submit-ms-quiz').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst msIdx = parseInt(btn.dataset.msIdx); \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod?.manuscripts?.[msIdx]) return; \nconst ms = mod.manuscripts[msIdx];\nconst key = `${moduleId}-ms-${msIdx}`;\nconst answers = window.msQuizAnswers?.[key] || {}; \nif(Object.keys(answers).length < ms.quiz.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nms.quiz.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / ms.quiz.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(ms.id, { quiz_score: score, quiz_passed: passed, quiz_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nif(!window.msQuizAnswers) window.msQuizAnswers = {};\nif(!window.msQuizAnswers[key]) window.msQuizAnswers[key] = {};\nwindow.msQuizAnswers[key] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.submit-ms-exam').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst msIdx = parseInt(btn.dataset.msIdx); \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod?.manuscripts?.[msIdx]) return; \nconst ms = mod.manuscripts[msIdx];\nconst key = `${moduleId}-ms-${msIdx}`;\nconst answers = window.msExamAnswers?.[key] || {}; \nif(Object.keys(answers).length < ms.exam.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nms.exam.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / ms.exam.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(ms.id, { exam_score: score, exam_passed: passed, exam_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nif(!window.msExamAnswers) window.msExamAnswers = {};\nif(!window.msExamAnswers[key]) window.msExamAnswers[key] = {};\nwindow.msExamAnswers[key] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.download-checklist').forEach(btn => { \nbtn.addEventListener('click', () => { \nconst moduleId = btn.dataset.module; \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod) return;\nif(!window.html2pdf) { \nshowToast('PDF generation unavailable', 'error'); \nreturn;\n}\nconst html = `<html><head><style>body{font-family:Arial;padding:30px;}h1{color:#1e3a5f;}li{margin:6px 0;}</style></head><body><h1>${mod.title}</h1><h2>Checklist</h2>${mod.checklist.map(item => `<div>☐ ${item}</div>`).join('')}</body></html>`; \nconst el = document.createElement('div'); \nel.innerHTML = html; \nhtml2pdf().set({filename:`${mod.title.replace(/ /g,'_')}.pdf`}).from(el).save(); \nshowToast('Checklist downloaded!', 'success'); \n}); \n});\n\ndocument.querySelectorAll('.download-resource').forEach(btn => { \nbtn.addEventListener('click', () => { \nconst resource = btn.dataset.resource; \nif(!window.html2pdf) { \nshowToast('PDF generation unavailable', 'error'); \nreturn;\n}\nconst html = `<html><head><style>body{font-family:Arial;padding:30px;}h1{color:#1e3a5f;border-bottom:3px solid #1e3a5f;padding-bottom:10px;}h2{color:#2d5a87;margin-top:20px;}</style></head><body><h1>${resource.replace(/-/g,' ').toUpperCase()}</h1><p>Resource content for ${resource}</p></body></html>`; \nconst el = document.createElement('div'); \nel.innerHTML = html; \nhtml2pdf().set({filename:`${resource}.pdf`}).from(el).save(); \nshowToast(`${resource} downloaded!`, 'success'); \n}); \n});\n}\n\nfunction updateUI() { \nconst total = CONFIG.moduleData.length; \nconst examPassed = progress.filter(p => p.exam_passed).length; \nconst pct = Math.round((examPassed / total) * 100); \nconst scores = progress.filter(p => p.quiz_score).map(p => p.quiz_score); \nconst avg = scores.length ? Math.round(scores.reduce((a, b) => a + b) / scores.length) : 0; \nconst op = document.getElementById('overall-progress'); \nif(op) op.textContent = `${pct}%`; \nconst pb = document.getElementById('progress-bar'); \nconst pp = document.getElementById('progress-pct'); \nconst pt = document.getElementById('progress-text'); \nif(pb) pb.style.width = `${pct}%`; \nif(pp) pp.textContent = `${pct}%`; \nif(pt) pt.textContent = `${examPassed} of ${total} modules passed`; \nconst dp = document.getElementById('dash-progress'); \nconst dpa = document.getElementById('dash-passed'); \nconst da = document.getElementById('dash-avg'); \nif(dp) dp.textContent = `${pct}%`; \nif(dpa) dpa.textContent = `${examPassed}/${total}`; \nif(da) da.textContent = avg > 0 ? `${avg}%` : '—'; \nconst pl = document.getElementById('progress-list'); \nif(pl) { \npl.innerHTML = CONFIG.moduleData.map(mod => { \nconst p = progress.find(pr => pr.module_id === mod.id); \nlet status = 'Not started', color = 'bg-slate-300'; \nif(p?.exam_passed) { status = 'Exam Passed'; color = 'bg-green-500'; } \nelse if(p?.quiz_passed) { status = 'Quiz Passed'; color = 'bg-blue-500'; } \nreturn `<div class=\"flex items-center justify-between bg-white rounded-lg p-3 border border-slate-100\"><div class=\"flex items-center gap-3\"><div class=\"w-3 h-3 rounded-full ${color}\"></div><span class=\"text-slate-900\">${mod.title}</span></div><span class=\"text-sm text-slate-600\">${status}</span></div>`; \n}).join(''); \n} \nconst allPassed = CONFIG.moduleData.every(mod => progress.find(p => p.module_id === mod.id)?.exam_passed); \nconst locked = document.getElementById('cert-locked'); \nconst unlocked = document.getElementById('cert-unlocked'); \nif(locked && unlocked) { \nif(allPassed) { \nlocked.classList.add('hidden'); \nunlocked.classList.remove('hidden'); \nconst cd = document.getElementById('cert-date'); \nif(cd) cd.textContent = new Date().toLocaleDateString(); \n} else { \nlocked.classList.remove('hidden'); \nunlocked.classList.add('hidden'); \nconst reqs = document.getElementById('cert-requirements'); \nif(reqs) reqs.innerHTML = CONFIG.moduleData.map(mod => { \nconst p = progress.find(pr => pr.module_id === mod.id); \nconst icon = p?.exam_passed ? '✓' : '○'; \nreturn `<li class=\"flex items-center gap-2\"><span>${icon}</span> ${mod.title}</li>`; \n}).join(''); \n} \n} \n}\n\nfunction initTabs() { \ndocument.querySelectorAll('.nav-tab').forEach(tab => { \ntab.addEventListener('click', () => { \nconst tabId = tab.dataset.tab; \ndocument.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('tab-active')); \ntab.classList.add('tab-active'); \ntab.setAttribute('aria-current', tabId === 'modules' ? 'page' : 'false'); \ndocument.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active')); \nconst el = document.getElementById(`tab-${tabId}`); \nif(el) el.classList.add('active'); \n}); \n}); \n}\n\nfunction initVideoLibrary() {\ndocument.querySelectorAll('.video-btn').forEach(btn => {\nbtn.addEventListener('click', () => {\nconst videoId = btn.dataset.video;\nconst video = videoLibrary[videoId];\nif(video) {\ndocument.getElementById('video-title').textContent = video.title;\ndocument.getElementById('video-description').textContent = video.description;\ndocument.getElementById('video-modal').classList.remove('hidden');\n}\n});\n});\nconst closeVideoBtn = document.getElementById('close-video');\nif(closeVideoBtn) {\ncloseVideoBtn.addEventListener('click', () => {\ndocument.getElementById('video-modal').classList.add('hidden');\n});\n}\nconst videoModal = document.getElementById('video-modal');\nif(videoModal) {\nvideoModal.addEventListener('click', (e) => {\nif(e.target.id === 'video-modal') videoModal.classList.add('hidden');\n});\n}\n}\n\nfunction initSearch() { \nconst input = document.getElementById('search-input'); \nif(input) input.addEventListener('input', (e) => { \nclearTimeout(input._timer); \ninput._timer = setTimeout(() => renderModules(e.target.value), 300); \n}); \n}\n\nfunction initCertificate() { \nconst nameInput = document.getElementById('cert-name-input'); \nconst nameDisplay = document.getElementById('cert-name'); \nconst downloadBtn = document.getElementById('download-cert'); \nif(nameInput && nameDisplay) nameInput.addEventListener('input', (e) => { \nnameDisplay.textContent = e.target.value || '________________'; \n}); \nif(downloadBtn) downloadBtn.addEventListener('click', () => { \nconst name = nameInput?.value?.trim(); \nif(!name) { \nshowToast('Enter your name', 'warning'); \nreturn; \n} \nconst w = window.open('', '_blank'); \nif(!w) { \nshowToast('Could not open print window', 'error'); \nreturn;\n}\nw.document.write(`<style>body{display:flex;justify-content:center;align-items:center;min-height:100vh;background:#f8fafc;font-family:Arial;}.cert{background:white;padding:60px;border:4px solid #1e3a5f;max-width:800px;text-align:center;}h1{font-size:36px;color:#1e3a5f;margin:0 0 20px 0;}p{color:#666;margin:10px 0;}.divider{width:100px;height:4px;background:#1e3a5f;margin:20px auto;}.name{font-size:28px;border-bottom:2px dotted #1e3a5f;padding:20px;margin:20px 0;}</style><div class=\"cert\"><h1>${config.lab_name}</h1><p>Certificate of Completion</p><div class=\"divider\"></div><p>This certifies that</p><div class=\"name\">${name}</div><p>has successfully completed the</p><h2 style=\"font-size:22px;color:#1e3a5f;\">Peer Reviewer Masterclass</h2><p>${new Date().toLocaleDateString()}</p></div>`); \nw.document.close(); \nw.print(); \n}); \n}\n\nfunction showToast(msg, type = 'info') { \nconst toast = document.createElement('div'); \ntoast.className = `toast ${type} px-6 py-4 rounded-lg`; \ntoast.textContent = msg; \ndocument.body.appendChild(toast); \nsetTimeout(() => toast.remove(), 3000); \n}\n\nasync function init() { \ninitElementSdk(); \nawait initDataSdk(); \ninitTabs(); \ninitSearch(); \ninitCertificate(); \ninitVideoLibrary(); \napplyConfig(); \nrenderModules(); \nupdateUI(); \n}\n\nif(document.readyState === 'loading') { \ndocument.addEventListener('DOMContentLoaded', init); \n} else { \ninit(); \n}"
+        }
+      ],
+      "text": "const CONFIG = {\npassThreshold: 67,\nmoduleData: [\n{ id: 'm1', title: 'Introduction to Peer Review', topics: ['Ethics', 'Confidentiality', 'Responsibilities'], flowchart: 'Invite → Disclose Conflicts → Review → Recommend', checklist: ['Verified conflicts of interest', 'Confirmed confidentiality', 'Timeline feasible'], quiz: [{q:'Before accepting a review, you should:',A:['Start immediately','Disclose conflicts of interest and assess feasibility','Ask for payment'],correct:1},{q:'Double-blind peer review protects:',A:['Only reviewer anonymity','Both reviewer and author anonymity','Journal operations only'],correct:1},{q:'Which is NOT a core reviewer responsibility?',A:['Maintaining confidentiality','Sharing manuscripts with colleagues','Providing constructive feedback'],correct:1},{q:'When should conflicts of interest be disclosed?',A:['After completing the review','At invitation (before accepting)','Only if directly asked'],correct:1},{q:'The primary ethical obligation of reviewers is to:',A:['Prioritize author relationships','Ensure fair, unbiased evaluation of scientific merit','Expedite publication'],correct:1},{q:'Gatekeeping behavior means:',A:['Managing journal access','Unnecessarily blocking good research','Organizing review workflow'],correct:1}], exam: [{q:'Ethical obligations include:',A:['Confidentiality only','Conflict disclosure only','Both confidentiality and conflict disclosure'],correct:2},{q:'When must conflicts be disclosed?',A:['After review complete','At time of invitation','Only if paper accepted'],correct:1}] },\n{ id: 'm2', title: 'Reviewing Abstracts', topics: ['Structure', 'Completeness', 'Accuracy'], flowchart: 'Check Structure → Methods → Results → Conclusions Match', checklist: ['4 components present','Methods clear','Results match text','Conclusions justified'], quiz: [{q:'An abstract should include:',A:['Everything in paper','Background, methods, results, conclusions','Only results and conclusions'],correct:1},{q:'Abstract must match:',A:['Author preferences','Main manuscript findings','Journal format only'],correct:1}], exam: [{q:'Primary purpose:',A:['Summary for skimming','Replace reading manuscript','Market research'],correct:0}] },\n{ id: 'm3', title: 'Introduction Assessment', topics: ['Literature', 'Gap', 'Significance'], flowchart: 'Background → Literature → Gap → Question → Significance', checklist: ['Broad to narrow','Recent references','Gap clear','Significance justified'], quiz: [{q:'Should flow from:',A:['Specific to general','General to specific','Random topics'],correct:1}], exam: [{q:'Primary purpose:',A:['Show all knowledge','Establish context and justify','List all studies'],correct:1}] },\n{ id: 'm4', title: 'Methods Evaluation', topics: ['Design', 'Sample', 'Ethics'], flowchart: 'Design Justified? → Sample Justified? → Ethics? → Reproducible?', checklist: ['Design matches Q','Sample justified','Ethics approved','Procedures clear'], quiz: [{q:'Design should match:',A:['Author preference','Research question','Budget constraints'],correct:1}], exam: [{q:'Methods enable:',A:['Ease of reading','Independent replication','Editor approval only'],correct:1}] },\n{ id: 'm5', title: 'Results Analysis', topics: ['Data', 'Statistics', 'Clarity'], flowchart: 'Complete Data? → Correct Stats? → Effect Sizes? → Clarity?', checklist: ['All data','Appropriate tests','Effect sizes','Clear tables'], quiz: [{q:'Should be:',A:['Interpreted heavily','Objective and factual','Vague and unclear'],correct:1}], exam: [{q:'Purpose:',A:['Interpret findings','Present data objectively','Discuss implications'],correct:1}] },\n{ id: 'm6', title: 'Discussion Review', topics: ['Interpretation', 'Limitations', 'Context'], flowchart: 'Summarize → Compare Lit → Limits → Implications', checklist: ['Results in context','Limitations noted','No overclaiming','Future work'], quiz: [{q:'Should primarily:',A:['Repeat results','Interpret findings in context','Introduce new data'],correct:1}], exam: [{q:'Primary purpose:',A:['Repeat results','Interpret in literature context','Criticize methods'],correct:1}] },\n{ id: 'm7', title: 'Conclusion Assessment', topics: ['Findings', 'Relevance', 'Confidence'], flowchart: 'Summary → Q Answer → Implications → Appropriate Certainty', checklist: ['Findings summarized','Q addressed','Relevance clear','Confidence matched'], quiz: [{q:'Should:',A:['Introduce new ideas','Summarize findings concisely','Repeat all results'],correct:1}], exam: [{q:'Primary purpose:',A:['Promote authors','Summarize findings and implications','Introduce new data'],correct:1}] },\n{ id: 'm12', title: 'Quantitative vs Qualitative', topics: ['Data', 'Analysis', 'Rigor'], flowchart: 'Quantitative: Numbers & Statistics vs Qualitative: Text & Themes', checklist: ['Understand quantitative','Understand qualitative','Know analysis','Different rigor'], quiz: [{q:'Uses:',A:['Words only','Numerical data and statistics','Interview data exclusively'],correct:1}], exam: [{q:'Key difference:',A:['Nothing significant','Data type and analysis','Sample size only'],correct:1}] },\n{ id: 'm13', title: 'Sample & Design', topics: ['Justification', 'Generalizability', 'Criteria'], flowchart: 'Population? → Size Justified? → Recruitment? → Representative?', checklist: ['Population defined','Size justified','Criteria explicit','Recruitment clear'], quiz: [{q:'Determined by:',A:['Author choice','Power analysis or saturation','Convenience'],correct:1}], exam: [{q:'Population should be:',A:['Vague','Specifically defined','Assumed'],correct:1}] },\n{ id: 'm14', title: 'Z-Scores, P-Values & Data Validity', topics: ['Z-Scores', 'P-Values', 'Statistical Testing'], flowchart: 'Video: Z-score calculation → P-value interpretation → Validity threats', checklist: ['Understand z-scores', 'Interpret p-values', 'Identify validity threats'], quiz: [{q:'Formula uses:',A:['Mean only','Mean and standard deviation','Only variance'],correct:1}], exam: [{q:'Includes:',A:['Mean only','Subtract mean, divide by SD','Add all values'],correct:1}] },\n{ id: 'm15', title: 'Rigor vs Relevance', topics: ['Validity', 'Applicability', 'Impact'], flowchart: 'Internal Valid? → External Valid? → Clinical Important?', checklist: ['Methods rigorous','Generalizable','Applicable','Patient impact'], quiz: [{q:'Matter because:',A:['Unrelated','Quality requires application','Only rigor matters'],correct:1}], exam: [{q:'Refers to:',A:['Strict methodology','Methodological quality and control','Complexity'],correct:1}] },\n{ id: 'm16', title: 'Bias & Validity Threats', topics: ['Selection', 'Confounders', 'Mitigation'], flowchart: 'Selection? → Confounding? → Measurement? → Mitigation?', checklist: ['Selection examined','Confounders identified','Measurement valid','Mitigation clear'], quiz: [{q:'Occurs when:',A:['Randomization used','Participants differ systematically','Large sample size'],correct:1}], exam: [{q:'Is:',A:['Systematic difference','Random assignment','No real threat'],correct:0}] },\n{ id: 'm17', title: 'Writing Reviews', topics: ['Structure', 'Tone', 'Recommendations'], flowchart: 'Summary → Strengths → Weaknesses → Recommendation → Comments', checklist: ['Clear summary','Strengths noted','Issues documented','Specific recommendations'], quiz: [{q:'Should begin with:',A:['Harsh criticism','Summary of strengths','Rejection reason'],correct:1}], exam: [{q:'Starts:',A:['With rejection','With objective summary','With criticism'],correct:1}] },\n{ id: 'm18', title: 'Reviewer Decision Pathways', topics: ['Accept', 'Minor Revisions', 'Reject'], flowchart: 'Evaluate Rigor → Assess Fit → Determine Scope → Select Decision Path', checklist: ['Core quality evaluated','Journal fit verified','Revision scope defined','Decision justified'], quiz: [{q:'Recommended when:',A:['Some issues','No substantive revision needed','Minor changes helpful'],correct:1}], exam: [{q:'Criterion:',A:['Perfect writing','Sound methodology & relevance','Famous authors'],correct:1}] },\n{ id: 'm19', title: '✅ ACCEPT Recommendation & Checklist', topics: ['Sound Methodology', 'No Major Revisions', 'Clear Contribution'], flowchart: 'All Quality Criteria Met? → Relevant? → Publication Ready? → Accept ✓', checklist: ['Sound methodology verified','Journal alignment confirmed','Minimal/no revision needed','Strengths articulated','Contribution clear'], quiz: [{q:'Used when:',A:['Some revision helpful','Meets all standards without substantive revision','Many improvements possible'],correct:1}], exam: [{q:'Criterion is:',A:['Perfect writing','Sound methodology & journal fit without major revision','Large sample size'],correct:1}] },\n{ id: 'm20', title: '📝 ACCEPT WITH MINOR MODIFICATIONS', topics: ['Sound Scholarship', 'Targeted Changes', 'Single Revision Round'], flowchart: 'Fundamentally Sound? → Limited Scope Issues? → Achievable in One Round? → Minor Modifications ✓', checklist: ['Core scholarship intact','No fatal flaws','Revisions clearly defined','Achievable without new data','Contribution remains strong'], quiz: [{q:'When:',A:['Only perfection','Sound work needing small clarifications','Fundamental redesign needed'],correct:1}], exam: [{q:'Means:',A:['Perfect manuscript','Publishable after small improvements','Needs major work'],correct:1}], manuscripts: [{id: 'ms-a', title: '📄 Paper Submission A: Medical Play Study (Accept)', topics: ['Mixed Methods','Anxiety Reduction','Child Life Practice'], flowchart: 'Evaluate Rigor → Assess Fit → Check Contribution → Decision: ACCEPT', checklist: ['Title clear & relevant','Methods sound & transparent','Results well-integrated','Discussion contextual','Conclusion justified'], quiz: [{q:'Demonstrates:',A:['Poor methodology','Sound scholarship appropriate for publication','Significant flaws'],correct:1}], exam: [{q:'Why acceptable:',A:['Perfect writing','Meets all quality standards','Large sample'],correct:1}]}, {id: 'ms-b', title: '📄 Paper Submission B: Virtual Support Study (Minor Modifications)', topics: ['Qualitative Methods','COVID-19 Context','Practitioner Perspectives'], flowchart: 'Assess Quality → Identify Gaps → Define Scope → Decision: MINOR MODIFICATIONS', checklist: ['Core concept sound','Methods need clarification','Literature review improvable','APA corrections needed','One revision round sufficient'], quiz: [{q:'Primarily needs:',A:['Complete redesign','Clarification and presentation improvements','New data collection'],correct:1}], exam: [{q:'Differs from major revisions because:',A:['Shorter process','No new data or conceptual redesign required','Always faster'],correct:1}]}] },\n{ id: 'm21', title: '❌ REJECT Recommendation', topics: ['Substantial Flaws', 'Major Revision Required', 'Scope Mismatch'], flowchart: 'Fatal Flaws? → Unfixable Issues? → Scope Mismatch? → Reject with Clarity ✓', checklist: ['Fatal flaws identified','Issues require redesign','Out-of-scope confirmed','Constructive tone maintained','Feedback supportive'], quiz: [{q:'Appropriate when:',A:['Any improvement possible','Substantial issues cannot be fixed','Some revision needed'],correct:1}], exam: [{q:'Means:',A:['Grammar error','Design misaligned with question','Typo in abstract'],correct:1}], manuscripts: [{id: 'ms-c', title: '📄 Paper Submission C: Program Description (Reject)', topics: ['Anecdotal Evidence','Lack of Rigor','Scope Mismatch'], flowchart: 'Assess Rigor → Check Fit → Identify Fatal Flaws → Decision: REJECT', checklist: ['No research question','Anecdotal only - no data','Missing scholarly framework','Out of scope evident','Constructive tone maintained'], quiz: [{q:'Lacks:',A:['Perfect writing','Empirical data and research framework','Minor clarifications'],correct:1}], exam: [{q:'Flaw means:',A:['Grammar error','Problem cannot be fixed with small revisions','Typo'],correct:1}]}] }\n]\n};\n\nlet progress = [];\nlet config = { lab_name: 'The Journal of Child Life Peer Reviewer Masterclass', lab_subtitle: 'Master the art of constructive peer review', welcome_message: 'Welcome to the Peer Review Masterclass! Complete all modules and pass exams to earn your certificate.', contact_email: 'Journal@childlife.org' };\n\nconst videoLibrary = {\n'abstract-intro-methods': { title: 'Reviewing Abstract, Introduction & Methods', description: 'Learn how to critically evaluate the paper\\'s foundation. Covering: identifying clear research questions, assessing literature review quality, evaluating whether methods match questions, and checking sample size justifications.' },\n'results-discussion-conclusion': { title: 'Reviewing Results, Discussion & Conclusion', description: 'Master the final sections. Covering: verifying results are clearly presented with appropriate statistics, checking that discussion interprets findings in context, identifying overclaiming, and assessing whether conclusions are supported by evidence.' },\n'quantitative-qualitative': { title: 'Quantitative vs Qualitative Studies', description: 'Understand how to evaluate different research methodologies. Covering: key differences between quantitative and qualitative approaches, appropriate rigor standards for each, data analysis methods, and validity considerations.' },\n'statistics-validity': { title: 'Statistical Analysis & Data Validity', description: 'Deep dive into statistical concepts reviewers must understand. Covering: z-scores and standard deviations, p-values and significance levels, effect sizes and practical significance, multiple comparison corrections, and identifying common errors.' }\n};\n\nconst dataHandler = { \nonDataChanged(data) { \nprogress = data || []; \nupdateUI(); \n} \n};\n\nasync function initDataSdk() { \nif(window.dataSdk) { \nconst result = await window.dataSdk.init(dataHandler); \nif(!result.isOk) console.error('Data SDK init failed'); \n} \n}\n\nasync function saveProgress(moduleId, data) { \nif(!window.dataSdk) return; \nconst existing = progress.find(p => p.module_id === moduleId); \nconst updateData = { \nmodule_id: moduleId, \nquiz_completed: data.quiz_completed || existing?.quiz_completed || false, \nquiz_score: data.quiz_score !== undefined ? data.quiz_score : existing?.quiz_score || 0, \nquiz_passed: data.quiz_passed !== undefined ? data.quiz_passed : existing?.quiz_passed || false, \nexam_completed: data.exam_completed || existing?.exam_completed || false, \nexam_score: data.exam_score !== undefined ? data.exam_score : existing?.exam_score || 0, \nexam_passed: data.exam_passed !== undefined ? data.exam_passed : existing?.exam_passed || false \n}; \nif(existing) { \nObject.assign(existing, updateData); \nconst result = await window.dataSdk.update(existing); \n} else { \nif(progress.length >= 999) { \nshowToast('Storage limit reached', 'error'); \nreturn; \n} \nconst result = await window.dataSdk.create(updateData); \n} \n}\n\nfunction initElementSdk() { \nif(window.elementSdk) { \nwindow.elementSdk.init({ \ndefaultConfig: config, \nonConfigChange: async (cfg) => { \nconfig = Object.assign({}, config, cfg); \napplyConfig(); \n}, \nmapToCapabilities: () => ({ recolorables: [], borderables: [], fontEditable: undefined, fontSizeable: undefined }), \nmapToEditPanelValues: (cfg) => new Map([['lab_name', cfg.lab_name || config.lab_name], ['lab_subtitle', cfg.lab_subtitle || config.lab_subtitle], ['welcome_message', cfg.welcome_message || config.welcome_message], ['contact_email', cfg.contact_email || config.contact_email]]) \n}); \nif(window.elementSdk.config) config = Object.assign({}, config, window.elementSdk.config); \n} \n}\n\nfunction applyConfig() { \nconst n = document.getElementById('lab-name'); \nconst s = document.getElementById('lab-subtitle'); \nconst w = document.getElementById('welcome-msg'); \nconst c = document.getElementById('contact-link'); \nconst ct = document.getElementById('cert-lab-name'); \nif(n) n.textContent = config.lab_name; \nif(s) s.textContent = config.lab_subtitle; \nif(w) w.textContent = config.welcome_message; \nif(c) { c.href = `mailto:${config.contact_email}`; c.textContent = config.contact_email; } \nif(ct) ct.textContent = config.lab_name; \n}\n\nfunction renderModules(filter = '') { \nconst container = document.getElementById('modules-container'); \nif(!container) return; \nconst colors = ['from-blue-50 to-blue-100 border-blue-200', 'from-emerald-50 to-emerald-100 border-emerald-200', 'from-violet-50 to-violet-100 border-violet-200', 'from-orange-50 to-orange-100 border-orange-200', 'from-rose-50 to-rose-100 border-rose-200', 'from-cyan-50 to-cyan-100 border-cyan-200']; \nconst filtered = CONFIG.moduleData.filter(m => !filter || m.title.toLowerCase().includes(filter.toLowerCase()) || m.topics.some(t => t.toLowerCase().includes(filter.toLowerCase()))); \ncontainer.innerHTML = filtered.map((mod, idx) => { \nconst p = progress.find(pr => pr.module_id === mod.id); \nconst quizPassed = p?.quiz_passed; \nconst examPassed = p?.exam_passed; \nconst colorClass = colors[idx % colors.length]; \nlet badge = 'Not started', badgeClass = 'bg-slate-100 text-slate-600'; \nif(examPassed) { badge = '✓ Exam Passed'; badgeClass = 'bg-emerald-100 text-emerald-700'; } \nelse if(quizPassed) { badge = '✓ Quiz Passed'; badgeClass = 'bg-sky-100 text-sky-700'; } \nelse if(p?.quiz_completed) { badge = `Quiz: ${p.quiz_score}%`; badgeClass = 'bg-sky-100 text-sky-700'; } \n\nconst hasMaterials = mod.manuscripts && mod.manuscripts.length > 0;\nconst tabList = `<div class=\"flex gap-2 border-b border-slate-200 mb-4 flex-wrap\" role=\"tablist\">\n  <button class=\"module-tab active px-4 py-2 font-semibold text-sm border-b-2 border-sky-400 text-sky-600\" data-module=\"${mod.id}\" data-tab=\"quiz\" role=\"tab\" aria-selected=\"true\">📝 Quiz</button>\n  <button class=\"module-tab px-4 py-2 font-semibold text-sm text-slate-500\" data-module=\"${mod.id}\" data-tab=\"exam\" role=\"tab\" aria-selected=\"false\">🎯 Exam</button>\n  <button class=\"module-tab px-4 py-2 font-semibold text-sm text-slate-500\" data-module=\"${mod.id}\" data-tab=\"checklist\" role=\"tab\" aria-selected=\"false\">✓ Checklist</button>\n  ${hasMaterials ? mod.manuscripts.map((ms, mIdx) => `<button class=\"module-tab px-4 py-2 font-semibold text-sm text-slate-500\" data-module=\"${mod.id}\" data-tab=\"manuscript-${mIdx}\" role=\"tab\" aria-selected=\"false\">${ms.title.split(':')[0]}</button>`).join('') : ''}\n</div>`;\n\nconst manuscriptPanels = hasMaterials ? mod.manuscripts.map((ms, mIdx) => {\n  const msProg = progress.find(pr => pr.module_id === ms.id);\n  return `<div id=\"manuscript-${mIdx}-tab-${mod.id}\" class=\"module-panel hidden\" role=\"tabpanel\">\n    <div class=\"bg-gradient-to-r ${colorClass} rounded-lg p-4 border mb-4\">\n      <div class=\"font-semibold mb-2\">📄 ${ms.title}</div>\n      <div class=\"text-sm leading-relaxed text-slate-700\">${ms.flowchart}</div>\n    </div>\n    <div id=\"ms-quiz-${mIdx}-${mod.id}\" class=\"space-y-3 mb-6\"></div>\n    <button class=\"submit-ms-quiz w-full px-4 py-3 btn-primary text-white rounded-lg font-semibold\" data-module=\"${mod.id}\" data-ms-idx=\"${mIdx}\">${msProg?.quiz_completed ? '🔄 Retake Quiz' : '✓ Submit Quiz'}</button>\n    <div id=\"ms-exam-${mIdx}-${mod.id}\" class=\"space-y-3 mb-6 mt-6\"></div>\n    <button class=\"submit-ms-exam w-full px-4 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-lg font-semibold\" data-module=\"${mod.id}\" data-ms-idx=\"${mIdx}\" ${!msProg?.quiz_passed ? 'disabled' : ''}>${!msProg?.quiz_passed ? '🔒 Complete Quiz First' : msProg?.exam_completed ? '🔄 Retake Exam' : '🏆 Submit Exam'}</button>\n  </div>`;\n}).join('') : '';\n\nreturn `<div class=\"bg-gradient-to-br ${colorClass} rounded-xl shadow-sm border-2 card-hover overflow-hidden fade-in\" style=\"animation-delay: ${idx * 30}ms\"><button class=\"w-full px-6 py-4 flex items-center justify-between text-left module-toggle\" data-module=\"${mod.id}\" aria-expanded=\"false\"><div class=\"flex-1\"><h3 class=\"font-bold text-slate-900\">${mod.title}</h3><p class=\"text-sm text-slate-700 mt-1\">${mod.topics.join(' • ')}</p></div><div class=\"flex items-center gap-4 ml-4 flex-shrink-0\"><span class=\"px-3 py-1 rounded-full text-sm font-medium ${badgeClass}\">${badge}</span><svg class=\"w-5 h-5 text-slate-600 transform transition-transform\" style=\"transform: rotate(0deg)\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z\" /></svg></div></button><div class=\"module-content hidden px-6 pb-6 border-t-2 border-slate-200 pt-4\" id=\"content-${mod.id}\"><div class=\"bg-gradient-to-r ${colorClass} rounded-lg p-4 border mb-4\"><div class=\"font-semibold mb-2\">📊 Process Flow:</div><div class=\"text-sm leading-relaxed text-slate-700\">${mod.flowchart}</div></div>${tabList}<div id=\"quiz-tab-${mod.id}\" class=\"module-panel\" role=\"tabpanel\"><div id=\"quiz-${mod.id}\" class=\"space-y-3 mb-6\"></div><button class=\"submit-quiz w-full px-4 py-3 btn-primary text-white rounded-lg font-semibold\" data-module=\"${mod.id}\">${p?.quiz_completed ? '🔄 Retake Quiz' : '✓ Submit Quiz'}</button></div><div id=\"exam-tab-${mod.id}\" class=\"module-panel hidden\" role=\"tabpanel\"><div id=\"exam-${mod.id}\" class=\"space-y-3 mb-6\"></div><button class=\"submit-exam w-full px-4 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-lg font-semibold\" data-module=\"${mod.id}\" ${!quizPassed ? 'disabled' : ''}>${!quizPassed ? '🔒 Complete Quiz First' : p?.exam_completed ? '🔄 Retake Exam' : '🏆 Submit Exam'}</button></div><div id=\"checklist-tab-${mod.id}\" class=\"module-panel hidden\" role=\"tabpanel\"><div class=\"space-y-2 mb-4\">${mod.checklist.map((item, i) => `<label class=\"flex items-center gap-3 p-2 rounded hover:bg-slate-200 cursor-pointer\"><input type=\"checkbox\" class=\"checklist-item w-4 h-4\"><span class=\"text-sm text-slate-700\">${item}</span></label>`).join('')}</div><button class=\"download-checklist w-full px-4 py-3 bg-emerald-500 text-white rounded-lg font-medium hover:bg-emerald-600\" data-module=\"${mod.id}\">📥 Download Checklist</button></div>${manuscriptPanels}</div></div>`; \n}).join(''); \nsetTimeout(() => attachListeners(), 0); \n}\n\nfunction renderQuiz(moduleId) { \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nconst container = document.getElementById(`quiz-${moduleId}`); \nconst p = progress.find(pr => pr.module_id === moduleId); \nif(!container || !mod) return; \nconst isCompleted = p?.quiz_completed; \ncontainer.innerHTML = mod.quiz.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-sky-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"quiz-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-sky-50\" data-module=\"${moduleId}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-sky-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join(''); \n}\n\nfunction renderExam(moduleId) { \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nconst container = document.getElementById(`exam-${moduleId}`); \nconst p = progress.find(pr => pr.module_id === moduleId); \nif(!container || !mod) return; \nconst isCompleted = p?.exam_completed; \ncontainer.innerHTML = mod.exam.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-indigo-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"exam-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-indigo-50\" data-module=\"${moduleId}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-indigo-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join(''); \n}\n\nfunction renderManuscriptQuiz(moduleId, msIdx, ms) {\nconst container = document.getElementById(`ms-quiz-${msIdx}-${moduleId}`);\nconst msProg = progress.find(pr => pr.module_id === ms.id);\nif(!container || !ms) return;\nconst isCompleted = msProg?.quiz_completed;\ncontainer.innerHTML = ms.quiz.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-sky-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"ms-quiz-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-sky-50\" data-module=\"${moduleId}\" data-ms-idx=\"${msIdx}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-sky-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join('');\n}\n\nfunction renderManuscriptExam(moduleId, msIdx, ms) {\nconst container = document.getElementById(`ms-exam-${msIdx}-${moduleId}`);\nconst msProg = progress.find(pr => pr.module_id === ms.id);\nif(!container || !ms) return;\nconst isCompleted = msProg?.exam_completed;\ncontainer.innerHTML = ms.exam.map((q, idx) => `<div class=\"bg-white rounded-lg p-4 border-l-4 border-indigo-400 shadow-sm\"><p class=\"font-semibold text-slate-900 mb-3\">Q${idx + 1}. ${q.q}</p><div class=\"space-y-2\" role=\"group\">${q.A.map((ans, aIdx) => `<button class=\"ms-exam-option w-full text-left px-4 py-3 rounded-md border-2 border-slate-200 bg-white hover:bg-indigo-50\" data-module=\"${moduleId}\" data-ms-idx=\"${msIdx}\" data-question=\"${idx}\" data-answer=\"${aIdx}\" ${isCompleted ? 'disabled' : ''}><span class=\"font-semibold text-indigo-600\">${String.fromCharCode(65 + aIdx)}.</span> <span class=\"text-slate-700\">${ans}</span></button>`).join('')}</div></div>`).join('');\n}\n\nfunction attachListeners() {\ndocument.querySelectorAll('.module-toggle').forEach(btn => { \nbtn.addEventListener('click', function() { \nconst moduleId = this.dataset.module; \nconst content = document.getElementById(`content-${moduleId}`); \nconst isExpanded = this.getAttribute('aria-expanded') === 'true'; \nif(content) { \ncontent.classList.toggle('hidden'); \nthis.setAttribute('aria-expanded', !isExpanded); \nif(!content.classList.contains('hidden')) { \nrenderQuiz(moduleId); \nrenderExam(moduleId); \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId);\nif(mod?.manuscripts) {\nmod.manuscripts.forEach((ms, mIdx) => {\nrenderManuscriptQuiz(moduleId, mIdx, ms);\nrenderManuscriptExam(moduleId, mIdx, ms);\n});\n}\n} \n} \n}); \n});\n\ndocument.querySelectorAll('.module-tab').forEach(tab => { \ntab.addEventListener('click', function() { \nconst moduleId = this.dataset.module; \nconst tabName = this.dataset.tab; \nconst module = document.getElementById(`content-${moduleId}`); \nif(!module) return; \nmodule.querySelectorAll('.module-tab').forEach(t => { \nt.classList.remove('active', 'border-b-2', 'border-blue-600', 'text-blue-600'); \nt.setAttribute('aria-selected', 'false'); \n}); \nthis.classList.add('active', 'border-b-2', 'border-blue-600', 'text-blue-600'); \nthis.setAttribute('aria-selected', 'true'); \nmodule.querySelectorAll('.module-panel').forEach(p => p.classList.add('hidden')); \nconst tabId = tabName.includes('manuscript-') ? `${tabName}-${moduleId}` : `${tabName}-tab-${moduleId}`;\nconst panel = document.getElementById(tabId); \nif(panel) panel.classList.remove('hidden'); \n}); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.quiz-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.quiz-option[data-module=\"${moduleId}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.quizAnswers) window.quizAnswers = {}; \nif(!window.quizAnswers[moduleId]) window.quizAnswers[moduleId] = {}; \nwindow.quizAnswers[moduleId][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.exam-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.exam-option[data-module=\"${moduleId}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.examAnswers) window.examAnswers = {}; \nif(!window.examAnswers[moduleId]) window.examAnswers[moduleId] = {}; \nwindow.examAnswers[moduleId][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.ms-quiz-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst msIdx = opt.dataset.msIdx; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.ms-quiz-option[data-module=\"${moduleId}\"][data-ms-idx=\"${msIdx}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.msQuizAnswers) window.msQuizAnswers = {}; \nconst key = `${moduleId}-ms-${msIdx}`;\nif(!window.msQuizAnswers[key]) window.msQuizAnswers[key] = {}; \nwindow.msQuizAnswers[key][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.addEventListener('click', function(e) { \nconst opt = e.target.closest('.ms-exam-option'); \nif(!opt || opt.disabled) return; \nconst moduleId = opt.dataset.module; \nconst msIdx = opt.dataset.msIdx; \nconst qIdx = parseInt(opt.dataset.question); \ndocument.querySelectorAll(`.ms-exam-option[data-module=\"${moduleId}\"][data-ms-idx=\"${msIdx}\"][data-question=\"${qIdx}\"]`).forEach(o => o.classList.remove('selected')); \nopt.classList.add('selected'); \nif(!window.msExamAnswers) window.msExamAnswers = {}; \nconst key = `${moduleId}-ms-${msIdx}`;\nif(!window.msExamAnswers[key]) window.msExamAnswers[key] = {}; \nwindow.msExamAnswers[key][qIdx] = parseInt(opt.dataset.answer); \n});\n\ndocument.querySelectorAll('.submit-quiz').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod) return; \nconst answers = window.quizAnswers?.[moduleId] || {}; \nif(Object.keys(answers).length < mod.quiz.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nmod.quiz.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / mod.quiz.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(moduleId, { quiz_score: score, quiz_passed: passed, quiz_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nwindow.quizAnswers[moduleId] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.submit-exam').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod) return; \nconst answers = window.examAnswers?.[moduleId] || {}; \nif(Object.keys(answers).length < mod.exam.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nmod.exam.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / mod.exam.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(moduleId, { exam_score: score, exam_passed: passed, exam_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nwindow.examAnswers[moduleId] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.submit-ms-quiz').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst msIdx = parseInt(btn.dataset.msIdx); \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod?.manuscripts?.[msIdx]) return; \nconst ms = mod.manuscripts[msIdx];\nconst key = `${moduleId}-ms-${msIdx}`;\nconst answers = window.msQuizAnswers?.[key] || {}; \nif(Object.keys(answers).length < ms.quiz.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nms.quiz.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / ms.quiz.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(ms.id, { quiz_score: score, quiz_passed: passed, quiz_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nif(!window.msQuizAnswers) window.msQuizAnswers = {};\nif(!window.msQuizAnswers[key]) window.msQuizAnswers[key] = {};\nwindow.msQuizAnswers[key] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.submit-ms-exam').forEach(btn => { \nbtn.addEventListener('click', async () => { \nconst moduleId = btn.dataset.module; \nconst msIdx = parseInt(btn.dataset.msIdx); \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod?.manuscripts?.[msIdx]) return; \nconst ms = mod.manuscripts[msIdx];\nconst key = `${moduleId}-ms-${msIdx}`;\nconst answers = window.msExamAnswers?.[key] || {}; \nif(Object.keys(answers).length < ms.exam.length) { \nshowToast('Answer all questions', 'warning'); \nreturn; \n} \nlet correct = 0; \nms.exam.forEach((q, idx) => { \nif(answers[idx] === q.correct) correct++; \n}); \nconst score = Math.round((correct / ms.exam.length) * 100); \nconst passed = score >= CONFIG.passThreshold; \nbtn.disabled = true; \nbtn.textContent = `Score: ${score}%`; \nawait saveProgress(ms.id, { exam_score: score, exam_passed: passed, exam_completed: true }); \nshowToast(passed ? `Passed! ${score}%` : `${score}% - Need ${CONFIG.passThreshold}%`, passed ? 'success' : 'error'); \nif(!window.msExamAnswers) window.msExamAnswers = {};\nif(!window.msExamAnswers[key]) window.msExamAnswers[key] = {};\nwindow.msExamAnswers[key] = {};\nupdateUI();\n}); \n});\n\ndocument.querySelectorAll('.download-checklist').forEach(btn => { \nbtn.addEventListener('click', () => { \nconst moduleId = btn.dataset.module; \nconst mod = CONFIG.moduleData.find(m => m.id === moduleId); \nif(!mod) return;\nif(!window.html2pdf) { \nshowToast('PDF generation unavailable', 'error'); \nreturn;\n}\nconst html = `<html><head><style>body{font-family:Arial;padding:30px;}h1{color:#1e3a5f;}li{margin:6px 0;}</style></head><body><h1>${mod.title}</h1><h2>Checklist</h2>${mod.checklist.map(item => `<div>☐ ${item}</div>`).join('')}</body></html>`; \nconst el = document.createElement('div'); \nel.innerHTML = html; \nhtml2pdf().set({filename:`${mod.title.replace(/ /g,'_')}.pdf`}).from(el).save(); \nshowToast('Checklist downloaded!', 'success'); \n}); \n});\n\ndocument.querySelectorAll('.download-resource').forEach(btn => { \nbtn.addEventListener('click', () => { \nconst resource = btn.dataset.resource; \nif(!window.html2pdf) { \nshowToast('PDF generation unavailable', 'error'); \nreturn;\n}\nconst html = `<html><head><style>body{font-family:Arial;padding:30px;}h1{color:#1e3a5f;border-bottom:3px solid #1e3a5f;padding-bottom:10px;}h2{color:#2d5a87;margin-top:20px;}</style></head><body><h1>${resource.replace(/-/g,' ').toUpperCase()}</h1><p>Resource content for ${resource}</p></body></html>`; \nconst el = document.createElement('div'); \nel.innerHTML = html; \nhtml2pdf().set({filename:`${resource}.pdf`}).from(el).save(); \nshowToast(`${resource} downloaded!`, 'success'); \n}); \n});\n}\n\nfunction updateUI() { \nconst total = CONFIG.moduleData.length; \nconst examPassed = progress.filter(p => p.exam_passed).length; \nconst pct = Math.round((examPassed / total) * 100); \nconst scores = progress.filter(p => p.quiz_score).map(p => p.quiz_score); \nconst avg = scores.length ? Math.round(scores.reduce((a, b) => a + b) / scores.length) : 0; \nconst op = document.getElementById('overall-progress'); \nif(op) op.textContent = `${pct}%`; \nconst pb = document.getElementById('progress-bar'); \nconst pp = document.getElementById('progress-pct'); \nconst pt = document.getElementById('progress-text'); \nif(pb) pb.style.width = `${pct}%`; \nif(pp) pp.textContent = `${pct}%`; \nif(pt) pt.textContent = `${examPassed} of ${total} modules passed`; \nconst dp = document.getElementById('dash-progress'); \nconst dpa = document.getElementById('dash-passed'); \nconst da = document.getElementById('dash-avg'); \nif(dp) dp.textContent = `${pct}%`; \nif(dpa) dpa.textContent = `${examPassed}/${total}`; \nif(da) da.textContent = avg > 0 ? `${avg}%` : '—'; \nconst pl = document.getElementById('progress-list'); \nif(pl) { \npl.innerHTML = CONFIG.moduleData.map(mod => { \nconst p = progress.find(pr => pr.module_id === mod.id); \nlet status = 'Not started', color = 'bg-slate-300'; \nif(p?.exam_passed) { status = 'Exam Passed'; color = 'bg-green-500'; } \nelse if(p?.quiz_passed) { status = 'Quiz Passed'; color = 'bg-blue-500'; } \nreturn `<div class=\"flex items-center justify-between bg-white rounded-lg p-3 border border-slate-100\"><div class=\"flex items-center gap-3\"><div class=\"w-3 h-3 rounded-full ${color}\"></div><span class=\"text-slate-900\">${mod.title}</span></div><span class=\"text-sm text-slate-600\">${status}</span></div>`; \n}).join(''); \n} \nconst allPassed = CONFIG.moduleData.every(mod => progress.find(p => p.module_id === mod.id)?.exam_passed); \nconst locked = document.getElementById('cert-locked'); \nconst unlocked = document.getElementById('cert-unlocked'); \nif(locked && unlocked) { \nif(allPassed) { \nlocked.classList.add('hidden'); \nunlocked.classList.remove('hidden'); \nconst cd = document.getElementById('cert-date'); \nif(cd) cd.textContent = new Date().toLocaleDateString(); \n} else { \nlocked.classList.remove('hidden'); \nunlocked.classList.add('hidden'); \nconst reqs = document.getElementById('cert-requirements'); \nif(reqs) reqs.innerHTML = CONFIG.moduleData.map(mod => { \nconst p = progress.find(pr => pr.module_id === mod.id); \nconst icon = p?.exam_passed ? '✓' : '○'; \nreturn `<li class=\"flex items-center gap-2\"><span>${icon}</span> ${mod.title}</li>`; \n}).join(''); \n} \n} \n}\n\nfunction initTabs() { \ndocument.querySelectorAll('.nav-tab').forEach(tab => { \ntab.addEventListener('click', () => { \nconst tabId = tab.dataset.tab; \ndocument.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('tab-active')); \ntab.classList.add('tab-active'); \ntab.setAttribute('aria-current', tabId === 'modules' ? 'page' : 'false'); \ndocument.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active')); \nconst el = document.getElementById(`tab-${tabId}`); \nif(el) el.classList.add('active'); \n}); \n}); \n}\n\nfunction initVideoLibrary() {\ndocument.querySelectorAll('.video-btn').forEach(btn => {\nbtn.addEventListener('click', () => {\nconst videoId = btn.dataset.video;\nconst video = videoLibrary[videoId];\nif(video) {\ndocument.getElementById('video-title').textContent = video.title;\ndocument.getElementById('video-description').textContent = video.description;\ndocument.getElementById('video-modal').classList.remove('hidden');\n}\n});\n});\nconst closeVideoBtn = document.getElementById('close-video');\nif(closeVideoBtn) {\ncloseVideoBtn.addEventListener('click', () => {\ndocument.getElementById('video-modal').classList.add('hidden');\n});\n}\nconst videoModal = document.getElementById('video-modal');\nif(videoModal) {\nvideoModal.addEventListener('click', (e) => {\nif(e.target.id === 'video-modal') videoModal.classList.add('hidden');\n});\n}\n}\n\nfunction initSearch() { \nconst input = document.getElementById('search-input'); \nif(input) input.addEventListener('input', (e) => { \nclearTimeout(input._timer); \ninput._timer = setTimeout(() => renderModules(e.target.value), 300); \n}); \n}\n\nfunction initCertificate() { \nconst nameInput = document.getElementById('cert-name-input'); \nconst nameDisplay = document.getElementById('cert-name'); \nconst downloadBtn = document.getElementById('download-cert'); \nif(nameInput && nameDisplay) nameInput.addEventListener('input', (e) => { \nnameDisplay.textContent = e.target.value || '________________'; \n}); \nif(downloadBtn) downloadBtn.addEventListener('click', () => { \nconst name = nameInput?.value?.trim(); \nif(!name) { \nshowToast('Enter your name', 'warning'); \nreturn; \n} \nconst w = window.open('', '_blank'); \nif(!w) { \nshowToast('Could not open print window', 'error'); \nreturn;\n}\nw.document.write(`<style>body{display:flex;justify-content:center;align-items:center;min-height:100vh;background:#f8fafc;font-family:Arial;}.cert{background:white;padding:60px;border:4px solid #1e3a5f;max-width:800px;text-align:center;}h1{font-size:36px;color:#1e3a5f;margin:0 0 20px 0;}p{color:#666;margin:10px 0;}.divider{width:100px;height:4px;background:#1e3a5f;margin:20px auto;}.name{font-size:28px;border-bottom:2px dotted #1e3a5f;padding:20px;margin:20px 0;}</style><div class=\"cert\"><h1>${config.lab_name}</h1><p>Certificate of Completion</p><div class=\"divider\"></div><p>This certifies that</p><div class=\"name\">${name}</div><p>has successfully completed the</p><h2 style=\"font-size:22px;color:#1e3a5f;\">Peer Reviewer Masterclass</h2><p>${new Date().toLocaleDateString()}</p></div>`); \nw.document.close(); \nw.print(); \n}); \n}\n\nfunction showToast(msg, type = 'info') { \nconst toast = document.createElement('div'); \ntoast.className = `toast ${type} px-6 py-4 rounded-lg`; \ntoast.textContent = msg; \ndocument.body.appendChild(toast); \nsetTimeout(() => toast.remove(), 3000); \n}\n\nasync function init() { \ninitElementSdk(); \nawait initDataSdk(); \ninitTabs(); \ninitSearch(); \ninitCertificate(); \ninitVideoLibrary(); \napplyConfig(); \nrenderModules(); \nupdateUI(); \n}\n\nif(document.readyState === 'loading') { \ndocument.addEventListener('DOMContentLoaded', init); \n} else { \ninit(); \n}"
+    },
+    {
+      "node": "element",
+      "tag": "script",
+      "child": [
+        {
+          "node": "text",
+          "text": "(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'9f49b63cd335e62b',t:'MTc3NzU4NTMwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();"
+        }
+      ],
+      "text": "(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'9f49b63cd335e62b',t:'MTc3NzU4NTMwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();"
+    }
+  ]
+}
